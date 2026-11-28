@@ -2507,9 +2507,10 @@ Probability that a photon in state
 
 \begin_inset Formula 
 \begin{eqnarray}
-\begin{bmatrix}1 & 0\end{bmatrix}\frac{1}{2}\begin{bmatrix}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)\\
+\left\langle H\right|\pi_{i}\left(\phi_{i}\right)\left|H\right\rangle  & = & \begin{bmatrix}1 & 0\end{bmatrix}\frac{1}{2}\begin{bmatrix}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)\\
 \left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)
-\end{bmatrix} & = & \frac{1}{2}\left(\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)\right)
+\end{bmatrix}\\
+ & = & \frac{1}{2}\left(\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)\right)
 \end{eqnarray}
 
 \end_inset
@@ -2549,9 +2550,10 @@ Probability that a photon in state
 
 \begin_inset Formula 
 \begin{eqnarray}
-\begin{bmatrix}0 & 1\end{bmatrix}\frac{1}{2}\begin{bmatrix}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)\\
+\left\langle V\right|\pi_{i}\left(\phi_{i}\right)\left|V\right\rangle  & = & \begin{bmatrix}0 & 1\end{bmatrix}\frac{1}{2}\begin{bmatrix}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)\\
 \left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)
-\end{bmatrix} & = & \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)
+\end{bmatrix}\\
+ & = & \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)
 \end{eqnarray}
 
 \end_inset
@@ -2586,6 +2588,22 @@ cos\left(\alpha-\beta\right) & = & cos\left(\alpha\right)cos\left(\beta\right)+s
 \begin{eqnarray}
  &  & \left\langle H\right|\pi_{i}\left(\phi_{i}\right)\left|H\right\rangle +\left\langle V\right|\pi_{i}\left(\phi_{i}\right)\left|V\right\rangle \\
  & = & \frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\frac{1}{\sqrt{2}}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}-\frac{\pi}{4}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Expectation value of detection:
+\begin_inset Formula 
+\begin{eqnarray}
+ & = & \frac{1}{2}\left(\left(+1\right)\left\langle H\right|\pi_{i}\left(\phi_{i}\right)\left|H\right\rangle +\left(-1\right)\left\langle V\right|\pi_{i}\left(\phi_{i}\right)\left|V\right\rangle \right)\\
+ & = & \frac{1}{2}\left(\frac{1}{2}\left(\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)\right)-\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\right)\\
+ & = & \frac{1}{4}\left(\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)-\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\right)\\
+ & = & \frac{1}{4}\left(\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)\left(cos\left(2\phi_{i}\right)-sin\left(2\phi_{i}\right)\right)\right)\\
+ & = & \frac{1}{4}\left(\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}+\frac{\pi}{4}\right)\right)
 \end{eqnarray}
 
 \end_inset
