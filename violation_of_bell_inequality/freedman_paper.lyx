@@ -2381,7 +2381,7 @@ The probability that a photon in state
 :
 \begin_inset Formula 
 \begin{eqnarray}
- &  & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\\
+\pi_{i}\left(\phi_{i}\right)\left|H\right\rangle  & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\\
 \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)-\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)
 \end{bmatrix}\begin{bmatrix}1\\
 0
@@ -2424,13 +2424,8 @@ The probability that a photon in state
 :
 \begin_inset Formula 
 \begin{eqnarray}
- &  & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\\
+\pi_{i}\left(\phi_{i}\right)\left|V\right\rangle  & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\\
 \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)-\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)
-\end{bmatrix}\begin{bmatrix}0\\
-1
-\end{bmatrix}\\
- & = & \frac{1}{2}\begin{bmatrix}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right) & \left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\\
-\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right) & \left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)-\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)
 \end{bmatrix}\begin{bmatrix}0\\
 1
 \end{bmatrix}\\
@@ -2459,21 +2454,37 @@ Probability that a photon in either state passes through polarizer
 ` is given by:
 \begin_inset Formula 
 \begin{eqnarray}
- &  & \left\langle \gamma_{i}\right|\pi_{i}\left(\phi_{i}\right)\left|\gamma_{i}\right\rangle \\
  &  & \left\langle H\right|\pi_{i}\left(\phi_{i}\right)\left|H\right\rangle +\left\langle V\right|\pi_{i}\left(\phi_{i}\right)\left|V\right\rangle \\
  & = & \frac{1}{2}\left(\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)\right)+\frac{1}{2}\left(\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)-\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)\right)\\
- & = & \varepsilon^{i}_{M}+\varepsilon^{i}_{m}\\
+ & = & \varepsilon^{i}_{M}+\varepsilon^{i}_{m}\label{eq:Both Photons}
 \end{eqnarray}
 
 \end_inset
 
-The probability that photons pass through both polarizers is given by:
+
+\end_layout
+
+\begin_layout Standard
+Mathematica agrees with equation 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:Both Photons"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The probability that each photon of a pair passes through a polarizer is given by:
 \begin_inset Formula 
 \begin{eqnarray}
- &  & \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{1}\right\rangle \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\right\rangle \\
- & = & \frac{1}{\sqrt{2}}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\frac{1}{\sqrt{2}}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\\
- & = & \sqrt{2}\left(\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)\\
-\\
+\left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{1}\right\rangle \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\right\rangle  & = & \left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)
 \end{eqnarray}
 
 \end_inset
