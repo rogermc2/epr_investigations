@@ -2226,7 +2226,274 @@ E\left(\frac{R_{2}}{R_{0}}\right)_{\varLambda} & = & 0.499\pm0.005\label{eq:FIV.
 \end_layout
 
 \begin_layout Subsection
-Derivation
+Derivation 1
+\end_layout
+
+\begin_layout Standard
+Define 
+\begin_inset Formula $\vert\gamma_{1}\gamma_{2}\rangle\equiv\vert\gamma_{1}\rangle\otimes\vert\gamma_{2}\rangle\in\mathcal{H}_{1}\otimes\mathcal{H}_{2}$
+\end_inset
+
+ denote the bipartite product state where 
+\begin_inset Formula $\mathcal{H}_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{H}_{2}$
+\end_inset
+
+ are separate Hilbert vector spaces containing the states 
+\begin_inset Formula $\vert\gamma_{1}\rangle$
+\end_inset
+
+ and 
+\begin_inset Formula $\vert\gamma_{2}\rangle$
+\end_inset
+
+ respectively.
+ 
+\end_layout
+
+\begin_layout Standard
+For local operators 
+\begin_inset Formula $\pi_{1}\left(\phi_{1}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\pi_{2}\left(\phi_{2}\right)$
+\end_inset
+
+ acting on the Hilbert spaces 
+\begin_inset Formula $\mathcal{H}_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{H}_{2}$
+\end_inset
+
+ respectively the matrix element factorizes via the inner product structure of the composite Hilbert space:
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{i}\left(\phi_{i}\right) & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\\
+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)-\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)
+\end{bmatrix}\label{eq:Fpage27-1}\\
+ & = & \frac{1}{2}\begin{bmatrix}\varepsilon^{i}_{M}+\varepsilon^{i}_{m}+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right) & \left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\\
+\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right) & \varepsilon^{i}_{M}+\varepsilon^{i}_{m}-\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\gamma_{1}\right\rangle  & = & \left(\left\langle \gamma_{1}\right|\otimes\left\langle \gamma_{2}\right|\right)\left(\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \otimes\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle \right)\\
+ & = & \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Formula $\begin{bmatrix}\gamma_{1H} & \gamma_{1V} & \gamma_{2H} & \gamma_{2V}\end{bmatrix}\begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1} & \pi_{1}\left(\phi_{1}\right)_{1,2} & 0 & 0\\
+\pi_{1}\left(\phi_{1}\right)_{2,1} & \pi_{1}\left(\phi_{1}\right)_{2,2} & 0 & 0\\
+0 & 0 & \pi_{2}\left(\phi_{2}\right)_{1,1} & \pi_{2}\left(\phi_{2}\right)_{1,2}\\
+0 & 0 & \pi_{2}\left(\phi_{2}\right)_{2,1} & \pi_{2}\left(\phi_{2}\right)_{2,2}
+\end{bmatrix}\begin{bmatrix}\gamma_{1H}\\
+\gamma_{1V}\\
+\gamma_{2H}\\
+\gamma_{2V}
+\end{bmatrix}$
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & \begin{bmatrix}\gamma_{1H}\pi_{1}\left(\phi_{1}\right)_{1,1}+\gamma_{1V}\pi_{1}\left(\phi_{1}\right)_{2,1}\\
+\gamma_{1H}\pi_{1}\left(\phi_{1}\right)_{1,2}+\gamma_{1V}\pi_{1}\left(\phi_{1}\right)_{2,2}\\
+\gamma_{2H}\pi_{2}\left(\phi_{2}\right)_{1,1}+\gamma_{2V}\pi_{2}\left(\phi_{2}\right)_{2,1}\\
+\gamma_{2H}\pi_{2}\left(\phi_{2}\right)_{1,2}+\gamma_{2V}\pi_{2}\left(\phi_{3}\right)_{2,2}
+\end{bmatrix}^{T}\begin{bmatrix}\gamma_{1H}\\
+\gamma_{1V}\\
+\gamma_{2H}\\
+\gamma_{2V}
+\end{bmatrix}\\
+ & = & \gamma^{2}_{1H}\pi_{1}\left(\phi_{1}\right)_{1,1}+\gamma_{1H}\gamma_{1V}\pi_{1}\left(\phi_{1}\right)_{2,1}+\gamma_{1V}\gamma_{1H}\pi_{1}\left(\phi_{1}\right)_{1,2}+\gamma^{2}_{1V}\pi_{1}\left(\phi_{1}\right)_{2,2}\\
+ &  & +\gamma^{2}_{2H}\pi_{2}\left(\phi_{2}\right)_{1,1}+\gamma_{2H}\gamma_{2V}\pi_{2}\left(\phi_{2}\right)_{2,1}+\gamma_{2H}\gamma_{2V}\pi_{2}\left(\phi_{2}\right)_{1,2}+\gamma^{2}_{2V}\pi_{2}\left(\phi_{2}\right)_{2,2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & \begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1} & \pi_{1}\left(\phi_{1}\right)_{1,2} & 0 & 0\\
+\pi_{1}\left(\phi_{1}\right)_{2,1} & \pi_{1}\left(\phi_{1}\right)_{2,2} & 0 & 0\\
+0 & 0 & \pi_{2}\left(\phi_{2}\right)_{1,1} & \pi_{2}\left(\phi_{2}\right)_{1,2}\\
+0 & 0 & \pi_{2}\left(\phi_{2}\right)_{2,1} & \pi_{2}\left(\phi_{2}\right)_{2,2}
+\end{bmatrix}\begin{bmatrix}\gamma_{1H}\\
+\gamma_{1V}\\
+\gamma_{2H}\\
+\gamma_{2V}
+\end{bmatrix}\\
+ & = & \begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1}\gamma_{1H}+\pi_{1}\left(\phi_{1}\right)_{1,2}\gamma_{1V}\\
+\pi_{1}\left(\phi_{1}\right)_{2,1}\gamma_{1H}+\pi_{1}\left(\phi_{1}\right)_{2,2}\gamma_{1V}\\
+\pi_{2}\left(\phi_{2}\right)_{1,1}\gamma_{2H}+\pi_{2}\left(\phi_{2}\right)_{1,2}\gamma_{2V}\\
+\pi_{2}\left(\phi_{2}\right)_{2,1}\gamma_{2H}+\pi_{2}\left(\phi_{2}\right)_{2,2}\gamma_{2V}
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & \begin{bmatrix}\gamma_{1H} & \gamma_{1V} & \gamma_{2H} & \gamma_{2V}\end{bmatrix}\begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1}\gamma_{1H}+\pi_{1}\left(\phi_{1}\right)_{1,2}\gamma_{1V}\\
+\pi_{1}\left(\phi_{1}\right)_{2,1}\gamma_{1H}+\pi_{1}\left(\phi_{1}\right)_{2,2}\gamma_{1V}\\
+\pi_{2}\left(\phi_{2}\right)_{1,1}\gamma_{2H}+\pi_{2}\left(\phi_{2}\right)_{1,2}\gamma_{2V}\\
+\pi_{2}\left(\phi_{2}\right)_{2,1}\gamma_{2H}+\pi_{2}\left(\phi_{2}\right)_{2,2}\gamma_{2V}
+\end{bmatrix}\\
+ & = & \gamma_{1H}\left(\frac{1}{2}\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\right)cos\left(2\phi_{1\text{ß}}\right)\gamma_{1H}+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\gamma_{1V}\right)\\
+ &  & +\gamma_{1V}\left(\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\gamma_{1H}+\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\gamma_{1V}\right)\\
+ &  & +\gamma_{2H}\left(\frac{1}{2}\left(\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)\right)cos\left(2\phi_{1\text{ß}}\right)\gamma_{2H}+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\gamma_{2V}\right)\\
+ &  & +\gamma_{2V}\left(\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\gamma_{2H}+\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{i}\right)\gamma_{2V}\right)\\
+ & = & \frac{1}{2}\gamma_{1H}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1\text{ß}}\right)\gamma_{1H}+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\gamma_{1V}\right)\\
+ &  & +\frac{1}{2}\gamma_{1V}\left(\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\gamma_{1H}+\varepsilon^{1}_{M}+\varepsilon^{1}_{m}-\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\gamma_{1V}\right)\\
+ &  & +\frac{1}{2}\gamma_{2H}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}+\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{1\text{ß}}\right)\gamma_{2H}+\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\gamma_{2V}\right)\\
+ &  & +\frac{1}{2}\gamma_{2V}\left(\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\gamma_{2H}+\varepsilon^{2}_{M}+\varepsilon^{2}_{m}-\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{i}\right)\gamma_{2V}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & \begin{bmatrix}\gamma_{1H} & \gamma_{1V} & \gamma_{2H} & \gamma_{2V}\end{bmatrix}\begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1}\gamma_{1H}+\pi_{1}\left(\phi_{1}\right)_{1,2}\gamma_{1V}\\
+\pi_{1}\left(\phi_{1}\right)_{2,1}\gamma_{1H}+\pi_{1}\left(\phi_{1}\right)_{2,2}\gamma_{1V}\\
+\pi_{2}\left(\phi_{2}\right)_{1,1}\gamma_{2H}+\pi_{2}\left(\phi_{2}\right)_{1,2}\gamma_{2V}\\
+\pi_{2}\left(\phi_{2}\right)_{2,1}\gamma_{2H}+\pi_{2}\left(\phi_{2}\right)_{2,2}\gamma_{2V}
+\end{bmatrix}\\
+ & = & \frac{1}{2}\begin{bmatrix}1 & 0\end{bmatrix}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\begin{bmatrix}1\\
+0
+\end{bmatrix}+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\begin{bmatrix}0\\
+1
+\end{bmatrix}\right)\\
+ &  & +\frac{1}{2}\begin{bmatrix}0 & 1\end{bmatrix}\left(\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\begin{bmatrix}1\\
+0
+\end{bmatrix}+\varepsilon^{1}_{M}+\varepsilon^{1}_{m}-\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\begin{bmatrix}0\\
+1
+\end{bmatrix}\right)\\
+ &  & +\frac{1}{2}\begin{bmatrix}1 & 0\end{bmatrix}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}+\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{1}\right)\begin{bmatrix}1\\
+0
+\end{bmatrix}+\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\begin{bmatrix}0\\
+1
+\end{bmatrix}\right)\\
+ &  & +\frac{1}{2}\begin{bmatrix}0 & 1\end{bmatrix}\left(\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\begin{bmatrix}1\\
+0
+\end{bmatrix}+\varepsilon^{2}_{M}+\varepsilon^{2}_{m}-\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{i}\right)\begin{bmatrix}0\\
+1
+\end{bmatrix}\right)\\
+ & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1\text{}}\right)+\varepsilon^{1}_{M}+\varepsilon^{1}_{m}-\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\right)\\
+ &  & +\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}+\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{1}\right)+\varepsilon^{2}_{M}+\varepsilon^{2}_{m}-\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{i}\right)\right)\\
+ & = & 2\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The probability 
+\begin_inset Formula $P\left(\frac{R\left(\phi\right)}{R_{0}}\right)$
+\end_inset
+
+ that both photons are transmitted by the respective polarizers is defined by the matrix element 
+\begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (II.9)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (I.7)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+P\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right) & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \label{eq:FII.9-1-1}
+\end{eqnarray}
+
+\end_inset
+
+where:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\gamma_{1}\right\rangle  & = & \left(\left\langle \gamma_{1}\right|\otimes\left\langle \gamma_{2}\right|\right)\left(\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \otimes\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle \right)\\
+ & = & \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Define 
+\begin_inset Formula $\left|\gamma_{1}\gamma_{2}\right\rangle $
+\end_inset
+
+ as :
+\begin_inset Formula 
+\begin{eqnarray}
+\left|\gamma_{1}\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left(H_{1}H_{2}-V_{1}V_{2}\right)\label{eq:FI.7-1}\\
+ & = & \frac{1}{\sqrt{2}}\left(\begin{bmatrix}1\\
+0
+\end{bmatrix}_{1}\begin{bmatrix}1\\
+0
+\end{bmatrix}_{2}-\begin{bmatrix}0\\
+1
+\end{bmatrix}_{1}\begin{bmatrix}0\\
+1
+\end{bmatrix}_{2}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray*}
+\left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle 
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Derivation 2
 \end_layout
 
 \begin_layout Standard
