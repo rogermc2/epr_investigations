@@ -2226,7 +2226,7 @@ E\left(\frac{R_{2}}{R_{0}}\right)_{\varLambda} & = & 0.499\pm0.005\label{eq:FIV.
 \end_layout
 
 \begin_layout Subsection
-Derivation 
+Derivation 1
 \end_layout
 
 \begin_layout Standard
@@ -2509,6 +2509,83 @@ Define
 \begin{eqnarray*}
 \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle 
 \end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Derivation 2
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+\left|\gamma_{1}\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left(\vert\gamma_{1H}\rangle\vert\gamma_{2H}\rangle-\vert\gamma_{1V}\rangle\vert\gamma_{2V}\rangle\right)\label{eq:FI.7-2-1}\\
+ & = & \frac{1}{\sqrt{2}}\left(\begin{bmatrix}1\\
+0
+\end{bmatrix}_{1}\begin{bmatrix}1\\
+0
+\end{bmatrix}_{2}-\begin{bmatrix}0\\
+1
+\end{bmatrix}_{1}\begin{bmatrix}0\\
+1
+\end{bmatrix}_{2}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{i}\left(\phi_{i}\right) & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\\
+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)-\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)
+\end{bmatrix}\label{eq:Fpage27-1-1}
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\gamma_{2}\right\rangle  & \equiv & \left\langle \gamma_{1}\right|\otimes\left\langle \gamma_{2}\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\right\rangle \otimes\left|\gamma_{1}\right\rangle \\
+ & = & \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{1}\right\rangle \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{1}\right\rangle \\
+ & = & \left\langle \gamma_{1}\right|\begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1} & \pi_{1}\left(\phi_{1}\right)_{1,2}\\
+\pi_{1}\left(\phi_{1}\right)_{2,1} & \pi_{1}\left(\phi_{1}\right)_{2,2}
+\end{bmatrix}\frac{1}{\sqrt{2}}\left(\begin{bmatrix}1\\
+0
+\end{bmatrix}_{1}-\begin{bmatrix}0\\
+1
+\end{bmatrix}_{1}\right)\\
+ & = & \frac{1}{\sqrt{2}}\left\langle \gamma_{1}\right|\left(\begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1}\\
+\pi_{1}\left(\phi_{1}\right)_{2,1}
+\end{bmatrix}-\begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,2}\\
+\pi_{1}\left(\phi_{1}\right)_{2,2}
+\end{bmatrix}\right)\\
+ & = & \frac{1}{\sqrt{2}}\left\langle \gamma_{1}\right|\begin{bmatrix}\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\\
+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{i}\right)-\left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\right)
+\end{bmatrix}\\
+ & = & \frac{1}{2\sqrt{2}}\left\langle \gamma_{1}\right|\begin{bmatrix}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(cos\left(2\phi_{1}\right)-sin\left(2\phi_{1}\right)\right)\\
+-\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(sin\left(2\phi_{1}\right)+cos\left(2\phi_{1}\right)\right)
+\end{bmatrix}\\
+ & = & \frac{1}{2\sqrt{2}}\frac{1}{\sqrt{2}}\left(\begin{bmatrix}1 & 0\end{bmatrix}_{1}-\begin{bmatrix}0 & 1\end{bmatrix}_{1}\right)\begin{bmatrix}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(cos\left(2\phi_{1}\right)-sin\left(2\phi_{1}\right)\right)\\
+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(sin\left(2\phi_{1}\right)+cos\left(2\phi_{1}\right)\right)-\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)
+\end{bmatrix}\\
+ & = & \frac{1}{4}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(cos\left(2\phi_{1}\right)-sin\left(2\phi_{1}\right)\right)\\
+ &  & -\frac{1}{4}\left(\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(sin\left(2\phi_{1}\right)+cos\left(2\phi_{1}\right)\right)-\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\right)\\
+ & = & \frac{1}{4}\left(2\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(cos\left(2\phi_{1}\right)-sin\left(2\phi_{1}\right)-\left(sin\left(2\phi_{1}\right)+cos\left(2\phi_{1}\right)\right)\right)\right)\\
+ & = & \frac{1}{4}\left(2\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+2\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(cos\left(2\phi_{1}\right)-sin\left(2\phi_{1}\right)\right)\right)\\
+ & = & \frac{1}{2}\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(cos\left(2\phi_{1}\right)-sin\left(2\phi_{1}\right)\right)\right)
+\end{eqnarray}
 
 \end_inset
 
