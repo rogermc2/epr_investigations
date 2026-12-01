@@ -2230,6 +2230,53 @@ Derivation 1
 \end_layout
 
 \begin_layout Standard
+The probability 
+\begin_inset Formula $P\left(\frac{R\left(\phi\right)}{R_{0}}\right)$
+\end_inset
+
+ that both photons are transmitted by the respective polarizers is defined by the matrix element 
+\begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (II.9)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (I.7)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+P\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right) & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \label{eq:FII.9-1-1}
+\end{eqnarray}
+
+\end_inset
+
+where:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\gamma_{1}\right\rangle  & = & \left(\left\langle \gamma_{1}\right|\otimes\left\langle \gamma_{2}\right|\right)\left(\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \otimes\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle \right)\\
+ & = & \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 Define 
 \begin_inset Formula $\vert\gamma_{1}\gamma_{2}\rangle\equiv\vert\gamma_{1}\rangle\otimes\vert\gamma_{2}\rangle\in\mathcal{H}_{1}\otimes\mathcal{H}_{2}$
 \end_inset
@@ -2250,33 +2297,10 @@ Define
 \begin_inset Formula $\vert\gamma_{2}\rangle$
 \end_inset
 
- respectively.
-\end_layout
-
-\begin_layout Standard
-Define:
+ respectively :
 \begin_inset Formula 
 \begin{eqnarray}
-\vert\gamma_{1H}\rangle & = & \begin{bmatrix}1\\
-0
-\end{bmatrix}_{1}\\
-\vert\gamma_{1V}\rangle & = & \begin{bmatrix}0\\
-1
-\end{bmatrix}_{1}\\
-\vert\gamma_{2H}\rangle & = & \begin{bmatrix}1\\
-0
-\end{bmatrix}_{2}\\
-\vert\gamma_{2V}\rangle & = & \begin{bmatrix}0\\
-1
-\end{bmatrix}_{2}
-\end{eqnarray}
-
-\end_inset
-
-
-\begin_inset Formula 
-\begin{eqnarray}
-\left|\gamma_{1}\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left(\vert\gamma_{1H}\rangle\vert\gamma_{2H}\rangle-\vert\gamma_{1V}\rangle\vert\gamma_{2V}\rangle\right)\label{eq:FI.7-2}\\
+\left|\gamma_{1}\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left(H_{1}H_{2}-V_{1}V_{2}\right)\label{eq:FI.7-1}\\
  & = & \frac{1}{\sqrt{2}}\left(\begin{bmatrix}1\\
 0
 \end{bmatrix}_{1}\begin{bmatrix}1\\
@@ -2380,31 +2404,54 @@ For local operators
 \end_layout
 
 \begin_layout Standard
+Define:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $A_{i}=\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $B_{i}=\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)$
+\end_inset
+
+.
 \begin_inset Formula 
 \begin{eqnarray}
- &  & \left\langle \gamma_{1}\gamma_{2}\right|\begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1} & \pi_{1}\left(\phi_{1}\right)_{1,2} & 0 & 0\\
-\pi_{1}\left(\phi_{1}\right)_{2,1} & \pi_{1}\left(\phi_{1}\right)_{2,2} & 0 & 0\\
-0 & 0 & \pi_{2}\left(\phi_{2}\right)_{1,1} & \pi_{2}\left(\phi_{2}\right)_{1,2}\\
-0 & 0 & \pi_{2}\left(\phi_{2}\right)_{2,1} & \pi_{2}\left(\phi_{2}\right)_{2,2}
+\pi_{i}\left(\phi_{i}\right) & = & \begin{bmatrix}A_{i}+B_{i}cos\left(2\phi_{i}\right) & B_{i}sin\left(2\phi_{i}\right)\\
+B_{i}sin\left(2\phi_{i}\right) & A_{i}-B_{i}cos\left(2\phi_{i}\right)
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & \left\langle \gamma_{1}\gamma_{2}\right|\begin{bmatrix}A_{1}+B_{1}cos\left(2\phi_{1}\right) & B_{1}sin\left(2\phi_{1}\right) & 0 & 0\\
+B_{1}sin\left(2\phi_{1}\right) & A_{1}-B_{1}cos\left(2\phi_{1}\right) & 0 & 0\\
+0 & 0 & A_{2}+B_{2}cos\left(2\phi_{2}\right) & B_{2}sin\left(2\phi_{2}\right)\\
+0 & 0 & B_{2}sin\left(2\phi_{2}\right) & A_{2}-B_{2}cos\left(2\phi_{2}\right)
 \end{bmatrix}\left|\gamma_{1}\gamma_{2}\right\rangle \\
- & = & \left\langle \gamma_{1}\gamma_{2}\right|\begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1} & \pi_{1}\left(\phi_{1}\right)_{1,2} & 0 & 0\\
-\pi_{1}\left(\phi_{1}\right)_{2,1} & \pi_{1}\left(\phi_{1}\right)_{2,2} & 0 & 0\\
-0 & 0 & \pi_{2}\left(\phi_{2}\right)_{1,1} & \pi_{2}\left(\phi_{2}\right)_{1,2}\\
-0 & 0 & \pi_{2}\left(\phi_{2}\right)_{2,1} & \pi_{2}\left(\phi_{2}\right)_{2,2}
+ & = & \left\langle \gamma_{1}\gamma_{2}\right|\begin{bmatrix}A_{1}+B_{1}cos\left(2\phi_{1}\right) & B_{1}sin\left(2\phi_{1}\right) & 0 & 0\\
+B_{1}sin\left(2\phi_{1}\right) & A_{1}-B_{1}cos\left(2\phi_{1}\right) & 0 & 0\\
+0 & 0 & A_{2}+B_{2}cos\left(2\phi_{2}\right) & B_{2}sin\left(2\phi_{2}\right)\\
+0 & 0 & B_{2}sin\left(2\phi_{2}\right) & A_{2}-B_{2}cos\left(2\phi_{2}\right)
 \end{bmatrix}\frac{1}{\sqrt{2}}\begin{bmatrix}1\\
 0\\
 0\\
 -1
 \end{bmatrix}\\
- & = & \frac{1}{\sqrt{2}}\left\langle \gamma_{1}\gamma_{2}\right|\begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1}\\
-\pi_{1}\left(\phi_{1}\right)_{2,1}\\
--\pi_{2}\left(\phi_{2}\right)_{1,2}\\
--\pi_{2}\left(\phi_{2}\right)_{2,2}
-\end{bmatrix}\\
- & = & \frac{1}{\sqrt{2}}\left\langle \gamma_{1}\gamma_{2}\right|\begin{bmatrix}\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\\
-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\\
--\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\\
--\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{i}\right)
+ & = & \frac{1}{\sqrt{2}}\left\langle \gamma_{1}\gamma_{2}\right|\begin{bmatrix}A_{1}+B_{1}cos\left(2\phi_{1}\right)\\
+B_{1}sin\left(2\phi_{1}\right)\\
+-B_{2}sin\left(2\phi_{2}\right)\\
+-A_{2}-B_{2}cos\left(2\phi_{2}\right)
 \end{bmatrix}
 \end{eqnarray}
 
@@ -2413,102 +2460,20 @@ For local operators
 
 \begin_inset Formula 
 \begin{eqnarray}
- &  & \left\langle \gamma_{1}\gamma_{2}\right|\begin{bmatrix}\pi_{1}\left(\phi_{1}\right)_{1,1} & \pi_{1}\left(\phi_{1}\right)_{1,2} & 0 & 0\\
-\pi_{1}\left(\phi_{1}\right)_{2,1} & \pi_{1}\left(\phi_{1}\right)_{2,2} & 0 & 0\\
-0 & 0 & \pi_{2}\left(\phi_{2}\right)_{1,1} & \pi_{2}\left(\phi_{2}\right)_{1,2}\\
-0 & 0 & \pi_{2}\left(\phi_{2}\right)_{2,1} & \pi_{2}\left(\phi_{2}\right)_{2,2}
+ &  & \left\langle \gamma_{1}\gamma_{2}\right|\begin{bmatrix}A_{1}+B_{1}cos\left(2\phi_{1}\right) & B_{1}sin\left(2\phi_{1}\right) & 0 & 0\\
+B_{1}sin\left(2\phi_{1}\right) & A_{1}-B_{1}cos\left(2\phi_{1}\right) & 0 & 0\\
+0 & 0 & A_{2}+B_{2}cos\left(2\phi_{2}\right) & B_{2}sin\left(2\phi_{2}\right)\\
+0 & 0 & B_{2}sin\left(2\phi_{2}\right) & A_{2}-B_{2}cos\left(2\phi_{2}\right)
 \end{bmatrix}\left|\gamma_{1}\gamma_{2}\right\rangle \\
- & = & \frac{1}{\sqrt{2}}\frac{1}{\sqrt{2}}\begin{bmatrix}1 & 0 & 0 & -1\end{bmatrix}\begin{bmatrix}\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\\
-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\\
--\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\\
--\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)
+ & = & \frac{1}{\sqrt{2}}\frac{1}{\sqrt{2}}\begin{bmatrix}1 & 0 & 0 & -1\end{bmatrix}\begin{bmatrix}A_{1}+B_{1}cos\left(2\phi_{1}\right)\\
+B_{1}sin\left(2\phi_{1}\right)\\
+-B_{2}sin\left(2\phi_{2}\right)\\
+-\left(A_{2}+B_{2}cos\left(2\phi_{2}\right)\right)
 \end{bmatrix}\\
- & = & \frac{1}{2}\left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
- & = & \frac{1}{4}\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)-\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)
+ & = & \frac{1}{2}\left(A_{1}+B_{1}cos\left(2\phi_{1}\right)+A_{2}+B_{2}cos\left(2\phi_{2}\right)\right)\\
+ & = & \frac{1}{2}\left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & \frac{1}{4}\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)+\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)
 \end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The probability 
-\begin_inset Formula $P\left(\frac{R\left(\phi\right)}{R_{0}}\right)$
-\end_inset
-
- that both photons are transmitted by the respective polarizers is defined by the matrix element 
-\begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
-\end_inset
-
-
-\begin_inset CommandInset citation
-LatexCommand cite
-after "equation (II.9)"
-key "Freedman1972"
-literal "false"
-
-\end_inset
-
-
-\begin_inset CommandInset citation
-LatexCommand cite
-after "equation (I.7)"
-key "Freedman1972"
-literal "false"
-
-\end_inset
-
-:
-\begin_inset Formula 
-\begin{eqnarray}
-P\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right) & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \label{eq:FII.9-1-1}
-\end{eqnarray}
-
-\end_inset
-
-where:
-\begin_inset Formula 
-\begin{eqnarray}
-\left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\gamma_{1}\right\rangle  & = & \left(\left\langle \gamma_{1}\right|\otimes\left\langle \gamma_{2}\right|\right)\left(\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \otimes\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle \right)\\
- & = & \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle 
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Define 
-\begin_inset Formula $\left|\gamma_{1}\gamma_{2}\right\rangle $
-\end_inset
-
- as :
-\begin_inset Formula 
-\begin{eqnarray}
-\left|\gamma_{1}\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left(H_{1}H_{2}-V_{1}V_{2}\right)\label{eq:FI.7-1}\\
- & = & \frac{1}{\sqrt{2}}\left(\begin{bmatrix}1\\
-0
-\end{bmatrix}_{1}\begin{bmatrix}1\\
-0
-\end{bmatrix}_{2}-\begin{bmatrix}0\\
-1
-\end{bmatrix}_{1}\begin{bmatrix}0\\
-1
-\end{bmatrix}_{2}\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\begin{eqnarray*}
-\left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{2}\right\rangle \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{1}\right\rangle 
-\end{eqnarray*}
 
 \end_inset
 
