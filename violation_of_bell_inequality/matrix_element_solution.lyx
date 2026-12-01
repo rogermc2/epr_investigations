@@ -1,0 +1,793 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+In pure linear algebra terms,
+ a two-photon state is a 4-dimensional column vector and any two-photon operator is a 4×4 matrix.
+\end_layout
+
+\begin_layout Standard
+Calculating an expectation value is standard matrix-vector multiplication:
+ 
+\begin_inset Formula $\mathbf{v}^{\dagger}M\mathbf{v}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+Define the Basis and State Vector
+\end_layout
+
+\begin_layout Standard
+Each photon lives in a 2-dimensional complex vector space 
+\begin_inset Formula $\mathbb{C}^{2}$
+\end_inset
+
+ with basis vectors:
+\begin_inset Formula 
+\begin{eqnarray*}
+|H\rangle & = & \left(\begin{matrix}1\\
+0
+\end{matrix}\right)\\
+|V\rangle & = & \left(\begin{matrix}0\\
+1
+\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For two photons,
+ take the Kronecker (tensor) product 
+\begin_inset Formula $\otimes$
+\end_inset
+
+ to build a 4-dimensional basis:
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\vert H_{1}H_{2}\rangle=\begin{pmatrix}1\\
+0
+\end{pmatrix}\otimes\begin{pmatrix}1\\
+0
+\end{pmatrix}=\begin{pmatrix}1\\
+0\\
+0\\
+0
+\end{pmatrix}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\vert{}H_{1}V_{2}\rangle=\begin{pmatrix}1\\
+0
+\end{pmatrix}\otimes\begin{pmatrix}0\\
+1
+\end{pmatrix}=\begin{pmatrix}0\\
+1\\
+0\\
+0
+\end{pmatrix}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\vert{}V_{1}H_{2}\rangle=\begin{pmatrix}0\\
+1
+\end{pmatrix}\otimes\begin{pmatrix}1\\
+0
+\end{pmatrix}=\begin{pmatrix}0\\
+0\\
+1\\
+0
+\end{pmatrix}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\vert{}V_{1}V_{2}\rangle=\begin{pmatrix}0\\
+1
+\end{pmatrix}\otimes\begin{pmatrix}0\\
+1
+\end{pmatrix}=\begin{pmatrix}0\\
+0\\
+0\\
+1
+\end{pmatrix}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The state 
+\begin_inset Formula $\vert\Psi\rangle=\frac{1}{\sqrt{2}}\big(\vert{}H_{1}H_{2}\rangle-\vert V_{1}V_{2}\rangle\big)$
+\end_inset
+
+ is the column vector:
+\begin_inset Formula 
+\begin{eqnarray*}
+\mathbf{v} & = & \frac{1}{\sqrt{2}}\left(\begin{matrix}1\\
+0\\
+0\\
+-1
+\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Its conjugate transpose 
+\begin_inset Formula $(bra\ensuremath{\langle\Psi\vert})$
+\end_inset
+
+ is the row vector:
+\begin_inset Formula 
+\begin{eqnarray*}
+\mathbf{v}^{\dag} & = & \frac{1}{\sqrt{2}}\left(\begin{matrix}1 & 0 & 0 & -1\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Build the 4×4 Operator Matrix
+\end_layout
+
+\begin_layout Standard
+A joint observable acting on photon 1 (matrix 
+\begin_inset Formula $A$
+\end_inset
+
+) and photon 2 (matrix 
+\begin_inset Formula $B$
+\end_inset
+
+) is the Kronecker product 
+\begin_inset Formula $M=A\otimes B$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Example A:
+ 
+\begin_inset Formula $Z_{1}\otimes Z_{2}$
+\end_inset
+
+ (Horizontal/Vertical Correlation)
+\end_layout
+
+\begin_layout Standard
+Using the 2×2 matrix 
+\begin_inset Formula $Z=\begin{pmatrix}1 & 0\\
+0 & -1
+\end{pmatrix}$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray*}
+M_{ZZ} & = & Z\otimes Z\\
+ & = & \left(\begin{matrix}1\cdot Z & 0\cdot Z\\
+0\cdot Z & -1\cdot Z
+\end{matrix}\right)\\
+ & = & \left(\begin{matrix}1 & 0 & 0 & 0\\
+0 & -1 & 0 & 0\\
+0 & 0 & -1 & 0\\
+0 & 0 & 0 & 1
+\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Example B:
+ 
+\begin_inset Formula $X_{1}\otimes X_{2}$
+\end_inset
+
+ (Diagonal/Anti-diagonal Correlation)
+\end_layout
+
+\begin_layout Standard
+Using the 2×2 matrix 
+\begin_inset Formula $X=\begin{pmatrix}0 & 1\\
+1 & 0
+\end{pmatrix}$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray*}
+M_{XX} & = & X\otimes X\\
+ & = & \left(\begin{matrix}0\cdot X & 1\cdot X\\
+1\cdot X & 0\cdot X
+\end{matrix}\right)\\
+ & = & \left(\begin{matrix}0 & 0 & 0 & 1\\
+0 & 0 & 1 & 0\\
+0 & 1 & 0 & 0\\
+1 & 0 & 0 & 0
+\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Multiply 
+\begin_inset Formula $\mathbf{v}^{\dagger}M\mathbf{v}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Now evaluate the expectation value using ordinary matrix multiplication:
+\end_layout
+
+\begin_layout Standard
+For
+\begin_inset Formula $M_{ZZ}$
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Enumerate
+Multiply 
+\begin_inset Formula $M_{ZZ}\mathbf{v}$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray*}
+M_{ZZ}\mathbf{v} & = & \left(\begin{matrix}1 & 0 & 0 & 0\\
+0 & -1 & 0 & 0\\
+0 & 0 & -1 & 0\\
+0 & 0 & 0 & 1
+\end{matrix}\right)\frac{1}{\sqrt{2}}\left(\begin{matrix}1\\
+0\\
+0\\
+-1
+\end{matrix}\right)\\
+ & = & \frac{1}{\sqrt{2}}\left(\begin{matrix}1\\
+0\\
+0\\
+-1
+\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Enumerate
+Multiply on the left by 
+\begin_inset Formula $\mathbf{v}^{\dag}$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray*}
+\mathbf{v}^{\dag}M_{ZZ}\mathbf{v} & = & \frac{1}{2}\left(\begin{matrix}1 & 0 & 0 & -1\end{matrix}\right)\left(\begin{matrix}1\\
+0\\
+0\\
+-1
+\end{matrix}\right)\\
+ & = & \frac{1}{2}\big(1\cdot1+0+0+(-1)(-1)\big)\\
+ & = & \mathbf{+1}
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $M_{XX}$
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Enumerate
+Multiply 
+\begin_inset Formula $M_{XX}\mathbf{v}$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray*}
+M_{XX}\mathbf{v} & = & \left(\begin{matrix}0 & 0 & 0 & 1\\
+0 & 0 & 1 & 0\\
+0 & 1 & 0 & 0\\
+1 & 0 & 0 & 0
+\end{matrix}\right)\frac{1}{\sqrt{2}}\left(\begin{matrix}1\\
+0\\
+0\\
+-1
+\end{matrix}\right)\\
+ & = & \frac{1}{\sqrt{2}}\left(\begin{matrix}-1\\
+0\\
+0\\
+1
+\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Enumerate
+Multiply on the left by 
+\begin_inset Formula $\mathbf{v}^{\dag}$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray*}
+\mathbf{v}^{\dag}M_{XX}\mathbf{v} & = & \frac{1}{2}\left(\begin{matrix}1 & 0 & 0 & -1\end{matrix}\right)\left(\begin{matrix}-1\\
+0\\
+0\\
+1
+\end{matrix}\right)\\
+ & = & \frac{1}{2}\big(1(-1)+0+0+(-1)(1)\big)\\
+ & = & \mathbf{-1}
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Why Did 
+\begin_inset Formula $\langle0\vert$
+\end_inset
+
+ Disappear?
+\end_layout
+
+\begin_layout Standard
+In this fixed-particle-number linear algebra picture the Hilbert space is restricted to the 2-photon subspace 
+\begin_inset Formula $\mathbb{C}^{2}\otimes\mathbb{C}^{2}\cong\mathbb{C}^{4}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+Every vector in 
+\begin_inset Formula $\mathbb{C}^{4}$
+\end_inset
+
+ automatically represents a 2-photon state.
+\end_layout
+
+\begin_layout Itemize
+Any physical observable that keeps two photons in the system is a 
+\begin_inset Formula $4\times4$
+\end_inset
+
+ matrix mapping 
+\begin_inset Formula $\mathbb{C}^{4}\to\mathbb{C}^{4}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Formula $\langle0\vert$
+\end_inset
+
+ is only needed earlier because annihilation operators shrink the dimension of the space (mapping a 2-photon vector in 
+\begin_inset Formula $\mathbb{C}^{4}$
+\end_inset
+
+ down to a 0-photon scalar in 
+\begin_inset Formula $\ensuremath{\mathbb{C}^{1}})$
+\end_inset
+
+ whereas number-conserving operators stay strictly inside 
+\begin_inset Formula $\mathbb{C}^{4}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+4 × 4 Matrix Construction
+\end_layout
+
+\begin_layout Standard
+To construct the 4 × 4 matrix for two linear polarizers at angles 
+\begin_inset Formula $θ₁$
+\end_inset
+
+ and 
+\begin_inset Formula $θ₂$
+\end_inset
+
+,
+ first build the 2 × 2 projection matrix for a single polarizer then take their Kronecker product 
+\begin_inset Formula $P(\theta_{1})\otimes P(\theta_{2})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Single-Photon Polarizer Matrix (2 × 2)
+\end_layout
+
+\begin_layout Standard
+A linear polarizer oriented at angle 
+\begin_inset Formula $θ$
+\end_inset
+
+ projects onto the unit polarization vector:
+\begin_inset Formula 
+\begin{eqnarray*}
+\mathbf{u}(\theta) & = & \left(\begin{matrix}\cos\theta\\
+\sin\theta
+\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In linear algebra,
+ the orthogonal projector onto a unit vector 
+\begin_inset Formula $\mathbf{u}$
+\end_inset
+
+ is the outer product 
+\begin_inset Formula $P(\theta)=\mathbf{u}(\theta)\mathbf{u}(\theta)^{\dagger}$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray*}
+P(\theta) & = & \left(\begin{matrix}\cos\theta\\
+\sin\theta
+\end{matrix}\right)\left(\begin{matrix}\cos\theta & \sin\theta\end{matrix}\right)\\
+ & = & \left(\begin{matrix}\cos^{2}\theta & \cos\theta\sin\theta\\
+\sin\theta\cos\theta & \sin^{2}\theta
+\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+(Notice that 
+\begin_inset Formula $P(θ)²=P(θ)$
+\end_inset
+
+,
+ meaning passing through the same polarizer twice does nothing further.)
+\end_layout
+
+\begin_layout Subsection
+Two-Photon Polarizer Matrix (4 × 4)
+\end_layout
+
+\begin_layout Standard
+When photon 1 passes through a polarizer at 
+\begin_inset Formula $θ₁$
+\end_inset
+
+ and photon 2 passes through a polarizer at 
+\begin_inset Formula $θ₂$
+\end_inset
+
+,
+ the joint 4 × 4 matrix is 
+\begin_inset Formula $M_{\text{pol}}(\theta_{1},\theta_{2})=P(\theta_{1})\otimes P(\theta_{2})$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray*}
+M_{\text{pol}}(\theta_{1},\theta_{2}) & = & \left(\begin{matrix}c^{2}_{1}P(\theta_{2}) & c_{1}s_{1}P(\theta_{2})\\
+s_{1}c_{1}P(\theta_{2}) & s^{2}_{1}P(\theta_{2})
+\end{matrix}\right)\\
+ & = & \left(\begin{matrix}c^{2}_{1}c^{2}_{2} & c^{2}_{1}c_{2}s_{2} & c_{1}s_{1}c^{2}_{2} & c_{1}s_{1}c_{2}s_{2}\\
+c^{2}_{1}s_{2}c_{2} & c^{2}_{1}s^{2}_{2} & c_{1}s_{1}s_{2}c_{2} & c_{1}s_{1}s^{2}_{2}\\
+s_{1}c_{1}c^{2}_{2} & s_{1}c_{1}c_{2}s_{2} & s^{2}_{1}c^{2}_{2} & s^{2}_{1}c_{2}s_{2}\\
+s_{1}c_{1}s_{2}c_{2} & s_{1}c_{1}s^{2}_{2} & s^{2}_{1}s_{2}c_{2} & s^{2}_{1}s^{2}_{2}
+\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+(using shorthand 
+\begin_inset Formula $c_{k}=\cos\theta_{k}$
+\end_inset
+
+ and
+\begin_inset Formula $\ensuremath{s_{k}=\sin\theta_{k}})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+More compactly,
+ because 
+\begin_inset Formula $(A\otimes B)=(\mathbf{u}_{1}\mathbf{u}^{\dagger}_{1})\otimes(\mathbf{u}_{2}\mathbf{u}^{\dagger}_{2})=(\mathbf{u}_{1}\otimes\mathbf{u}_{2})(\mathbf{u}_{1}\otimes\mathbf{u}_{2})^{\dagger}$
+\end_inset
+
+ this 4 × 4 matrix is a rank-1 outer product 
+\begin_inset Formula $\mathbf{U}\mathbf{U}^{\dagger}$
+\end_inset
+
+ of the 4-component vector:
+\begin_inset Formula 
+\begin{eqnarray*}
+\mathbf{U}(\theta_{1},\theta_{2}) & = & \mathbf{u}(\theta_{1})\otimes\mathbf{u}(\theta_{2})\\
+ & = & \left(\begin{matrix}\cos\theta_{1}\cos\theta_{2}\\
+\cos\theta_{1}\sin\theta_{2}\\
+\sin\theta_{1}\cos\theta_{2}\\
+\sin\theta_{1}\sin\theta_{2}
+\end{matrix}\right)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Evaluate The State 
+\begin_inset Formula $\mathbf{v}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Using the state vector 
+\begin_inset Formula $\mathbf{v}=\frac{1}{\sqrt{2}}\begin{pmatrix}1 & 0 & 0 & -1\end{pmatrix}^{T}$
+\end_inset
+
+,
+ the coincidence detection probability is 
+\begin_inset Formula $\mathbf{v}^{\dagger}M_{\text{pol}}(\theta_{1},\theta_{2})\mathbf{v}$
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Standard
+1.
+ Inner product 
+\begin_inset Formula $\mathbf{U}^{\dag}\mathbf{v}$
+\end_inset
+
+ (this is the transition amplitude 
+\begin_inset Formula $\mathcal{A}(\theta_{1},\theta_{2})$
+\end_inset
+
+):
+\begin_inset Formula 
+\begin{eqnarray*}
+\mathbf{U}^{\dag}\mathbf{v} & = & \frac{1}{\sqrt{2}}\left(\begin{matrix}c_{1}c_{2} & c_{1}s_{2} & s_{1}c_{2} & s_{1}s_{2}\end{matrix}\right)\left(\begin{matrix}1\\
+0\\
+0\\
+-1
+\end{matrix}\right)\\
+ & = & \frac{1}{\sqrt{2}}(\cos\theta_{1}\cos\theta_{2}-\sin\theta_{1}\sin\theta_{2})\\
+ & = & \frac{1}{\sqrt{2}}\cos(\theta_{1}+\theta_{2})
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+2.
+ The full expectation value 
+\begin_inset Formula $\mathbf{v}^{\dagger}(\mathbf{U}\mathbf{U}^{\dagger})\mathbf{v}=\vert\mathbf{U}^{\dagger}\mathbf{v}\vert{}^{2}$
+\end_inset
+
+ (coincidence probability):
+\begin_inset Formula 
+\begin{eqnarray*}
+\mathbf{v}^{\dag}M_{\text{pol}}(\theta_{1},\theta_{2})\mathbf{v} & = & \frac{1}{2}\cos^{2}(\theta_{1}+\theta_{2})
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Summary:
+ Polarizer vs.
+ Pauli Observable
+\end_layout
+
+\begin_layout Itemize
+Polarizer 
+\begin_inset Formula $P(θ)$
+\end_inset
+
+:
+ 
+\begin_inset Newline newline
+\end_inset
+
+Eigenvalues 1 (transmitted) and 0 (absorbed/blocked).
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\mathbf{v}^{\dagger}(P_{1}\otimes P_{2})\mathbf{v}$
+\end_inset
+
+ gives a probability between 0 and 1.
+\end_layout
+
+\begin_layout Itemize
+Pauli Matrix 
+\begin_inset Formula $σ(θ)=2P(θ)-I$
+\end_inset
+
+:
+ 
+\begin_inset Newline newline
+\end_inset
+
+Eigenvalues +1 and -1 (e.g.,
+ a polarizing beam splitter with two detectors).
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\mathbf{v}^{\dagger}(\sigma_{1}\otimes\sigma_{2})\mathbf{v}=\cos(2(\theta_{1}+\theta_{2}))$
+\end_inset
+
+ gives a correlation value between -1 and +1.
+\end_layout
+
+\end_body
+\end_document
