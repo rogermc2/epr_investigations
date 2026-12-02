@@ -192,7 +192,7 @@ The joint action of the two polarizers
 \end_layout
 
 \begin_layout Standard
-We can now obtain the joint transmission operator by ordinary matrix multiplication of the two four-dimensional operators:
+We can obtain the joint transmission operator by ordinary matrix multiplication of the two four-dimensional operators:
 \begin_inset Formula 
 \begin{eqnarray}
 \Pi_{1}\Pi_{2} & = & \left(\mathcal{\pi}_{1}\otimes I_{2}\right)\left(I_{1}\otimes\mathcal{\pi}_{2}\right)
@@ -257,7 +257,7 @@ What happens when one polarizer is removed?
 \end_layout
 
 \begin_layout Standard
-Using previous notation,
+Using previous notation:
 \begin_inset Formula 
 \begin{eqnarray}
 \pi_{1} & = & \begin{bmatrix}C_{1} & S_{1}\\
@@ -268,31 +268,6 @@ S_{1} & D_{1}
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-
-\backslash
-
-\backslash
-[ 
-\backslash
-pi_1= 
-\backslash
-begin{pmatrix} C_1&S_1
-\backslash
-
-\backslash
-
-\backslash
- S_1&D_1 
-\backslash
-end{pmatrix}.
- 
-\backslash
-
-\backslash
-]
 \end_layout
 
 \begin_layout Standard
@@ -310,30 +285,7 @@ I_{2} & = & \begin{bmatrix}1 & 0\\
 \end_layout
 
 \begin_layout Standard
-
-\backslash
-
-\backslash
-[ I_2= 
-\backslash
-begin{pmatrix} 1&0
-\backslash
-
-\backslash
-
-\backslash
- 0&1 
-\backslash
-end{pmatrix}.
- 
-\backslash
-
-\backslash
-]
-\end_layout
-
-\begin_layout Standard
-Consequently,
+Consequently:
 \begin_inset Formula 
 \begin{eqnarray}
 \pi_{1}\otimes I_{2} & = & \begin{bmatrix}C_{1}I_{2} & S_{1}I_{2}\\
@@ -545,7 +497,7 @@ Using a two-photon state:
 \end_layout
 
 \begin_layout Standard
-the transmission probability with polarizer 2 removed is:
+The transmission probability with polarizer 2 removed is:
 \begin_inset Formula 
 \begin{eqnarray}
 P_{1} & = & \left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\otimes I_{2}\left|\gamma_{1}\gamma_{2}\right\rangle 

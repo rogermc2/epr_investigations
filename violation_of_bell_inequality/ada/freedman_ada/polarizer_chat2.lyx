@@ -395,12 +395,12 @@ This matches Freedman and Clauser's experimental measurement (
 Would you like to expand this further by adding:
 \end_layout
 
-\begin_layout Standard
-• Full 4-channel state vector evolution (2x2 density matrix or 4-component biphoton state) instead of sequential collapse
+\begin_layout Itemize
+Full 4-channel state vector evolution (2x2 density matrix or 4-component biphoton state) instead of sequential collapse
 \end_layout
 
-\begin_layout Standard
-• Detector quantum efficiencies (
+\begin_layout Itemize
+Detector quantum efficiencies (
 \begin_inset Formula $η₁=0.1$
 \end_inset
 
@@ -412,8 +412,8 @@ Would you like to expand this further by adding:
 ) and background dark counts (75 and 200 counts/sec) from the RCA photomultiplier tubes in Freedman's setup
 \end_layout
 
-\begin_layout Standard
-• Solid-angle depolarization correction (F = 0.99) from the f/0.8 aspheric lenses
+\begin_layout Itemize
+•Solid-angle depolarization correction (F = 0.99) from the f/0.8 aspheric lenses
 \end_layout
 
 \begin_layout Standard
