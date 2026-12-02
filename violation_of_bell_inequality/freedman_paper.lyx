@@ -2226,7 +2226,7 @@ E\left(\frac{R_{2}}{R_{0}}\right)_{\varLambda} & = & 0.499\pm0.005\label{eq:FIV.
 \end_layout
 
 \begin_layout Subsection
-Derivation 1
+Derivation
 \end_layout
 
 \begin_layout Standard
@@ -2569,6 +2569,82 @@ Therefore:
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle  & = & \frac{1}{4}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{4}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+One Polarizer Removed
+\end_layout
+
+\begin_layout Standard
+The transmission probability for both photons with polarizer 2 removed is given by:
+\begin_inset Formula 
+\begin{eqnarray}
+P_{1} & = & \left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\otimes I_{2}\left|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & \frac{1}{2}\begin{bmatrix}1 & 0 & 0 & -1\end{bmatrix}\begin{bmatrix}C_{1} & 0 & S_{1} & 0\\
+0 & C_{1} & 0 & 0\\
+S_{1} & 0 & D_{1} & 0\\
+0 & S_{1} & 0 & D_{1}
+\end{bmatrix}\begin{bmatrix}1\\
+0\\
+0\\
+-1
+\end{bmatrix}\\
+ & = & \frac{1}{2}\begin{bmatrix}1 & 0 & 0 & -1\end{bmatrix}\begin{bmatrix}C_{1}\\
+-S_{1}\\
+S_{1}\\
+-D_{1}
+\end{bmatrix}\\
+ & = & \frac{1}{2}\left(C_{1}+D_{1}\right)\\
+ & = & \frac{1}{2}\left(A_{1}+B_{1}Cos\left(2\phi_{1}\right)+A_{1}-B_{1}Cos\left(2\phi_{1}\right)\right)\\
+ & = & A_{1}\\
+ & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Similarly:
+\begin_inset Formula 
+\begin{eqnarray}
+P_{2} & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Both Polarizers Removed
+\end_layout
+
+\begin_layout Standard
+If both polarizers are removed the composite operator is:
+\begin_inset Formula 
+\begin{eqnarray}
+I_{1}\otimes I_{2} & = & I_{4}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Ttherefore:
+\begin_inset Formula 
+\begin{eqnarray}
+P_{0} & = & \left\langle \gamma_{1}\gamma_{2}\right|I_{4}\left|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & \left\langle \gamma_{1}\gamma_{2}|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & 1
 \end{eqnarray}
 
 \end_inset

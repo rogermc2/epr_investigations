@@ -1,0 +1,934 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Tensor Product Representing Polarizers
+\end_layout
+
+\begin_layout Standard
+This is a very interesting question because it gets to the physical meaning of the tensor product of operators,
+ rather than merely the mechanics of constructing the Kronecker matrix.
+\end_layout
+
+\begin_layout Standard
+The key to resolving your difficulty is that removing a polarizer corresponds to replacing its transmission operator with the identity operator,
+ not the zero operator.
+\end_layout
+
+\begin_layout Section
+Physical meaning of the tensor product
+\end_layout
+
+\begin_layout Standard
+Consider the two Hilbert spaces 
+\begin_inset Formula $\mathcal{H}_{1}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\mathcal{H}_{2}$
+\end_inset
+
+ associated with photons 1 and 2 respectively.
+\end_layout
+
+\begin_layout Standard
+The composite Hilbert space is 
+\begin_inset Formula $\mathcal{H}_{1}\otimes\mathcal{H}_{2}$
+\end_inset
+
+ .
+\end_layout
+
+\begin_layout Standard
+The individual transmission operators are 
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{1} & : & \mathcal{H}_{1}\rightarrow\mathcal{H}_{1}\\
+\pi_{2} & : & \mathcal{H}_{2}\rightarrow\mathcal{H}_{2}
+\end{eqnarray}
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+However,
+ neither of these 
+\begin_inset Formula $(2\times2)$
+\end_inset
+
+ matrices can directly operate on a four-dimensional composite state vector.
+\end_layout
+
+\begin_layout Standard
+To represent the action of each polarizer 1 alone on the composite Hilbert space construct
+\begin_inset Formula 
+\begin{eqnarray}
+\Pi_{1} & = & \mathcal{H}_{1}\otimes I_{2}\\
+\Pi_{2} & = & \mathcal{H}_{2}\otimes I_{2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The identity operator represents the absence of any polarization selection on the other photon.
+\end_layout
+
+\begin_layout Standard
+The polarizers remain in place in all three experimental configurations.
+ 
+\end_layout
+
+\begin_layout Section
+The joint action of the two polarizers
+\end_layout
+
+\begin_layout Standard
+We can now obtain the joint transmission operator by ordinary matrix multiplication of the two four-dimensional operators:
+\begin_inset Formula 
+\begin{eqnarray}
+\Pi_{1}\Pi_{2} & = & \left(\mathcal{\pi}_{1}\otimes I_{2}\right)\left(I_{1}\otimes\mathcal{\pi}_{2}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Using the mixed-product property of Kronecker products,
+\begin_inset Formula 
+\begin{eqnarray}
+\left(A\otimes B\right) & = & \left(AC\right)\otimes\left(BD\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+we obtain:
+\begin_inset Formula 
+\begin{eqnarray}
+\Pi_{1}\Pi_{2} & = & \left(\mathcal{\pi}_{1}I_{1}\right)\otimes\left(I_{2}\mathcal{\pi}_{2}\right)\\
+ & = & \mathcal{\pi}_{1}\otimes\mathcal{\pi}_{2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This is perhaps the most physically meaningful way of arriving at the Kronecker product in Freedman's equation (II.9).
+\end_layout
+
+\begin_layout Standard
+Each polarizer acts locally on its respective photon while both operators are represented in the composite Hilbert space.
+\end_layout
+
+\begin_layout Standard
+Notice also that:
+\begin_inset Formula 
+\begin{eqnarray}
+\Pi_{1}\Pi_{2} & = & \Pi_{2}\Pi_{1}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The two local operators commute because they act on different subsystems.
+\end_layout
+
+\begin_layout Section
+What happens when one polarizer is removed?
+\end_layout
+
+\begin_layout Standard
+Using previous notation,
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{1} & = & \begin{bmatrix}C_{1} & S_{1}\\
+S_{1} & D_{1}
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+pi_1= 
+\backslash
+begin{pmatrix} C_1&S_1
+\backslash
+
+\backslash
+
+\backslash
+ S_1&D_1 
+\backslash
+end{pmatrix}.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Removing polarizer 2 means replacing its transmission operator by:
+\begin_inset Formula 
+\begin{eqnarray}
+I_{2} & = & \begin{bmatrix}1 & 0\\
+0 & 1
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ I_2= 
+\backslash
+begin{pmatrix} 1&0
+\backslash
+
+\backslash
+
+\backslash
+ 0&1 
+\backslash
+end{pmatrix}.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Consequently,
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{1}\otimes I_{2} & = & \begin{bmatrix}C_{1}I_{2} & S_{1}I_{2}\\
+S_{1}I_{2} & D_{1}I_{2}
+\end{bmatrix}\\
+ & = & \begin{bmatrix}C_{1} & 0 & S_{1} & 0\\
+0 & C_{1} & 0 & 0\\
+S_{1} & 0 & D_{1} & 0\\
+0 & S_{1} & 0 & D_{1}
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The resulting operator is certainly not zero.
+ It still contains all the information about polarizer 1.
+\end_layout
+
+\begin_layout Standard
+On the other hand,
+ had you replaced polarizer 2 by the zero matrix,
+ you would indeed obtain:
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{1}\otimes0_{2} & = & 0_{4}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+However,
+ the physical interpretation of the zero operator is a completely opaque element that transmits neither polarization rather than the absence of a polarizer.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="2">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Physical configuration 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Transmission operator
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Polarizer present 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\pi_{i}\left(\phi_{i}\right)$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Polarizer removed
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $I_{i}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Completely opaque obstruction
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $0_{i}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+If one photon is completely blocked,
+ no coincidence can occur,
+ regardless of the orientation of the other polarizer.
+\end_layout
+
+\begin_layout Section
+Evaluating Freedman's single-polarizer matrix element
+\end_layout
+
+\begin_layout Standard
+This leads rather nicely to the expressions for 
+\begin_inset Formula $\frac{R_{1}}{R_{0}}$
+\end_inset
+
+ and 
+\begin_inset Formula $\frac{R_{2}}{R_{0}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Using a two-photon state:
+\begin_inset Formula 
+\begin{eqnarray}
+\left|\gamma_{1}\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\begin{bmatrix}1\\
+0\\
+0\\
+-1
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+the transmission probability with polarizer 2 removed is:
+\begin_inset Formula 
+\begin{eqnarray}
+P_{1} & = & \left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\otimes I_{2}\left|\gamma_{1}\gamma_{2}\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Explicitly,
+\begin_inset Formula 
+\begin{eqnarray}
+P_{1} & = & \frac{1}{2}\begin{bmatrix}1 & 0 & 0 & -1\end{bmatrix}\begin{bmatrix}C_{1} & 0 & S_{1} & 0\\
+0 & C_{1} & 0 & 0\\
+S_{1} & 0 & D_{1} & 0\\
+0 & S_{1} & 0 & D_{1}
+\end{bmatrix}\begin{bmatrix}1\\
+0\\
+0\\
+-1
+\end{bmatrix}\\
+ & = & \frac{1}{2}\begin{bmatrix}1 & 0 & 0 & -1\end{bmatrix}\begin{bmatrix}C_{1}\\
+-S_{1}\\
+S_{1}\\
+-D_{1}
+\end{bmatrix}\\
+ & = & \frac{1}{2}\left(C_{1}+D_{1}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Substituting definitions:
+\begin_inset Formula 
+\begin{eqnarray}
+P_{1} & = & \frac{1}{2}\left(A_{1}+B_{1}Cos\left(2\phi_{1}\right)+A_{1}-B_{1}Cos\left(2\phi_{1}\right)\right)\\
+ & = & A_{1}\\
+ & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Similarly:
+\begin_inset Formula 
+\begin{eqnarray}
+P_{2} & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+These are the quantum-mechanical probabilities that Freedman associates with the normalized single-polarizer coincidence rates.
+\end_layout
+
+\begin_layout Standard
+It is particularly interesting that the dependence on the polarizer angle disappears entirely.
+\end_layout
+
+\begin_layout Section
+Removing both polarizers
+\end_layout
+
+\begin_layout Standard
+If both polarizers are removed,
+ the composite operator becomes:
+\begin_inset Formula 
+\begin{eqnarray}
+I_{1}\otimes I_{2} & = & I_{4}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The matrix element is therefore:
+\begin_inset Formula 
+\begin{eqnarray}
+P_{0} & = & \left\langle \gamma_{1}\gamma_{2}\right|I_{4}\left|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & \left\langle \gamma_{1}\gamma_{2}|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & 1
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This is simply a consequence of the normalization of the two-photon state.
+ It does not imply that the actual polarizers have unit detection efficiency.
+\end_layout
+
+\begin_layout Section
+All four experimental configurations
+\end_layout
+
+\begin_layout Standard
+We can now express all four of Freedman's experimental configurations within a single linear algebra framework.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Rate
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Composite transmission operator
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Expectation
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $R\left(\phi\right)$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\pi_{1}\otimes\pi_{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $A_{1}A_{2}+B_{1}B_{2}Cos\left(2\phi\right)$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $R_{1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\pi_{1}\otimes I_{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $A_{1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $R_{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $I_{1}\otimes\pi_{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $A_{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $R_{0}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $I_{1}\otimes I_{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $1$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The last column contains 
+\bar under
+theoretical
+\bar default
+ transmission probabilities not measured coincidence rates.
+ Identifying these probabilities with the corresponding normalized rates requires experimental normalization assumptions.
+\end_layout
+
+\begin_layout Section
+A particularly useful linear algebra interpretation
+\end_layout
+
+\begin_layout Standard
+For any product basis state 
+\begin_inset Formula $\left|u\right\rangle \otimes\left|v\right\rangle $
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+\left(\pi_{1}\otimes I_{2}\right)\left(\left|u\right\rangle \otimes\left|v\right\rangle \right) & = & \left(\pi_{1}\left|u\right\rangle \right)\otimes\left|v\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The second factor is left unchanged.
+\end_layout
+
+\begin_layout Standard
+This is the simplest mathematical expression of the physical meaning of removing a polarizer.
+\end_layout
+
+\begin_layout Standard
+Removing a physical component from one photon path does not remove that photon's Hilbert space from the composite system.
+ It merely replaces the corresponding transmission operator with the identity operator.
+\end_layout
+
+\begin_layout Standard
+This development would be worth including in your paper as it provides a unified derivation of all four theoretical transmission probabilities from the same two-photon state without requiring any change to the underlying Hilbert space.
+\end_layout
+
+\end_body
+\end_document

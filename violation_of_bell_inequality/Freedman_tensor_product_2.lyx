@@ -1,0 +1,498 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+The difficulty with tensor products is that the mathematical representation can obscure what is actually a rather straightforward physical arrangement.
+\end_layout
+
+\begin_layout Standard
+There is a distinction between three linear algebra operations that should help considerably with calculations.
+\end_layout
+
+\begin_layout Section
+Ordinary matrix multiplication —
+ successive actions
+\end_layout
+
+\begin_layout Standard
+Suppose two optical elements,
+ represented by amplitude operators A and 
+\begin_inset Formula $B$
+\end_inset
+
+ act successively on the same photon.
+\end_layout
+
+\begin_layout Standard
+The resulting state is:
+\begin_inset Formula 
+\begin{eqnarray}
+\left|\psi'\right\rangle  & = & A\left|\psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Everything takes place within the same Hilbert space:
+\begin_inset Formula 
+\begin{eqnarray}
+A,B:\mathcal{H} & \rightarrow & \mathcal{H}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Ordinary matrix multiplication represents the composition of successive transformations.
+\end_layout
+
+\begin_layout Section
+Tensor product —
+ actions on separate subsystems
+\end_layout
+
+\begin_layout Standard
+Now consider two photons each encountering its own optical element:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+A:\mathcal{H}_{1} & \rightarrow & \mathcal{H}_{1}\\
+B:\mathcal{H}_{2} & \rightarrow & \mathcal{H}_{2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Their joint action is represented by:
+\begin_inset Formula 
+\begin{eqnarray}
+A\otimes B:\mathcal{H}_{1}\otimes\mathcal{H}_{2} & \rightarrow & \mathcal{H}_{1}\otimes\mathcal{H}_{2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The tensor product allows both photons to be described as a single composite physical system while preserving the distinction between their individual state spaces.
+\end_layout
+
+\begin_layout Standard
+This is precisely the situation in Freedman's experiment.
+\end_layout
+
+\begin_layout Section
+Direct sum —
+ alternative subspaces
+\end_layout
+
+\begin_layout Standard
+The direct sum 
+\begin_inset Formula $\mathcal{H}_{1}\oplus\mathcal{H}_{2}$
+\end_inset
+
+ instead describes vectors of the form 
+\begin_inset Formula $\begin{bmatrix}\left|u\right\rangle \\
+\left|v\right\rangle 
+\end{bmatrix}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+An operator of the form 
+\begin_inset Formula $A\oplus B=\begin{bmatrix}A & 0\\
+0 & B
+\end{bmatrix}$
+\end_inset
+
+ acts separately on the two components.
+\end_layout
+
+\begin_layout Standard
+A physical example would be a single photon that can occupy either of two distinct spatial paths with a polarization transformation associated with each path.
+\end_layout
+
+\begin_layout Standard
+That is a fundamentally different situation from having two photons each occupying its respective path.
+\end_layout
+
+\begin_layout Section
+Why the dimensionality can be misleading
+\end_layout
+
+\begin_layout Standard
+For two vector spaces of dimensions 
+\begin_inset Formula $m$
+\end_inset
+
+ and 
+\begin_inset Formula $n$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+dim\left(\mathcal{H}_{1}\oplus\mathcal{H}_{2}\right) & = & m+n
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+whereas:
+\begin_inset Formula 
+\begin{eqnarray}
+dim\left(\mathcal{H}_{1}\otimes\mathcal{H}_{2}\right) & = & mn
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Individual dimensions
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Direct sum
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Tensor product
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2 and 2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2 and 3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3 and 3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+9
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4 and 4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+16
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+A useful rule for future calculations
+\end_layout
+
+\begin_layout Standard
+Whenever constructing a composite operator consider:
+\end_layout
+
+\begin_layout Itemize
+What physical subsystem each operator acts on.
+\end_layout
+
+\begin_layout Itemize
+What Hilbert space the complete physical system occupies.
+\end_layout
+
+\begin_layout Itemize
+What happens to the other subsystems when one operator acts.
+\end_layout
+
+\begin_layout Standard
+The last item is particularly important.
+ If the other subsystem is unaffected insert an identity operator in its corresponding tensor factor.
+\end_layout
+
+\begin_layout Standard
+For example,
+ in a three-particle system an operator acting exclusively on particle 2 is represented by 
+\begin_inset Formula $I_{1}\otimes A_{2}\otimes I_{3}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+This principle extends to arbitrarily complicated composite systems.
+\end_layout
+
+\end_body
+\end_document
