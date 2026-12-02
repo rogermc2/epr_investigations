@@ -593,15 +593,56 @@ tuple "list"
 \end_layout
 
 \begin_layout Standard
-Freedman states the probability (actually expectation value) that both photons are detected as:
+Expectation values derived in Appendix 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "sec:Derivation-Of-Equation"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+With both polarizers:
 \begin_inset Formula 
 \begin{eqnarray}
-\frac{R\left(\phi\right)}{R_{0}} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \label{eq:FII.9}
+E\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle 
 \end{eqnarray}
 
 \end_inset
 
-where:
+
+\end_layout
+
+\begin_layout Standard
+With one polarizer removed:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \pi_{1}\otimes I_{1}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
+\left\langle \pi_{2}\otimes I_{2}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+With both polarizers removed:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle I_{4}\right\rangle _{\Lambda} & = & 1
+\end{eqnarray}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -654,47 +695,6 @@ tuple "list"
 \end_inset
 
 .
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\begin{eqnarray*}
-E\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle 
-\end{eqnarray*}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The right side of equation 
-\begin_inset CommandInset ref
-LatexCommand eqref
-reference "eq:FII.9"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-tuple "list"
-
-\end_inset
-
-,
- in standard quantum theoretical symbology,
- actually represents an expectation value (predicted value),
- not a probability 
-\begin_inset Foot
-status collapsed
-
-\begin_layout Plain Layout
-Off-diagonal matrix elements describe transition probabilities between different states.
- Diagonal matrix elements represent expectation values which are the predicted statistical averages of measurements of an observable across an ensemble of identical quantum systems.
-\end_layout
-
-\end_inset
-
-
 \end_layout
 
 \begin_layout Standard
