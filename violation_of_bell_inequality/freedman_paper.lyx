@@ -281,6 +281,10 @@ The important task is to establish what Freedman means by
 We should also distinguish carefully between what Freedman explicitly states and what we might infer from his mathematics.
 \end_layout
 
+\begin_layout Subsection
+Expectation Values
+\end_layout
+
 \begin_layout Standard
 Freedman states that 
 \begin_inset Quotes eld
@@ -337,7 +341,7 @@ In general,
 \begin_inset Formula $\psi$
 \end_inset
 
- represents the wave functions of two particles.
+ represents the joint wave function of two particles.
 \end_layout
 
 \begin_layout Standard
@@ -380,20 +384,39 @@ tuple "list"
 \begin_inset Formula $\psi$
 \end_inset
 
- and is more correctly written:
+ and is more explicitly written as:
 \begin_inset Formula 
 \begin{eqnarray}
-E\left(\left(\hat{a}\cdot\overrightarrow{\sigma_{1}}\right)\,\left(\hat{b}\cdot\overrightarrow{\sigma_{2}}\right)\right) & = & \left\langle \psi\left|\left(\hat{a}\cdot\overrightarrow{\sigma_{1}}\right)\,\left(\hat{b}\cdot\overrightarrow{\sigma_{2}}\right)\right|\psi\right\rangle =-\hat{a}\cdot\hat{b}
+E\left(\left(\hat{a}\cdot\overrightarrow{\sigma_{1}}\right)\,\left(\hat{b}\cdot\overrightarrow{\sigma_{2}}\right)\right)_{\Lambda} & = & \left\langle \psi\left|\left(\hat{a}\cdot\overrightarrow{\sigma_{1}}\right)\,\left(\hat{b}\cdot\overrightarrow{\sigma_{2}}\right)\right|\psi\right\rangle =-\hat{a}\cdot\hat{b}
 \end{eqnarray}
 
 \end_inset
 
+where
+\end_layout
 
+\begin_layout Standard
+\begin_inset Formula $\Lambda$
+\end_inset
+
+ represents the domain of the random variables that participate in the wave function 
+\begin_inset Formula $\psi$
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
 However,
- the experiments described herein measure neither 
+ the experiments described in 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+ measure neither 
 \begin_inset Formula $\hat{a}\cdot\overrightarrow{\sigma_{1}}$
 \end_inset
 
@@ -403,7 +426,7 @@ However,
 
  but,
  effectively,
- do measure the positive and negative polarity of these observables.
+ measure the polarity of these observables.
 \end_layout
 
 \begin_layout Standard
@@ -440,7 +463,7 @@ literal "false"
 \begin_inset Formula $\gamma_{2}$
 \end_inset
 
- should be written:
+ is more explicitly written:
 \begin_inset Formula 
 \begin{eqnarray}
 E\left(O_{1}\left(\phi_{1}\right)O_{2}\left(\phi_{2}\right)\right)_{\varGamma} & = & \left\langle \gamma_{1}\gamma_{2}\left|O_{1}\left(\phi_{1}\right)O_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle =cos\left(2\phi\right)
@@ -472,6 +495,17 @@ where:
 \end_layout
 
 \begin_layout Standard
+\begin_inset Formula $A\left(\hat{a},\lambda_{1}\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $B\left(\hat{b},\lambda_{2}\right)$
+\end_inset
+
+ are random variables representing two binary detection devices,
+\end_layout
+
+\begin_layout Standard
 \begin_inset Formula $\lambda$
 \end_inset
 
@@ -479,7 +513,7 @@ where:
 \begin_inset Formula $\left\{ \lambda_{1},\lambda_{2}\right\} $
 \end_inset
 
-.
+,
 \end_layout
 
 \begin_layout Standard
@@ -498,52 +532,27 @@ where:
 \end_layout
 
 \begin_layout Standard
-As shown in Appendix 
-\begin_inset CommandInset ref
-LatexCommand eqref
-reference "subsec:Derivation-of-Bell-inequality"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-tuple "list"
-
-\end_inset
-
-Freedman derives the following inequalities from equation 
-\begin_inset CommandInset ref
-LatexCommand eqref
-reference "eq:FII.2-1"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-tuple "list"
-
-\end_inset
-
- 
+In a wave function representation that exploits the binary character of a linearly polarized photon (left or right) 
 \begin_inset CommandInset citation
 LatexCommand cite
-after "equation(II.6)"
+after "equation (I.7)"
 key "Freedman1972"
 literal "false"
 
 \end_inset
 
- which is Bell's 1964 equation (2)
-\begin_inset CommandInset citation
-LatexCommand cite
-after "equation(2)"
-key "Bell1964"
-literal "false"
-
-\end_inset
-
-.
+:
 \begin_inset Formula 
 \begin{eqnarray}
--2\leq & P_{++}\left(\overrightarrow{a},\overrightarrow{b}\right)+P_{++}\left(\overrightarrow{d},\overrightarrow{c}\right)+P_{++}\left(\overrightarrow{d},\overrightarrow{b}\right)-P_{1}\left(\overrightarrow{d}\right)-P_{2}\left(\overrightarrow{b}\right) & \leq2\label{eq:FII.6-1}
+\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left[\begin{pmatrix}1\\
+0
+\end{pmatrix}_{1}\otimes\begin{pmatrix}1\\
+0
+\end{pmatrix}_{2}-\begin{pmatrix}0\\
+1
+\end{pmatrix}_{1}\otimes\begin{pmatrix}0\\
+1
+\end{pmatrix}_{2}\right]\label{eq:FI.7-2}
 \end{eqnarray}
 
 \end_inset
@@ -552,35 +561,60 @@ where:
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $P_{++}\left(\overrightarrow{a},\overrightarrow{b}\right)$
+\begin_inset Formula $\text{\gamma_{1}}$
 \end_inset
 
- represents the probabilty of detection of a particle pair with each polarization being 
-\begin_inset Formula $+$
+ and 
+\begin_inset Formula $\text{\gamma_{2}}$
+\end_inset
+
+ represent the wave functions of a correlated pair of photons traveling in opposite directions,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\begin{pmatrix}1\\
+0
+\end{pmatrix}_{i}$
+\end_inset
+
+represents the linear horizontal polarization state 
+\begin_inset Formula $\begin{pmatrix}H\\
+0
+\end{pmatrix}_{1}$
+\end_inset
+
+ of photon 
+\begin_inset Formula $i$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\begin{pmatrix}0\\
+1
+\end{pmatrix}_{i}$
+\end_inset
+
+represents the linear vertical polarization state 
+\begin_inset Formula $\begin{pmatrix}0\\
+V
+\end{pmatrix}_{1}$
+\end_inset
+
+ of photon 
+\begin_inset Formula $i$
 \end_inset
 
 .
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $P_{1}\left(\overrightarrow{d}\right)$
-\end_inset
-
- represents the probabilty of detection of a particle pair with polarizer 2 removed.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $P_{2}\left(\overrightarrow{b}\right)$
-\end_inset
-
- represents the probabilty of detection of a particle pair with polarizer 1 removed.
-\end_layout
-
-\begin_layout Standard
-Note that this derivation is based on equation 
+So,
+ equation 
 \begin_inset CommandInset ref
 LatexCommand eqref
-reference "eq:FII.2-1"
+reference "eq:FI.7-2"
 plural "false"
 caps "false"
 noprefix "false"
@@ -589,11 +623,120 @@ tuple "list"
 
 \end_inset
 
+ can also be written:
+\begin_inset Formula 
+\begin{eqnarray*}
+\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left[\begin{pmatrix}H\\
+0
+\end{pmatrix}_{1}\otimes\begin{pmatrix}H\\
+0
+\end{pmatrix}_{2}-\begin{pmatrix}0\\
+V
+\end{pmatrix}_{1}\otimes\begin{pmatrix}0\\
+V
+\end{pmatrix}_{2}\right]
+\end{eqnarray*}
+
+\end_inset
+
 
 \end_layout
 
 \begin_layout Standard
-Expectation values derived in Appendix 
+The transmission or non-transmission of a photon through polarizer 
+\begin_inset Formula $i$
+\end_inset
+
+ with polarization axis set in the x direction 
+\begin_inset Formula $\pi_{i}$
+\end_inset
+
+ is given by:
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{i} & = & \begin{bmatrix}\varepsilon^{i}_{M} & 0\\
+0 & \varepsilon^{i}_{m}
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\varepsilon^{i}_{M}$
+\end_inset
+
+ represents the transmission efficiency of polarizer 
+\begin_inset Formula $i$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\varepsilon^{i}_{m}$
+\end_inset
+
+ represents the non-transmission efficiency of polarizer 
+\begin_inset Formula $i$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $0\leq\varepsilon^{i}_{m}\leq\varepsilon^{i}_{M}\leq1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Transforming 
+\begin_inset Formula $\pi_{i}$
+\end_inset
+
+ by a rotation 
+\begin_inset Formula $\phi_{i}$
+\end_inset
+
+ about the z axis defines the operator 
+\begin_inset Formula $\pi_{i}\left(\phi_{i}\right)$
+\end_inset
+
+ for an arbitrary polarizer orientation 
+\begin_inset Formula $\phi_{i}$
+\end_inset
+
+ as:
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{i}\left(\phi_{i}\right) & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right)\\
+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)sin\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)-\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+where 
+\begin_inset Formula $\phi_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\phi_{2}$
+\end_inset
+
+ are rotations about the local z-axis of polarizers 1 and 2 respectively.
+\end_layout
+
+\begin_layout Standard
+The folllowing expectation values are derived in Appendix 
 \begin_inset CommandInset ref
 LatexCommand eqref
 reference "sec:Derivation-Of-Equation"
@@ -609,7 +752,7 @@ tuple "list"
 \end_layout
 
 \begin_layout Standard
-With both polarizers:
+Expectation value with both polarizers:
 \begin_inset Formula 
 \begin{eqnarray}
 E\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle 
@@ -621,7 +764,7 @@ E\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda}
 \end_layout
 
 \begin_layout Standard
-With one polarizer removed:
+Expectation value one polarizer removed:
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle \pi_{1}\otimes I_{1}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
@@ -634,7 +777,7 @@ With one polarizer removed:
 \end_layout
 
 \begin_layout Standard
-With both polarizers removed:
+Expectation value both polarizers removed:
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle I_{4}\right\rangle _{\Lambda} & = & 1
@@ -671,163 +814,11 @@ With both polarizers removed:
 \begin_inset Formula $\gamma_{2}$
 \end_inset
 
- represent the individual wave functions of a particle-pair,
+ represent the individual wave functions of a particle-pair.
 \end_layout
 
-\begin_layout Standard
-\begin_inset Formula $\pi_{i}\left(\phi_{i}\right)$
-\end_inset
-
- represents the the transmission characteristics of polarizer (i) for of a photon through a polarizer with polarization axis in the x direction 
-\begin_inset Formula $\pi_{i}$
-\end_inset
-
- which is represented by the matrix 
-\begin_inset CommandInset ref
-LatexCommand eqref
-reference "eq:pi_i"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-tuple "list"
-
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\begin{eqnarray}
-\pi_{i} & = & \begin{bmatrix}\varepsilon^{i}_{M} & 0\\
-0 & \varepsilon^{i}_{m}
-\end{bmatrix}\label{eq:pi_i}
-\end{eqnarray}
-
-\end_inset
-
-where:
-\begin_inset Formula 
-\begin{equation}
-0\leq\epsilon_{mi}\leq\epsilon_{Mi}\leq1.
-\end{equation}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $\varepsilon^{i}_{M}$
-\end_inset
-
- represents the transmission efficiency of polarizer 
-\begin_inset Formula $i$
-\end_inset
-
-,
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $\varepsilon^{i}_{m}$
-\end_inset
-
- represents the non-transmission efficiency of polarizer 
-\begin_inset Formula $i$
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-The derivation of 
-\begin_inset Formula $E\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda}$
-\end_inset
-
- is given in Appendix 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "sec:Derivation-Of-Equation"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-tuple "list"
-
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-Defining 
-\begin_inset Formula $\frac{R\left(\phi\right)}{R_{0}}$
-\end_inset
-
- as the experimentally measured ratio given by Equation 
-\begin_inset CommandInset ref
-LatexCommand eqref
-reference "eq:FII.9"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-tuple "list"
-
-\end_inset
-
-,
- the predicted ratio of the measured count rate 
-\begin_inset Formula $R\left(\phi\right)$
-\end_inset
-
- with polarizers to the measured count rate 
-\begin_inset Formula $R_{0}$
-\end_inset
-
- without polarizers the expected value of 
-\begin_inset Formula $\frac{R\left(\phi\right)}{R_{0}}$
-\end_inset
-
- is given by:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(\frac{R\left(\phi\right)}{R_{0}}\right) & = & E\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-This assumption provides the statistical null-hypothesis 
-\begin_inset Formula $H_{0}$
-\end_inset
-
-:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(\frac{R\left(\phi\right)}{R_{0}}\right) & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle 
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Freedman also defines:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(\frac{R_{1}}{R_{0}}\right) & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\label{eq:FII.11a}\\
-E\left(\frac{R_{2}}{R_{0}}\right) & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\label{eq:FI.11b}
-\end{eqnarray}
-
-\end_inset
-
-
+\begin_layout Subsection
+Inequalities
 \end_layout
 
 \begin_layout Standard
@@ -1204,6 +1195,97 @@ literal "false"
 \begin{eqnarray}
 S_{QM} & = & 2.70\pm0.05\label{eq:A6}
 \end{eqnarray}
+
+\end_inset
+
+As shown in Appendix 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "subsec:Derivation-of-Bell-inequality"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+Freedman derives the following inequalities from equation 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:FII.2-1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation(II.6)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+ which is Bell's 1964 equation (2)
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation(2)"
+key "Bell1964"
+literal "false"
+
+\end_inset
+
+.
+\begin_inset Formula 
+\begin{eqnarray}
+-2\leq & P_{++}\left(\overrightarrow{a},\overrightarrow{b}\right)+P_{++}\left(\overrightarrow{d},\overrightarrow{c}\right)+P_{++}\left(\overrightarrow{d},\overrightarrow{b}\right)-P_{1}\left(\overrightarrow{d}\right)-P_{2}\left(\overrightarrow{b}\right) & \leq2\label{eq:FII.6-1}
+\end{eqnarray}
+
+\end_inset
+
+where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $P_{++}\left(\overrightarrow{a},\overrightarrow{b}\right)$
+\end_inset
+
+ represents the probabilty of detection of a particle pair with each polarization being 
+\begin_inset Formula $+$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $P_{1}\left(\overrightarrow{d}\right)$
+\end_inset
+
+ represents the probabilty of detection of a particle pair with polarizer 2 removed.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $P_{2}\left(\overrightarrow{b}\right)$
+\end_inset
+
+ represents the probabilty of detection of a particle pair with polarizer 1 removed.
+\end_layout
+
+\begin_layout Standard
+Note that this derivation is based on equation 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:FII.2-1"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
 
 \end_inset
 
