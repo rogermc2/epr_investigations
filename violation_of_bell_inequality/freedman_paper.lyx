@@ -369,10 +369,10 @@ tuple "list"
 \end_inset
 
  is actually the expectation value 
-\begin_inset Formula $E\left(\hat{a}\cdot\overrightarrow{\sigma_{1}}\,\hat{b}\cdot\overrightarrow{\sigma_{2}}\right)$
+\begin_inset Formula $E\left(\hat{a}\cdot\overrightarrow{\sigma_{1}}\otimes\hat{b}\cdot\overrightarrow{\sigma_{2}}\right)$
 \end_inset
 
- of the observables 
+ of the hermitian product of the observables 
 \begin_inset Formula $\hat{a}\cdot\overrightarrow{\sigma_{1}}$
 \end_inset
 
@@ -387,7 +387,7 @@ tuple "list"
  and is more explicitly written as:
 \begin_inset Formula 
 \begin{eqnarray}
-E\left(\left(\hat{a}\cdot\overrightarrow{\sigma_{1}}\right)\,\left(\hat{b}\cdot\overrightarrow{\sigma_{2}}\right)\right)_{\Lambda} & = & \left\langle \psi\left|\left(\hat{a}\cdot\overrightarrow{\sigma_{1}}\right)\,\left(\hat{b}\cdot\overrightarrow{\sigma_{2}}\right)\right|\psi\right\rangle =-\hat{a}\cdot\hat{b}
+E\left(\left(\hat{a}\cdot\overrightarrow{\sigma_{1}}\right)\otimes\left(\hat{b}\cdot\overrightarrow{\sigma_{2}}\right)\right)_{\Lambda} & = & \left\langle \psi\left|\left(\hat{a}\cdot\overrightarrow{\sigma_{1}}\right)\otimes\left(\hat{b}\cdot\overrightarrow{\sigma_{2}}\right)\right|\psi\right\rangle =-\hat{a}\cdot\hat{b}
 \end{eqnarray}
 
 \end_inset
@@ -404,29 +404,6 @@ where
 \end_inset
 
 .
-\end_layout
-
-\begin_layout Standard
-However,
- the experiments described in 
-\begin_inset CommandInset citation
-LatexCommand cite
-key "Freedman1972"
-literal "false"
-
-\end_inset
-
- measure neither 
-\begin_inset Formula $\hat{a}\cdot\overrightarrow{\sigma_{1}}$
-\end_inset
-
- nor 
-\begin_inset Formula $\hat{b}\cdot\overrightarrow{\sigma_{2}}$
-\end_inset
-
- but,
- effectively,
- measure the polarity of these observables.
 \end_layout
 
 \begin_layout Standard
@@ -466,7 +443,7 @@ literal "false"
  is more explicitly written:
 \begin_inset Formula 
 \begin{eqnarray}
-E\left(O_{1}\left(\phi_{1}\right)O_{2}\left(\phi_{2}\right)\right)_{\varGamma} & = & \left\langle \gamma_{1}\gamma_{2}\left|O_{1}\left(\phi_{1}\right)O_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle =cos\left(2\phi\right)
+E\left(O_{1}\left(\phi_{1}\right)\otimes O_{2}\left(\phi_{2}\right)\right)_{\varGamma} & = & \left\langle \gamma_{1}\gamma_{2}\left|O_{1}\left(\phi_{1}\right)\otimes O_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle =cos\left(2\phi\right)
 \end{eqnarray}
 
 \end_inset
@@ -752,10 +729,10 @@ tuple "list"
 \end_layout
 
 \begin_layout Standard
-Expectation value with both polarizers:
+The expectation value with both polarizers is given by:
 \begin_inset Formula 
 \begin{eqnarray}
-E\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle 
+E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle 
 \end{eqnarray}
 
 \end_inset
@@ -764,7 +741,7 @@ E\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda}
 \end_layout
 
 \begin_layout Standard
-Expectation value one polarizer removed:
+The expectation value with one polarizer removed is given by:
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle \pi_{1}\otimes I_{1}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
@@ -777,7 +754,7 @@ Expectation value one polarizer removed:
 \end_layout
 
 \begin_layout Standard
-Expectation value both polarizers removed:
+The expectation value with both polarizers removed is given by:
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle I_{4}\right\rangle _{\Lambda} & = & 1
@@ -822,7 +799,7 @@ Coincidence Counting
 \end_layout
 
 \begin_layout Standard
-This section defines a figure of merit related to the rate of data collection and addresses the relative importance of the quantities determine it.
+This section defines a figure of merit related to the rate of data collection and addresses the relative importance of the quantities that determine it.
 \end_layout
 
 \begin_layout Standard
@@ -830,8 +807,7 @@ For a cascade excitation rate
 \begin_inset Formula $N$
 \end_inset
 
-,
- the singles rates for photons 
+ the individual excitation rates for photons 
 \begin_inset Formula $\gamma_{1}$
 \end_inset
 
@@ -851,7 +827,7 @@ literal "false"
 :
 \begin_inset Formula 
 \begin{eqnarray}
-N_{!} & = & n_{1}N+B_{1}\label{eq:FIII2}\\
+N_{1} & = & n_{1}N+B_{1}\label{eq:FIII2}\\
 N_{2} & = & n_{2}\xi N+B_{2}\label{eq:FIII3}
 \end{eqnarray}
 
@@ -894,14 +870,14 @@ where:
 \begin_inset Formula $i$
 \end_inset
 
- background,
+ background counts,
 \end_layout
 
 \begin_layout Standard
 \begin_inset Formula $\xi$
 \end_inset
 
- represents the is a factor greater than one that depends on the details of the excitation and decay process.
+ represents a factor greater than one that depends on the details of the excitation and decay process.
  
 \end_layout
 
@@ -909,7 +885,7 @@ where:
 \begin_inset Formula $\xi$
 \end_inset
 
- accounts for all the decays in addition to the desired cascade iri which a 
+ accounts for all the decays in addition to the desired cascade with which a 
 \begin_inset Formula $\gamma_{2}$
 \end_inset
 
@@ -917,7 +893,7 @@ where:
 \end_layout
 
 \begin_layout Standard
-The coiincidence raer 
+The coincidence rate 
 \begin_inset Formula $N_{c}$
 \end_inset
 
@@ -992,7 +968,7 @@ Integrating
 \end_inset
 
 .
- Including the proper normalization gives 
+ Including proper normalization gives 
 \begin_inset Formula $P\left(180\textdegree\right)=1]$
 \end_inset
 
@@ -1000,7 +976,11 @@ Integrating
 \end_layout
 
 \begin_layout Standard
-For w = 8 nsec and 
+For 
+\begin_inset Formula $w=8\,nsec$
+\end_inset
+
+ and 
 \begin_inset Formula $T\sim5\,nsec$
 \end_inset
 
@@ -1052,7 +1032,7 @@ N_{A} & = & wN_{1}N_{2}\\
 \end_layout
 
 \begin_layout Standard
-The magnitude of the signal-to-noise ratio with polarizers removed indicates that the statistical significance of the data collected during a time 
+The magnitude of the signal-to-noise ratio with both polarizers removed indicates that the statistical significance of the data collected during a time 
 \begin_inset Formula $T$
 \end_inset
 
@@ -1080,6 +1060,87 @@ Q & = & \frac{N_{c}}{\sqrt{N_{c}+2N_{A}}}\\
  & = & \frac{n_{1}n_{2}N}{\sqrt{n_{1}n_{2}N+2w\left(n_{1}N+B_{1}\right)\left(n_{2}N+B_{2}\right)}}\label{eq:FIII5}
 \end{eqnarray}
 
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Q increases with N and,
+ as 
+\begin_inset Formula $N\rightarrow\infty$
+\end_inset
+
+,
+ asymptotically approaches a maximun
+\end_layout
+
+\begin_layout Standard
+value given by:
+\begin_inset Formula 
+\begin{eqnarray}
+Q_{M} & = & \sqrt{\frac{n_{1}n_{2}}{2w\xi}}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Relationship Between Quantum-Mechanical Expectation Values and Coincidence Count Rates
+\end_layout
+
+\begin_layout Standard
+Maintain a clear distinction between the quantum-mechanical prediction,
+ the optical transmission process,
+ the detector response and the statistical measurement by establishing relationships through a sequence of mathematical arguments rather than through a direct substitution of one quantity for another.
+\end_layout
+
+\begin_layout Standard
+An important distinction is that there are two different kinds of expectation values involved:
+\end_layout
+
+\begin_layout Itemize
+The quantum-mechanical expectation value which predicts the joint transmission probability.
+\end_layout
+
+\begin_layout Itemize
+The statistical expectation value which predicts the mean number of registered coincidences.
+\end_layout
+
+\begin_layout Standard
+The detector model provides the mathematical bridge between them,
+ while the counting and normalization procedures complete the connection.
+\end_layout
+
+\begin_layout Itemize
+Quantum-mechanical transmission probability - 
+\begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Joint transmission expectation - Born rule
+\end_layout
+
+\begin_layout Itemize
+Joint detection expectation - detector efficiencies
+\end_layout
+
+\begin_layout Itemize
+Expected coincidence count - Accumulation over time 
+\begin_inset Formula $E\left(N_{12}\left(T\right)\right)=\lambda TE\left(D_{1}D_{2}\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Normalized theoretical coincidence rate - Rate calculation and normalization 
+\begin_inset Formula $\frac{E\left(R\left(\phi\right)\right)}{E\left(R_{0}\right)}$
 \end_inset
 
 
@@ -2163,7 +2224,7 @@ Acknowledgments
 \end_layout
 
 \begin_layout Standard
-chatGPT helped with computer programming and provide suggestions for the draft of this article.
+Considerable assistance with the mathematics was provided by chatGPT .
  Collaboration with Gordon S.
  Watson over many years has contributed to the ideas inherent in this article.
 \end_layout
