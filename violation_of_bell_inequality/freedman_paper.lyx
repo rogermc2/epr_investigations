@@ -818,6 +818,274 @@ Expectation value both polarizers removed:
 \end_layout
 
 \begin_layout Subsection
+Coincidence Counting
+\end_layout
+
+\begin_layout Standard
+This section defines a figure of merit related to the rate of data collection and addresses the relative importance of the quantities determine it.
+\end_layout
+
+\begin_layout Standard
+For a cascade excitation rate 
+\begin_inset Formula $N$
+\end_inset
+
+,
+ the singles rates for photons 
+\begin_inset Formula $\gamma_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\gamma_{2}$
+\end_inset
+
+ are given by 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Equations (III.2)  and (III.3)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{!} & = & n_{1}N+B_{1}\label{eq:FIII2}\\
+N_{2} & = & n_{2}\xi N+B_{2}\label{eq:FIII3}
+\end{eqnarray}
+
+\end_inset
+
+where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $N_{i}$
+\end_inset
+
+ represents the 
+\begin_inset Formula $\gamma_{i}$
+\end_inset
+
+ excitation rate with polarizer 
+\begin_inset Formula $i$
+\end_inset
+
+ absent,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $n_{i}$
+\end_inset
+
+ represents the overall counter efficiency rate of counter 
+\begin_inset Formula $i$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $B_{i}$
+\end_inset
+
+ represents the counter 
+\begin_inset Formula $i$
+\end_inset
+
+ background,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\xi$
+\end_inset
+
+ represents the is a factor greater than one that depends on the details of the excitation and decay process.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\xi$
+\end_inset
+
+ accounts for all the decays in addition to the desired cascade iri which a 
+\begin_inset Formula $\gamma_{2}$
+\end_inset
+
+ photon is emitted.
+\end_layout
+
+\begin_layout Standard
+The coiincidence raer 
+\begin_inset Formula $N_{c}$
+\end_inset
+
+ is given by:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{c} & = & n_{1}n_{2}P\left(\theta\right)E\left(w\right)N\label{eq:NC}\\
+E\left(w\right) & = & 1-e^{-\frac{w}{\tau}}
+\end{eqnarray}
+
+\end_inset
+
+ where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $P\left(\theta\right)$
+\end_inset
+
+ represents a factor that accounts for the angular distribution of the emission directions of 
+\begin_inset Formula $\gamma_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\gamma_{2}$
+\end_inset
+
+.· 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $E\left(w\right)$
+\end_inset
+
+ represents the finite width 
+\begin_inset Formula $w$
+\end_inset
+
+ of the coincidence window,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\tau$
+\end_inset
+
+ represents the the lifetime of the intermediate state.
+\end_layout
+
+\begin_layout Standard
+The angular distribution probability is proportional to 
+\begin_inset Formula $1+\left(\hat{n}_{1}·\hat{n}_{2}\right)^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Integrating 
+\begin_inset Formula $\hat{n}_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\hat{n}_{2}$
+\end_inset
+
+ over the solid angle 
+\begin_inset Formula $\left(30\textdegree\right)$
+\end_inset
+
+ of each detector gives 
+\begin_inset Formula $P\left(30\textdegree\right)=1.3$
+\end_inset
+
+.
+ Including the proper normalization gives 
+\begin_inset Formula $P\left(180\textdegree\right)=1]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For w = 8 nsec and 
+\begin_inset Formula $T\sim5\,nsec$
+\end_inset
+
+,
+ 
+\begin_inset Formula $E\left(w\right)$
+\end_inset
+
+ is approximately 0.8.
+\end_layout
+
+\begin_layout Standard
+As 
+\begin_inset Formula $P\left(30\textdegree\right)E\left(8\,nsec\right)=1.3$
+\end_inset
+
+,
+ an approximate equation is given by 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (III.4)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{c} & = & n_{1}n_{2}N\label{eq:FIII4}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The expression for the accidental coincidence rate is:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{A} & = & wN_{1}N_{2}\\
+ & = & w\left(n_{1}N+B_{1}\right)\left(n_{2}N+B_{2}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The magnitude of the signal-to-noise ratio with polarizers removed indicates that the statistical significance of the data collected during a time 
+\begin_inset Formula $T$
+\end_inset
+
+ is given by 
+\begin_inset Formula $\frac{N_{c}T}{\sqrt{N_{c}T+2N_{A}T}}$
+\end_inset
+
+ from which can be defined a quality factor 
+\begin_inset Formula $Q$
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (III.5)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+Q & = & \frac{N_{c}}{\sqrt{N_{c}+2N_{A}}}\\
+ & = & \frac{n_{1}n_{2}N}{\sqrt{n_{1}n_{2}N+2w\left(n_{1}N+B_{1}\right)\left(n_{2}N+B_{2}\right)}}\label{eq:FIII5}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
 Inequalities
 \end_layout
 
