@@ -1,0 +1,2859 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Connection Between Quantum-Mechanical Expectation Values And Experimental Observables
+\end_layout
+
+\begin_layout Standard
+This theoretical development establishes the connection between the quantum-mechanical expectation values and the actual experimental observables rather than simply asserting their equivalence.
+\end_layout
+
+\begin_layout Standard
+In particular,
+ three mathematical and physical processes are distinguished:
+\end_layout
+
+\begin_layout Itemize
+Polarizer:
+ determines the probability of photon transmission.
+\end_layout
+
+\begin_layout Itemize
+Detector:
+ produces a discrete electrical event in response to a detected photon.
+\end_layout
+
+\begin_layout Itemize
+-Counting system:
+ accumulates detector events and identifies coincidences over a measurement interval.
+\end_layout
+
+\begin_layout Standard
+The important distinction is that the quantum-mechanical expectation value is a property of the prepared ensemble whereas the coincidence count is a statistical quantity obtained from a finite number of experimental events.
+\end_layout
+
+\begin_layout Section
+Physical and mathematical flow
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="8" columns="6">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Two photon source
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Formula $\left|\gamma_{1}\gamma_{2}\right\rangle $
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Polarizer 1
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Formula $\pi_{1}\left(\phi_{1}\right)$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\swarrow$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\searrow$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Polarizer 2
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Formula $\pi_{2}\left(\phi_{2}\right)$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\downarrow$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\downarrow$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Detector 1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Detector 2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Coincidence Logic
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Quantum-mechanical quantity 
+\begin_inset Formula $\langle\pi_{1}\otimes\pi_{2}\rangle$
+\end_inset
+
+,
+ experimental quantity 
+\begin_inset Formula $(N_{12}(T))$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The detector converts the presence of a transmitted photon into a macroscopic electrical event subject to its detection efficiency.
+\end_layout
+
+\begin_layout Section
+2.
+ The quantum-mechanical description of transmission
+\end_layout
+
+\begin_layout Standard
+Using your existing notation,
+ define
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ |
+\backslash
+Psi
+\backslash
+rangle
+\backslash
+equiv|
+\backslash
+gamma_1
+\backslash
+gamma_2
+\backslash
+rangle.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+The joint transmission probability is
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ p
+\backslash
+_{12}(
+\backslash
+phi_1,
+\backslash
+phi_2) = 
+\backslash
+langle
+\backslash
+Psi| 
+\backslash
+pi_1(
+\backslash
+phi_1)
+\backslash
+otimes
+\backslash
+pi_2(
+\backslash
+phi_2) |
+\backslash
+Psi
+\backslash
+rangle.
+ 
+\backslash
+tag{1} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Similarly,
+ the individual transmission probabilities are
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ p_1(
+\backslash
+phi_1)= 
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1(
+\backslash
+phi_1)
+\backslash
+otimes I_2|
+\backslash
+Psi
+\backslash
+rangle 
+\backslash
+tag{2} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+and
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ p_2(
+\backslash
+phi_2)= 
+\backslash
+langle
+\backslash
+Psi|I_1
+\backslash
+otimes
+\backslash
+pi_2(
+\backslash
+phi_2)|
+\backslash
+Psi
+\backslash
+rangle.
+ 
+\backslash
+tag{3} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+These are dimensionless quantities that contain no explicit information concerning:
+\end_layout
+
+\begin_layout Itemize
+The photon-pair production rate.
+\end_layout
+
+\begin_layout Itemize
+The detector efficiencies.
+\end_layout
+
+\begin_layout Itemize
+The duration of the experiment.
+\end_layout
+
+\begin_layout Itemize
+The response of the coincidence counting circuitry.
+\end_layout
+
+\begin_layout Standard
+All of these must enter into the subsequent development.
+\end_layout
+
+\begin_layout Subsection
+A linear algebra interpretation of the polarizer
+\end_layout
+
+\begin_layout Standard
+There is a further distinction that might interest you,
+ given our recent discussion of operators.
+\end_layout
+
+\begin_layout Standard
+Define a transmission amplitude operator 
+\begin_inset Formula $(M_{i})$
+\end_inset
+
+ such that
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+pi_i=M_i^
+\backslash
+dagger M_i.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+For example,
+ in the principal-axis basis of the polarizer,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ M_i= 
+\backslash
+begin{pmatrix} 
+\backslash
+sqrt{
+\backslash
+epsilon_M^i}&0
+\backslash
+
+\backslash
+
+\backslash
+ 0&
+\backslash
+sqrt{
+\backslash
+epsilon_m^i} 
+\backslash
+end{pmatrix},
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+so that
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ M_i^
+\backslash
+dagger M_i= 
+\backslash
+begin{pmatrix} 
+\backslash
+epsilon_M^i&0
+\backslash
+
+\backslash
+
+\backslash
+ 0&
+\backslash
+epsilon_m^i 
+\backslash
+end{pmatrix}.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+The unnormalized transmitted two-photon state is then
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ |
+\backslash
+Psi_T
+\backslash
+rangle=(M_1
+\backslash
+otimes M_2)|
+\backslash
+Psi
+\backslash
+rangle.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Its squared norm is
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+begin{aligned} 
+\backslash
+langle
+\backslash
+Psi_T|
+\backslash
+Psi_T
+\backslash
+rangle &=
+\backslash
+langle
+\backslash
+Psi| (M_1
+\backslash
+otimes M_2)^
+\backslash
+dagger (M_1
+\backslash
+otimes M_2)|
+\backslash
+Psi
+\backslash
+rangle
+\backslash
+
+\backslash
+
+\backslash
+ &=
+\backslash
+langle
+\backslash
+Psi| (M_1^
+\backslash
+dagger M_1)
+\backslash
+otimes (M_2^
+\backslash
+dagger M_2)|
+\backslash
+Psi
+\backslash
+rangle
+\backslash
+
+\backslash
+
+\backslash
+ &=
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle.
+ 
+\backslash
+end{aligned} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Thus,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+boxed{p
+\backslash
+_{12}=
+\backslash
+
+\backslash
+|
+\backslash
+Psi_T
+\backslash
+
+\backslash
+|^2.} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+This gives the expectation value a particularly clear physical meaning:
+ it is the probability weight associated with both photons emerging from their respective polarizers.
+\end_layout
+
+\begin_layout Standard
+Strictly speaking,
+ it is an expectation value evaluated in the incident ensemble that predicts the transmitted ensemble.
+\end_layout
+
+\begin_layout Section
+3.
+ Statistical description of the polarizer outputs
+\end_layout
+
+\begin_layout Standard
+Consider an ensemble of 
+\begin_inset Formula $(N)$
+\end_inset
+
+ identically prepared photon pairs.
+\end_layout
+
+\begin_layout Standard
+For the 
+\backslash
+
+\backslash
+(k
+\backslash
+
+\backslash
+)-th photon pair,
+ introduce two binary random variables
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ X
+\backslash
+_{1k},X
+\backslash
+_{2k}
+\backslash
+in
+\backslash
+
+\backslash
+{0,1
+\backslash
+
+\backslash
+},
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+where
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ X
+\backslash
+_{ik}= 
+\backslash
+begin{cases} 1 & 
+\backslash
+text{photon }i
+\backslash
+text{ is transmitted},
+\backslash
+
+\backslash
+
+\backslash
+ 0 & 
+\backslash
+text{photon }i
+\backslash
+text{ is not transmitted}.
+ 
+\backslash
+end{cases} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Their product represents joint transmission:
+\end_layout
+
+\begin_layout Standard
+| 
+\backslash
+
+\backslash
+(X
+\backslash
+_{1k}
+\backslash
+
+\backslash
+) | 
+\backslash
+
+\backslash
+(X
+\backslash
+_{2k}
+\backslash
+
+\backslash
+) | 
+\backslash
+
+\backslash
+(X
+\backslash
+_{1k}X
+\backslash
+_{2k}
+\backslash
+
+\backslash
+) | Physical result |
+\end_layout
+
+\begin_layout Standard
+| ------------- | ------------- | -------------------- | ------------------- |
+\end_layout
+
+\begin_layout Standard
+| 0 | 0 | 0 | Neither transmitted |
+\end_layout
+
+\begin_layout Standard
+| 0 | 1 | 0 | Photon 2 only |
+\end_layout
+
+\begin_layout Standard
+| 1 | 0 | 0 | Photon 1 only |
+\end_layout
+
+\begin_layout Standard
+| 1 | 1 | 1 | Both transmitted |
+\end_layout
+
+\begin_layout Standard
+Consequently,
+ according to the quantum-mechanical prediction,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ E[X
+\backslash
+_{1k}X
+\backslash
+_{2k}] = p
+\backslash
+_{12}(
+\backslash
+phi_1,
+\backslash
+phi_2).
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+That is,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+boxed{ E[X
+\backslash
+_{1k}X
+\backslash
+_{2k}] = 
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle.
+ } 
+\backslash
+tag{4} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+This is the first connection between the quantum-mechanical expectation value and the statistical description of the physical experiment.
+\end_layout
+
+\begin_layout Standard
+The random variables here describe outcomes at the selected polarizer settings.
+ They do not require assigning simultaneous outcomes to alternative settings.
+\end_layout
+
+\begin_layout Section
+4.
+ Statistical description of the detectors
+\end_layout
+
+\begin_layout Standard
+The detector introduces another stochastic process.
+\end_layout
+
+\begin_layout Standard
+Define the detector output random variable
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ D
+\backslash
+_{ik}= 
+\backslash
+begin{cases} 1 & 
+\backslash
+text{a detector pulse is produced},
+\backslash
+
+\backslash
+
+\backslash
+ 0 & 
+\backslash
+text{no detector pulse is produced}.
+ 
+\backslash
+end{cases} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Let the quantum efficiency of detector 
+\backslash
+
+\backslash
+(i
+\backslash
+
+\backslash
+) be
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+eta_i=P(D
+\backslash
+_{ik}=1
+\backslash
+mid X
+\backslash
+_{ik}=1).
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Initially neglecting dark counts,
+ we have
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ P(D
+\backslash
+_{ik}=1
+\backslash
+mid X
+\backslash
+_{ik}=0)=0.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Therefore,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ E[D
+\backslash
+_{ik}
+\backslash
+mid X
+\backslash
+_{ik}]=
+\backslash
+eta_iX
+\backslash
+_{ik}.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+By the law of total expectation,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+begin{aligned} E[D
+\backslash
+_{ik}] &=E
+\backslash
+big[E[D
+\backslash
+_{ik}
+\backslash
+mid X
+\backslash
+_{ik}]
+\backslash
+big]
+\backslash
+
+\backslash
+
+\backslash
+ &=
+\backslash
+eta_i E[X
+\backslash
+_{ik}].
+ 
+\backslash
+end{aligned} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+For the two detectors,
+ assuming conditionally independent detection processes with constant efficiencies,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ E[D
+\backslash
+_{1k}D
+\backslash
+_{2k}
+\backslash
+mid X
+\backslash
+_{1k},X
+\backslash
+_{2k}] =
+\backslash
+eta_1
+\backslash
+eta_2X
+\backslash
+_{1k}X
+\backslash
+_{2k}.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Consequently,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ E[D
+\backslash
+_{1k}D
+\backslash
+_{2k}] =
+\backslash
+eta_1
+\backslash
+eta_2E[X
+\backslash
+_{1k}X
+\backslash
+_{2k}].
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Using equation (4),
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+boxed{ E[D
+\backslash
+_{1k}D
+\backslash
+_{2k}] =
+\backslash
+eta_1
+\backslash
+eta_2 
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle.
+ } 
+\backslash
+tag{5} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+This is the second connection in the theoretical development.
+\end_layout
+
+\begin_layout Standard
+Notice that we have now introduced a distinction between the transmission of a photon and the detection of a photon.
+\end_layout
+
+\begin_layout Section
+5.
+ The coincidence counter as an integrator
+\end_layout
+
+\begin_layout Standard
+Your description of the counting mechanism as an integrator is particularly appropriate.
+\end_layout
+
+\begin_layout Standard
+Define a coincidence random variable
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ C_k=D
+\backslash
+_{1k}D
+\backslash
+_{2k}.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+For the moment,
+ assume that the coincidence circuitry correctly identifies detections belonging to the same photon pair.
+\end_layout
+
+\begin_layout Standard
+The accumulated coincidence count is
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+boxed{ N
+\backslash
+_{12}=
+\backslash
+sum
+\backslash
+_{k=1}^{N}C_k.
+ } 
+\backslash
+tag{6} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Idealized example:
+ six photon pairs produce four pulses at each detector,
+ two coincidences and a final accumulated count of two.
+\end_layout
+
+\begin_layout Standard
+Taking the statistical expectation of equation (6),
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ E[N
+\backslash
+_{12}] = E
+\backslash
+left[
+\backslash
+sum
+\backslash
+_{k=1}^{N}C_k
+\backslash
+right].
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+By linearity of expectation,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ E[N
+\backslash
+_{12}] =
+\backslash
+sum
+\backslash
+_{k=1}^{N}E[C_k].
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+For identically prepared photon pairs,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ E[N
+\backslash
+_{12}]=NE[C_k].
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Substituting equation (5),
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+boxed{ E[N
+\backslash
+_{12}] =N
+\backslash
+eta_1
+\backslash
+eta_2 
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle.
+ } 
+\backslash
+tag{7} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+This is the fundamental connecting equation you have been looking for.
+\end_layout
+
+\begin_layout Standard
+It explicitly establishes the proportionality between the expected coincidence count and the quantum-mechanical expectation value.
+\end_layout
+
+\begin_layout Standard
+Note that independence between successive photon pairs is not required for this particular derivation of the mean.
+ It becomes relevant when deriving the variance and convergence properties of the measured counts.
+\end_layout
+
+\begin_layout Section
+6.
+ From coincidence counts to coincidence rates
+\end_layout
+
+\begin_layout Standard
+Freedman's experiment employs a continuously operating source rather than a sequence of explicitly numbered photon-pair trials.
+\end_layout
+
+\begin_layout Standard
+Suppose the mean production rate of relevant photon pairs is
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+lambda=
+\backslash
+frac{E[N(T)]}{T},
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+where 
+\backslash
+
+\backslash
+(T
+\backslash
+
+\backslash
+) is the duration of the measurement.
+\end_layout
+
+\begin_layout Standard
+Assuming a stationary source and stable transmission and detection probabilities,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ E[N
+\backslash
+_{12}(T)] =
+\backslash
+lambda T
+\backslash
+eta_1
+\backslash
+eta_2 
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Define the measured coincidence rate
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ R(
+\backslash
+phi)=
+\backslash
+frac{N
+\backslash
+_{12}(T)}{T}.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Then
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+boxed{ E[R(
+\backslash
+phi)] =
+\backslash
+lambda
+\backslash
+eta_1
+\backslash
+eta_2 
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle.
+ } 
+\backslash
+tag{8} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+We now have a dimensionally consistent relationship.
+\end_layout
+
+\begin_layout Standard
+| Quantity | Units |
+\end_layout
+
+\begin_layout Standard
+| ------------------------------------ | --------------------- |
+\end_layout
+
+\begin_layout Standard
+| Quantum-mechanical expectation value | Dimensionless |
+\end_layout
+
+\begin_layout Standard
+| Detector efficiencies 
+\backslash
+
+\backslash
+(
+\backslash
+eta_i
+\backslash
+
+\backslash
+) | Dimensionless |
+\end_layout
+
+\begin_layout Standard
+| Pair production rate 
+\backslash
+
+\backslash
+(
+\backslash
+lambda
+\backslash
+
+\backslash
+) | 
+\backslash
+
+\backslash
+(
+\backslash
+mathrm{s}^{-1}
+\backslash
+
+\backslash
+) |
+\end_layout
+
+\begin_layout Standard
+| Measurement duration 
+\backslash
+
+\backslash
+(T
+\backslash
+
+\backslash
+) | 
+\backslash
+
+\backslash
+(
+\backslash
+mathrm{s}
+\backslash
+
+\backslash
+) |
+\end_layout
+
+\begin_layout Standard
+| Coincidence count 
+\backslash
+
+\backslash
+(N
+\backslash
+_{12}(T)
+\backslash
+
+\backslash
+) | Dimensionless integer |
+\end_layout
+
+\begin_layout Standard
+| Coincidence rate 
+\backslash
+
+\backslash
+(R(
+\backslash
+phi)
+\backslash
+
+\backslash
+) | 
+\backslash
+
+\backslash
+(
+\backslash
+mathrm{s}^{-1}
+\backslash
+
+\backslash
+) |
+\end_layout
+
+\begin_layout Section
+7.
+ The significance of the normalization rate&#x20;
+\backslash
+
+\backslash
+(R_0
+\backslash
+
+\backslash
+)
+\end_layout
+
+\begin_layout Standard
+This is where our previous discussion of identity operators becomes particularly useful.
+\end_layout
+
+\begin_layout Standard
+With both polarizers removed,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+begin{aligned} E[R_0] &=
+\backslash
+lambda
+\backslash
+eta_1
+\backslash
+eta_2 
+\backslash
+langle
+\backslash
+Psi|I_1
+\backslash
+otimes I_2|
+\backslash
+Psi
+\backslash
+rangle
+\backslash
+
+\backslash
+
+\backslash
+ &=
+\backslash
+lambda
+\backslash
+eta_1
+\backslash
+eta_2.
+ 
+\backslash
+end{aligned} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Therefore,
+ provided the source rate and detector efficiencies remain unchanged between the two experimental configurations,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+frac{E[R(
+\backslash
+phi)]}{E[R_0]} = 
+\backslash
+frac{ 
+\backslash
+lambda
+\backslash
+eta_1
+\backslash
+eta_2 
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle }{ 
+\backslash
+lambda
+\backslash
+eta_1
+\backslash
+eta_2 }.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Hence,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+boxed{ 
+\backslash
+frac{E[R(
+\backslash
+phi)]}{E[R_0]} = 
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle.
+ } 
+\backslash
+tag{9} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Similarly,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+boxed{ 
+\backslash
+frac{E[R_1]}{E[R_0]} = 
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes I_2|
+\backslash
+Psi
+\backslash
+rangle } 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+and
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+boxed{ 
+\backslash
+frac{E[R_2]}{E[R_0]} = 
+\backslash
+langle
+\backslash
+Psi|I_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle.
+ } 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+The normalization procedure can now be understood as eliminating the common experimental proportionality factors.
+\end_layout
+
+\begin_layout Section
+8.
+ An important statistical distinction for your paper
+\end_layout
+
+\begin_layout Standard
+There is a subtle but important difference between
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+frac{E[R(
+\backslash
+phi)]}{E[R_0]} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+and
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ E
+\backslash
+left[
+\backslash
+frac{R(
+\backslash
+phi)}{R_0}
+\backslash
+right].
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+In general,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+boxed{ E
+\backslash
+left[
+\backslash
+frac{X}{Y}
+\backslash
+right] 
+\backslash
+ne 
+\backslash
+frac{E[X]}{E[Y]}.
+ } 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+This is relevant to the null hypothesis you have previously been developing.
+\end_layout
+
+\begin_layout Standard
+What we have derived in equation (9) is the ratio of the expectation values of two measured rates.
+\end_layout
+
+\begin_layout Standard
+We have not established that the expectation value of their measured ratio is exactly equal to the quantum-mechanical prediction.
+\end_layout
+
+\begin_layout Standard
+For sufficiently large counts and under suitable statistical convergence conditions,
+ the measured ratio may be a consistent estimator of the theoretical ratio:
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+frac{R(
+\backslash
+phi)}{R_0} 
+\backslash
+xrightarrow{
+\backslash
+
+\backslash
+;P
+\backslash
+
+\backslash
+;} 
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+But this is a different mathematical statement from exact equality of expectation values.
+\end_layout
+
+\begin_layout Standard
+I would be quite careful about this distinction in your paper.
+\end_layout
+
+\begin_layout Section
+9.
+ Assumptions underlying the proportionality
+\end_layout
+
+\begin_layout Standard
+The derivation above is a simplified photodetection model.
+ To apply it to Freedman's actual apparatus,
+ the following conditions would need to be examined.
+\end_layout
+
+\begin_layout Standard
+| Assumption | Physical significance |
+\end_layout
+
+\begin_layout Standard
+| ----------------------------------------------- | --------------------------------------------------- |
+\end_layout
+
+\begin_layout Standard
+| Stable photon-pair production rate | Allows source rate to cancel upon normalization |
+\end_layout
+
+\begin_layout Standard
+| Stable detector efficiencies | Allows detector efficiencies to cancel |
+\end_layout
+
+\begin_layout Standard
+| Polarization-independent detector response | Prevents additional angular dependence |
+\end_layout
+
+\begin_layout Standard
+| Negligible or corrected dark counts | Excludes false detection events |
+\end_layout
+
+\begin_layout Standard
+| Negligible or corrected accidental coincidences | Ensures coincidences represent the same photon pair |
+\end_layout
+
+\begin_layout Standard
+| Stable coincidence timing acceptance | Prevents configuration-dependent counting losses |
+\end_layout
+
+\begin_layout Standard
+| Negligible or corrected dead time | Ensures linearity of the counting process |
+\end_layout
+
+\begin_layout Standard
+For example,
+ a more realistic expected count rate could be written as
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ E[R(
+\backslash
+phi)] = 
+\backslash
+lambda
+\backslash
+eta_1
+\backslash
+eta_2
+\backslash
+kappa p
+\backslash
+_{12}(
+\backslash
+phi) +r
+\backslash
+_{
+\backslash
+mathrm{acc}}(
+\backslash
+phi),
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+where 
+\backslash
+
+\backslash
+(
+\backslash
+kappa
+\backslash
+
+\backslash
+) is the coincidence timing acceptance and 
+\backslash
+
+\backslash
+(r
+\backslash
+_{
+\backslash
+mathrm{acc}}
+\backslash
+
+\backslash
+) is the accidental coincidence rate.
+\end_layout
+
+\begin_layout Standard
+The cancellation of experimental factors is therefore conditional rather than automatic.
+\end_layout
+
+\begin_layout Standard
+ 10.
+ Established photodetection theory and references
+\end_layout
+
+\begin_layout Standard
+There is an established body of quantum optics theory dealing with precisely this connection.
+ It is generally known as quantum theory of photodetection.
+\end_layout
+
+\begin_layout Standard
+In Glauber's more general electromagnetic field formulation,
+ the joint detection probability density is proportional to the second-order correlation function
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+begin{aligned} G^{(2)}(t_1,t_2)= 
+\backslash
+langle& 
+\backslash
+hat E_1^{(-)}(t_1) 
+\backslash
+hat E_2^{(-)}(t_2)
+\backslash
+
+\backslash
+
+\backslash
+ &
+\backslash
+hat E_2^{(+)}(t_2) 
+\backslash
+hat E_1^{(+)}(t_1) 
+\backslash
+rangle.
+ 
+\backslash
+end{aligned} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+The expected coincidence count is obtained by integrating this correlation function over the accepted detection time intervals,
+ incorporating the detector efficiencies.
+ This provides a more fundamental justification for your description of the counting system as an integrator.&#x20;
+\end_layout
+
+\begin_layout Standard
+[image](https://www.google.com/s2/favicons?domain=https://www.physik.uni-jena.de
+\backslash
+&sz=32)
+\end_layout
+
+\begin_layout Standard
+Physikalisch-Astronomische Fakultät+1
+\end_layout
+
+\begin_layout Standard
+I would particularly recommend the following references:
+\end_layout
+
+\begin_layout Standard
+| Reference | Relevance |
+\end_layout
+
+\begin_layout Standard
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+\end_layout
+
+\begin_layout Standard
+| R.
+ J.
+ Glauber (1963),
+ [*The Quantum Theory of Optical Coherence*](https://doi.org/10.1103/PhysRev.130.2529?utm_source=chatgpt.com),
+ Physical Review 130,
+ 2529 | Original quantum theory of correlated photodetection |
+\end_layout
+
+\begin_layout Standard
+| P.
+ L.
+ Kelley and W.
+ H.
+ Kleiner (1964),
+ [*Theory of Electromagnetic Field Measurement and Photoelectron Counting*](https://doi.org/10.1103/PhysRev.136.A316?utm_source=chatgpt.com),
+ Physical Review 136,
+ A316 | Theory connecting optical fields to accumulated photoelectron counts |
+\end_layout
+
+\begin_layout Standard
+| L.
+ Mandel and E.
+ Wolf (1995),
+ *Optical Coherence and Quantum Optics*,
+ Chapter 14 | Comprehensive photodetection theory |
+\end_layout
+
+\begin_layout Standard
+| M.
+ Fox (2006),
+ *Quantum Optics:
+ An Introduction*,
+ Section 5.8 | More accessible introduction to photodetection statistics |
+\end_layout
+
+\begin_layout Standard
+The latter two treatments are particularly relevant to understanding how the statistical properties of incident photons are related to the statistical properties of the detector counts.&#x20;
+\end_layout
+
+\begin_layout Standard
+[image](https://www.google.com/s2/favicons?domain=https://www.phys.lsu.edu
+\backslash
+&sz=32)
+\end_layout
+
+\begin_layout Standard
+phys.lsu.edu+1
+\end_layout
+
+\begin_layout Standard
+There is also a freely accessible set of [University of Jena quantum communication lecture notes](https://www.physik.uni-jena.de/pafmedia/180070/2122-qcomm-script.pdf?utm_source=chatgpt.com).
+ Section 8.3.1,
+ *Coincidence detection*,
+ particularly equations (237) and (238),
+ addresses almost exactly the connection you are interested in.
+\end_layout
+
+\begin_layout Standard
+ 11.
+ How I would incorporate this into your paper
+\end_layout
+
+\begin_layout Standard
+Given your existing Appendix A concerning click-rate measurement,
+ I would consider a section entitled:
+\end_layout
+
+\begin_layout Standard
+Relationship Between Quantum-Mechanical Expectation Values and Coincidence Count Rates
+\end_layout
+
+\begin_layout Standard
+The essential theoretical progression would be
+\end_layout
+
+\begin_layout Standard
+Quantum-mechanical transmission probability
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+(
+\backslash
+langle
+\backslash
+Psi|
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2|
+\backslash
+Psi
+\backslash
+rangle
+\backslash
+
+\backslash
+)
+\end_layout
+
+\begin_layout Standard
+Born rule
+\end_layout
+
+\begin_layout Standard
+Joint transmission expectation
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+(E[X_1X_2]
+\backslash
+
+\backslash
+)
+\end_layout
+
+\begin_layout Standard
+Detector efficiencies
+\end_layout
+
+\begin_layout Standard
+Joint detection expectation
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+(E[D_1D_2]=
+\backslash
+eta_1
+\backslash
+eta_2E[X_1X_2]
+\backslash
+
+\backslash
+)
+\end_layout
+
+\begin_layout Standard
+Accumulation over time
+\end_layout
+
+\begin_layout Standard
+Expected coincidence count
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+(E[N
+\backslash
+_{12}(T)]=
+\backslash
+lambda T E[D_1D_2]
+\backslash
+
+\backslash
+)
+\end_layout
+
+\begin_layout Standard
+Rate calculation and normalization
+\end_layout
+
+\begin_layout Standard
+Normalized theoretical coincidence rate
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+(
+\backslash
+displaystyle
+\backslash
+frac{E[R(
+\backslash
+phi)]}{E[R_0]}
+\backslash
+
+\backslash
+)
+\end_layout
+
+\begin_layout Standard
+I would favour the elementary random-variable derivation for your paper,
+ supported by references to Glauber's and Kelley and Kleiner's more fundamental photodetection theories.
+ It is mathematically transparent and makes the assumptions at each stage explicit without requiring a full quantum field treatment.
+\end_layout
+
+\begin_layout Standard
+I have deliberately developed a general idealized model here rather than claiming that every assumption has been verified against Freedman's actual counting circuitry.
+ That would be the next stage of the investigation.
+\end_layout
+
+\begin_layout Standard
+The particularly useful feature of this approach is that it maintains a clear distinction between the quantum-mechanical prediction,
+ the optical transmission process,
+ the detector response and the statistical measurement.
+ It establishes their relationship through a sequence of mathematical arguments rather than through a direct substitution of one quantity for another.
+\end_layout
+
+\end_body
+\end_document

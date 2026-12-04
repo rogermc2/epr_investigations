@@ -1,0 +1,316 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+The probability 
+\begin_inset Formula $`P(R(ϕ)R0)`$
+\end_inset
+
+ that both photons are transmitted by the respective polarizers is defined by the matrix element 
+\begin_inset Formula $⟨γ1γ2|π1(ϕ1)π2(ϕ2)|γ1γ2⟩$
+\end_inset
+
+ [Freedman1972,
+ equation (II.9)][Freedman1972,
+ equation (I.7)]
+\backslash
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+P(π1(ϕ1)π2(ϕ2)) & = & ⟨γ1γ2|π1(ϕ1)⊗π2(ϕ2)|γ1γ2⟩(1)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where:
+\begin_inset Formula 
+\begin{eqnarray}
+⟨γ1γ2|π1(ϕ1)⊗π2(ϕ2)|γ2γ1⟩ & = & (⟨γ1|⊗⟨γ2|)(π1(ϕ1)|γ2⟩⊗π2(ϕ2)|γ1⟩)(2)\\
+ & = & ⟨γ1|π1(ϕ1)|γ2⟩⟨γ2|π2(ϕ2)|γ1⟩(3)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Define 
+\begin_inset Formula $|γ1γ2⟩≡|γ1⟩⊗|γ2⟩∈\mathcal{H}1⊗\mathcal{H}2$
+\end_inset
+
+ as the product state where 
+\begin_inset Formula $𝒽1$
+\end_inset
+
+ and 
+\begin_inset Formula $𝒽2$
+\end_inset
+
+ are two Hilbert vector spaces containing the states 
+\begin_inset Formula $|γ1⟩$
+\end_inset
+
+ and 
+\begin_inset Formula $|γ2⟩$
+\end_inset
+
+ respectively :
+\begin_inset Formula 
+\begin{eqnarray}
+|γ1γ2⟩ & = & 12(H1H2−V1V2)(4)\\
+ & = & 12([10]1[10]2−[01]1[01]2)(5)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Four dimensional Kronecker basis:
+\begin_inset Formula 
+\begin{eqnarray}
+|γ1iγ2j⟩ & = & |γ1i⟩⊗|γ2j⟩(6)\\
+ & = & [γ1i,1×γ2jγ1i,2×γ2j](7)\\
+ & = & [γ1i,1γ2j,1γ1i,1γ2j,2γ1i,2γ2j,1γ1i,2γ2j,2]T(8)
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+|γ1Hγ2H⟩ & = & [1000]T(9)\\
+|γ1Hγ2V⟩ & = & [0100]T(10)\\
+|γ1Hγ2V⟩ & = & [0010]T(11)\\
+|γ1Vγ2V⟩ & = & [0001]T(12)
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+|γ1γ2⟩ & = & 12(|γ1Hγ2H⟩−|γ1Vγ2V⟩)(13)\\
+ & = & 12[100−1](14)
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+⟨γ1γ2| & = & 12[100−1](15)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Standard
+For local operators 
+\begin_inset Formula $π1(ϕ1)$
+\end_inset
+
+ and 
+\begin_inset Formula $π2(ϕ2)$
+\end_inset
+
+ acting on the Hilbert spaces 
+\begin_inset Formula $\mathcal{H}1$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathcal{H}2$
+\end_inset
+
+ respectively the matrix element factorizes via the inner product structure of the composite Hilbert space:
+\begin_inset Formula 
+\begin{eqnarray}
+πi(ϕi) & = & [12(εMi+εmi)+12(εMi−εmi)cos(2ϕi)12(εMi−εmi)sin(2ϕi)12(εMi−εmi)sin(2ϕi)12(εMi+εmi)−12(εMi−εmi)cos(2ϕi)](16)
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+(⟨γ1|⊗⟨γ2|)(π1(ϕ1)|γ2⟩⊗π2(ϕ2)|γ1⟩)(17)\\
+⟨γ1|π1(ϕ1)|γ2⟩γ2π2(ϕ2)|γ1⟩(18)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Define:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $Ai=12(εMi+εmi)$
+\end_inset
+
+ ,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $Bi=12(εMi−εmi$
+\end_inset
+
+) .
+\begin_inset Formula 
+\begin{eqnarray}
+πi(ϕi) & = & [Ai+Bicos(2ϕi)Bisin(2ϕi)Bisin(2ϕi)Ai−Bicos(2ϕi)](19)
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & ⟨γ1γ2|[A1+B1cos(2ϕ1)B1sin(2ϕ1)00B1sin(2ϕ1)A1−B1cos(2ϕ1)0000A2+B2cos(2ϕ2)B2sin(2ϕ2)00B2sin(2ϕ2)A2−B2cos(2ϕ2)]|γ1γ2⟩(20)\\
+ & = & ⟨γ1γ2|[A1+B1cos(2ϕ1)B1sin(2ϕ1)00B1sin(2ϕ1)A1−B1cos(2ϕ1)0000A2+B2cos(2ϕ2)B2sin(2ϕ2)00B2sin(2ϕ2)A2−B2cos(2ϕ2)]12[100−1](21)\\
+ & = & 12⟨γ1γ2|[A1+B1cos(2ϕ1)B1sin(2ϕ1)−B2sin(2ϕ2)−A2+B2cos(2ϕ2)](22)
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & ⟨γ1γ2|[A1+B1cos(2ϕ1)B1sin(2ϕ1)00B1sin(2ϕ1)A1−B1cos(2ϕ1)0000A2+B2cos(2ϕ2)B2sin(2ϕ2)00B2sin(2ϕ2)A2−B2cos(2ϕ2)]|γ1γ2⟩(23)\\
+ & = & 1212[100−1][A1+B1cos(2ϕ1)B1sin(2ϕ1)−B2sin(2ϕ2)−A2+B2cos(2ϕ2)](24)\\
+ &  & =12(A1+B1cos(2ϕ1)+A2−B2cos(2ϕ2))(25)\\
+ &  & =12(12(εM1+εm1)+12(εM2+εm2)+12(εM1−εm1)cos(2ϕ1)+12(εM2−εm2)cos(2ϕ2))(26)\\
+ &  & =14((εM1+εm1)+(εM2+εm2)+(εM1−εm1)cos(2ϕ1)+(εM2−εm2)cos(2ϕ2))(27)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\end_body
+\end_document
