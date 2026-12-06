@@ -1121,6 +1121,10 @@ Quantum-mechanical transmission probability -
 
 \end_layout
 
+\begin_layout Subsubsection
+Statistical Description Of Polarizer Outcomes
+\end_layout
+
 \begin_layout Standard
 Consider an ensemble of photon pairs and define random variables 
 \begin_inset Formula $\left\{ X_{k1},X_{k2}\right\} \in\left\{ 0,1\right\} $
@@ -1128,25 +1132,72 @@ Consider an ensemble of photon pairs and define random variables
 
  such that,
  for the k-th pair:
-\begin_inset Formula 
-\begin{eqnarray}
-X_{ki} & = & \begin{cases}
-1 & Photon\,i\,transmitted\\
-0 & Photon\,i\,not\,transmitted
-\end{cases}
-\end{eqnarray}
+\end_layout
 
+\begin_layout Standard
+\begin_inset Formula $X_{ki}=0$
 \end_inset
 
- The product of 
-\begin_inset Formula $X_{k1}$
+ means that the k-th photon was not transmitted by a polarizer.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $X_{ki}=1$
+\end_inset
+
+ means that the k-th photon was transmitted by a polarizer.
+ 
+\end_layout
+
+\begin_layout Standard
+The product 
+\begin_inset Formula $X_{k1}X_{k2}=1$
+\end_inset
+
+ represents the transmission of both photons of a pair by a polarizer.
+\end_layout
+
+\begin_layout Standard
+The product 
+\begin_inset Formula $X_{k1}X_{k2}=0$
+\end_inset
+
+ represents at least one photon of a pair not being transmitted by a polarizer.
+ Therefore,
+ the expectstion value 
+\begin_inset Formula $E\left(X_{k1}X_{k2}\right)$
+\end_inset
+
+ represents the probability 
+\begin_inset Formula $P_{12}\left(\phi_{1},\phi_{2}\right)$
+\end_inset
+
+ that a pair of photons is transmitted by polarizers having orientations 
+\begin_inset Formula $\phi_{1}$
 \end_inset
 
  and 
-\begin_inset Formula $X_{k2}$
+\begin_inset Formula $\phi_{3}$
 \end_inset
 
- represents the transmission of the two photons of the :
+.
+\end_layout
+
+\begin_layout Standard
+As 
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
+\end_inset
+
+ is the theoretical probability that each photon of a pair passes through its respective anlyser 
+\begin_inset Formula $E\left(X_{1}X_{2}\right)$
+\end_inset
+
+ is an estimate of the quantum-mechanical prediction 
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1390,20 +1441,36 @@ Product Of Joint Transmission
 
 \begin_layout Standard
 Consequently,
- according to the quantum-mechanical prediction:
+ in accordance with the quantum-mechanical prediction:
 \begin_inset Formula 
 \begin{eqnarray}
-E\left(X_{1k}X_{2k}\right) & = & P_{12}\left(\phi_{1},\phi_{2}\right)\\
+E\left(X_{1}X_{2}\right) & = & P_{12}\left(\phi_{1},\phi_{2}\right)\\
  & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
 \end{eqnarray}
 
 \end_inset
 
- 
+
+\end_layout
+
+\begin_layout Standard
+The random variables 
+\begin_inset Formula $X_{k1}$
+\end_inset
+
+ and 
+\begin_inset Formula $X_{k2}$
+\end_inset
+
+ describe outcomes at respective polarizer settings and does not require the assignment of simultaneous outcomes for other polarizer settings.
 \end_layout
 
 \begin_layout Itemize
 Joint transmission expectation - Born rule
+\end_layout
+
+\begin_layout Subsubsection
+Statistical Description Of Detector Operation
 \end_layout
 
 \begin_layout Itemize
