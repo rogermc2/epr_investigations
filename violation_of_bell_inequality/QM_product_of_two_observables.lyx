@@ -105,7 +105,7 @@
 \begin_body
 
 \begin_layout Title
-quantum-mechanical expectation value of an observable
+Quantum-Mechanical Expectation Value Of An Observable
 \end_layout
 
 \begin_layout Standard
@@ -136,14 +136,12 @@ There is a rather interesting historical and mathematical question here.
 \end_layout
 
 \begin_layout Standard
-In Freedman's particular application,
- there is a further question:
+In Freedman's particular application there is a further question:
  why should the expectation value of the product of two transmission operators represent the probability of joint photon transmission?
 \end_layout
 
 \begin_layout Standard
-These are related questions,
- but they have somewhat different historical and mathematical origins.
+These are related questions but they have somewhat different historical and mathematical origins.
 \end_layout
 
 \begin_layout Section
@@ -423,8 +421,7 @@ Historical Origins
 \end_layout
 
 \begin_layout Standard
-Of these,
- von Neumann's work of 1927 is probably the most relevant.
+Of these von Neumann's work of 1927 is probably the most relevant.
 \end_layout
 
 \begin_layout Standard
@@ -662,7 +659,7 @@ The product of commuting quantum operators represents the product of their joint
 
 \begin_layout Standard
 The restriction to commuting operators is important.
- The same statistical interpretation cannot generally be given to the product of two noncommuting observables.
+ The same statistical interpretation cannot generally be given to the product of two non-commuting observables.
 \end_layout
 
 \begin_layout Section
@@ -1470,7 +1467,7 @@ Statistical transformation theory
 \begin_inset Text
 
 \begin_layout Plain Layout
-von Neumann (1927),
+von  (1927),
  
 \end_layout
 
@@ -1495,7 +1492,7 @@ Mathematical foundations and spectral projections
 \begin_inset Text
 
 \begin_layout Plain Layout
-von Neumann (1927),
+von  (1927),
 \end_layout
 
 \begin_layout Plain Layout
@@ -1519,7 +1516,7 @@ Probability-theoretic foundations of quantum mechanics
 \begin_inset Text
 
 \begin_layout Plain Layout
-von Neumann (1932),
+von  (1932),
 \end_layout
 
 \begin_layout Plain Layout
@@ -1548,7 +1545,7 @@ measurements
 \begin_inset Text
 
 \begin_layout Plain Layout
-Birkhoff and von Neumann (1936),
+Birkhoff and von  (1936),
 \end_layout
 
 \begin_layout Plain Layout
@@ -1624,7 +1621,7 @@ Significance for your paper
 \end_layout
 
 \begin_layout Standard
-I now distinguish three separate relationships in the theoretical development:
+Three separate relationships in the theoretical development can be distinguished:
 \end_layout
 
 \begin_layout Standard
@@ -1652,7 +1649,7 @@ status open
 \end_layout
 
 \begin_layout Plain Layout
-Quantum Measurememt Theory
+Quantum Measurement Theory
 \end_layout
 
 \end_inset
@@ -1796,52 +1793,28 @@ Given two Hermitian operators
 
  there exists,
  in finite dimensions,
- a common orthonormal eigenbasis such that
+ a common orthonormal eigenbasis such that:
+\begin_inset Formula 
+\begin{eqnarray}
+A\left|u_{i}\right\rangle  & = & a_{i}\left|u_{i}\right\rangle \\
+B\left|u_{i}\right\rangle  & = & b_{i}\left|u_{i}\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
+Consequently:
+\begin_inset Formula 
+\begin{eqnarray}
+AB\left|u_{i}\right\rangle  & = & a_{i}b_{i}\left|u_{i}\right\rangle 
+\end{eqnarray}
 
-\backslash
+\end_inset
 
-\backslash
-[ A|u_i
-\backslash
-rangle=a_i|u_i
-\backslash
-rangle,
- 
-\backslash
-qquad B|u_i
-\backslash
-rangle=b_i|u_i
-\backslash
-rangle.
- 
-\backslash
 
-\backslash
-]
-\end_layout
-
-\begin_layout Standard
-Consequently,
-\end_layout
-
-\begin_layout Standard
-
-\backslash
-
-\backslash
-[ AB|u_i
-\backslash
-rangle=a_ib_i|u_i
-\backslash
-rangle.
- 
-\backslash
-
-\backslash
-]
 \end_layout
 
 \begin_layout Standard
@@ -1849,148 +1822,62 @@ The product operator therefore has eigenvalues equal to the products of the indi
 \end_layout
 
 \begin_layout Standard
-Applying Born's probability rule and the ordinary statistical definition of expectation gives
+Applying Born's probability rule and the ordinary statistical definition of expectation gives:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(XY\right) & = & \sum_{i}a_{i}b_{i}P_{i}\\
+ & = & \sum_{i}a_{i}b_{i}\left|\left\langle u_{i}\mid\psi\right\rangle \right|^{2}\\
+ & = & \left\langle \psi\right|AB\left|\psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+^
 \end_layout
 
 \begin_layout Standard
+The existence of a common eigenbasis provides the mathematical connection between the operator product and the statistical product.
+\end_layout
 
-\backslash
-
-\backslash
-[ 
-\backslash
-begin{aligned} E[XY] &=
-\backslash
-sum_i a_ib_iP_i
-\backslash
-
-\backslash
-
-\backslash
- &=
-\backslash
-sum_i a_ib_i|
-\backslash
-langle u_i|
-\backslash
-psi
-\backslash
-rangle|^2
-\backslash
-
-\backslash
-
-\backslash
- &=
-\backslash
-langle
-\backslash
-psi|AB|
-\backslash
-psi
-\backslash
-rangle.
- 
-\backslash
-end{aligned} 
-\backslash
-
-\backslash
-]
+\begin_layout Subsection
+Application to Freedman
 \end_layout
 
 \begin_layout Standard
-It is the existence of a common eigenbasis that provides the mathematical connection between the operator product and the statistical product.
+The particularly satisfying aspect of Freedman's case is that commutativity follows immediately from the tensor product structure:
+\begin_inset Formula 
+\begin{eqnarray}
+\left(\pi_{1}\otimes I_{2}\right)\left(I_{1}\otimes\pi_{2}\right) & = & \left(I_{1}\otimes\pi_{2}\right)\left(\pi_{1}\otimes I_{2}\right)\\
+ & = & \pi_{1}\otimes\pi_{2}
+\end{eqnarray}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
-# Application to Freedman
+Thus 
+\begin_inset Formula $\pi_{1}\otimes I_{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $I_{1}\otimes\pi_{2}$
+\end_inset
+
+ commute:
+\begin_inset Formula 
+\begin{eqnarray}
+\left[\pi_{1}\otimes I_{2},I_{1}\otimes\pi_{2}\right] & = & 0
+\end{eqnarray}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
-The particularly satisfying aspect of Freedman's case is that commutativity follows immediately from the tensor product structure that we have recently been discussing:
-\end_layout
-
-\begin_layout Standard
-
-\backslash
-
-\backslash
-[ 
-\backslash
-begin{aligned} &(
-\backslash
-pi_1
-\backslash
-otimes I_2)(I_1
-\backslash
-otimes
-\backslash
-pi_2)
-\backslash
-
-\backslash
-
-\backslash
- &=(I_1
-\backslash
-otimes
-\backslash
-pi_2)(
-\backslash
-pi_1
-\backslash
-otimes I_2)
-\backslash
-
-\backslash
-
-\backslash
- &=
-\backslash
-pi_1
-\backslash
-otimes
-\backslash
-pi_2.
- 
-\backslash
-end{aligned} 
-\backslash
-
-\backslash
-]
-\end_layout
-
-\begin_layout Standard
-Thus,
-\end_layout
-
-\begin_layout Standard
-
-\backslash
-
-\backslash
-[ [
-\backslash
-pi_1
-\backslash
-otimes I_2,
-\backslash
- I_1
-\backslash
-otimes
-\backslash
-pi_2]=0.
- 
-\backslash
-
-\backslash
-]
-\end_layout
-
-\begin_layout Standard
-The operators commute irrespective of the polarization angles because they act on different subsystems.
+These operators commute irrespective of the polarization angles because they act on different subsystems.
 \end_layout
 
 \begin_layout Standard
@@ -1998,80 +1885,58 @@ There is,
  however,
  one distinction worth preserving in your paper.
  The common-eigenbasis argument establishes the expectation of the product of the eigenvalues.
- Since Freedman's imperfect polarizers have transmission probabilities as eigenvalues,
- an additional measurement interpretation is required to connect those values to binary transmission events.
+\end_layout
+
+\begin_layout Standard
+Because Freedman's imperfect polarizers have transmission probabilities as eigenvalues an additional measurement interpretation is needed to connect those values to binary transmission events.
  This is where the generalized measurement theory discussed previously enters.
 \end_layout
 
-\begin_layout Standard
-# Reading von Neumann
+\begin_layout Subsection
+Reading von Neumann
 \end_layout
 
 \begin_layout Standard
-In your copy of *Mathematical Foundations of Quantum Mechanics*,
- I would investigate the discussions of:
+In Mathematical Foundations of Quantum Mechanics investigate the discussions of:
 \end_layout
 
-\begin_layout Standard
-- Simultaneous measurability of physical quantities.
+\begin_layout Itemize
+Simultaneous measurability of physical quantities.
 \end_layout
 
-\begin_layout Standard
-- Commuting operators and their spectral resolutions.
+\begin_layout Itemize
+Commuting operators and their spectral resolutions.
 \end_layout
 
-\begin_layout Standard
-- Functions of simultaneously measurable quantities.
+\begin_layout Itemize
+Functions of simultaneously measurable quantities.
 \end_layout
 
-\begin_layout Standard
-- Statistical expectation values.
+\begin_layout Itemize
+Statistical expectation values.
 \end_layout
 
 \begin_layout Standard
 In particular,
- look for his treatment of a function of two compatible physical quantities,
+ look for his treatment of a function of two compatible physical quantities 
+\begin_inset Formula $C=f\left(A,B\right)$
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
+Freedman's operator product is simply the special case 
+\begin_inset Formula $f\left(a,b\right)=ab$
+\end_inset
 
-\backslash
-
-\backslash
-[ C=f(A,B).
- 
-\backslash
-
-\backslash
-]
-\end_layout
-
-\begin_layout Standard
-Freedman's operator product is simply the special case
-\end_layout
-
-\begin_layout Standard
-
-\backslash
-
-\backslash
-[ f(a,b)=ab.
- 
-\backslash
-
-\backslash
-]
-\end_layout
-
-\begin_layout Standard
-I haven't established the precise page reference in von Neumann's book,
- but this is the mathematical development I would look for.
+.
 \end_layout
 
 \begin_layout Standard
 It would be rather nice to establish a continuous theoretical progression in your paper from von Neumann's original formulation,
  through Freedman's transmission operators,
- to the photodetection and coincidence-counting theory of Mandel and Wolf.
+ to the photo-detection and coincidence-counting theory of Mandel and Wolf.
 \end_layout
 
 \end_body
