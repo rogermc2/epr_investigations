@@ -1110,8 +1110,7 @@ The statistical expectation value which predicts the mean number of registered c
 \end_layout
 
 \begin_layout Standard
-The detector model provides the mathematical bridge between them,
- while the counting and normalization procedures complete the connection.
+The detector model provides the mathematical bridge between them while the counting and normalization procedures complete the connection.
 \end_layout
 
 \begin_layout Itemize
@@ -1245,7 +1244,7 @@ Physical Result
 \begin_inset Text
 
 \begin_layout Plain Layout
-Niether transmitted
+Neither transmitted
 \end_layout
 
 \end_inset

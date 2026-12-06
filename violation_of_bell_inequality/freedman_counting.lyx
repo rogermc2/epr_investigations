@@ -128,7 +128,7 @@ Detector:
 \end_layout
 
 \begin_layout Itemize
--Counting system:
+Counting system:
  accumulates detector events and identifies coincidences over a measurement interval.
 \end_layout
 
@@ -637,8 +637,7 @@ The detector converts the presence of a transmitted photon into a macroscopic el
 \end_layout
 
 \begin_layout Section
-2.
- The quantum-mechanical description of transmission
+Quantum-Mechanical Description Of Transmission
 \end_layout
 
 \begin_layout Standard
@@ -654,7 +653,15 @@ Define:
 \end_layout
 
 \begin_layout Standard
-The joint transmission probability is:
+The joint transmission probability for photons 
+\begin_inset Formula $\gamma_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\gamma_{2}$
+\end_inset
+
+ is:
 \begin_inset Formula 
 \begin{eqnarray}
 P_{12}\left(\phi_{1},\phi_{2}\right) & = & \left\langle \varPsi\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\varPsi\right\rangle 
@@ -1214,11 +1221,11 @@ Notice the introduction of a distinction between the transmission of a photon an
 \end_layout
 
 \begin_layout Section
-A Coincidence Counter As An Integrator
+Coincidence Counter As An Integrator
 \end_layout
 
 \begin_layout Standard
-Your description of the counting mechanism as an integrator is particularly appropriate.
+The description of the counting mechanism as an integrator is particularly appropriate.
 \end_layout
 
 \begin_layout Standard
@@ -2177,7 +2184,7 @@ There is also a freely accessible set of [University of Jena quantum communicati
 \end_layout
 
 \begin_layout Section
- How I would incorporate this into your paper
+How I would incorporate this into your paper
 \end_layout
 
 \begin_layout Standard
@@ -2446,7 +2453,7 @@ Normalized theoretical coincidence rate
 \end_layout
 
 \begin_layout Standard
-I would favor the elementary random-variable derivation for your paper supported by references to Glauber's and Kelley and Kleiner's more fundamental photo-detection theories.
+I  favor the elementary random-variable derivation for your paper supported by references to Glauber's and Kelley and Kleiner's more fundamental photo-detection theories.
  It is mathematically transparent and makes the assumptions at each stage explicit without requiring a full quantum field treatment.
 \end_layout
 

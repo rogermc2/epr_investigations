@@ -1,0 +1,2078 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+quantum-mechanical expectation value of an observable
+\end_layout
+
+\begin_layout Standard
+There is a rather interesting historical and mathematical question here.
+ I would distinguish the origins of the two expressions 
+\begin_inset Formula $\left\langle \psi\right|A\left|\psi\right\rangle $
+\end_inset
+
+ and 
+\begin_inset Formula $\left\langle \psi\right|AB\left|\psi\right\rangle $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\left\langle \psi\right|A\left|\psi\right\rangle $
+\end_inset
+
+ represents the quantum-mechanical expectation value of an observable.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\left\langle \psi\right|AB\left|\psi\right\rangle $
+\end_inset
+
+ raises the additional question of why the product of two operators should represent the joint statistical properties of two physical quantities.
+\end_layout
+
+\begin_layout Standard
+In Freedman's particular application,
+ there is a further question:
+ why should the expectation value of the product of two transmission operators represent the probability of joint photon transmission?
+\end_layout
+
+\begin_layout Standard
+These are related questions,
+ but they have somewhat different historical and mathematical origins.
+\end_layout
+
+\begin_layout Section
+Historical origins:
+ 1926–1932
+\end_layout
+
+\begin_layout Standard
+The expression can be traced back to the development of the statistical interpretation of quantum mechanics in the late 1920s.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="7" columns="3">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Year
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Author 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Relevant development
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1925
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Heisenberg
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Representation of physical quantities 
+\end_layout
+
+\begin_layout Plain Layout
+by matrices and their products
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1926
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Born
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Probability interpretation of 
+\end_layout
+
+\begin_layout Plain Layout
+quantum amplitudes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1927
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Dirac and Jordan 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Statistical transformation theory and probabilities
+\end_layout
+
+\begin_layout Plain Layout
+relating different physical quantities
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1927
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+von Neumann
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Hilbert space formulation,
+ projection operators
+\end_layout
+
+\begin_layout Plain Layout
+and statistical ensembles
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1932
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+von Neumann
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Systematic mathematical foundations of 
+\end_layout
+
+\begin_layout Plain Layout
+quantum measurement and expectation values
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1936
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Birkhoff and von Neumann
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Logical interpretation of projection operators 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Historical Origins
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Of these,
+ von Neumann's work of 1927 is probably the most relevant.
+\end_layout
+
+\begin_layout Standard
+Von Neumann developed a formulation of quantum probability in terms of projection operators rather than probability amplitudes.
+ 
+\end_layout
+
+\begin_layout Standard
+He was particularly concerned with the statistical properties of ensembles and simultaneously measurable physical quantities.
+\end_layout
+
+\begin_layout Section
+The origin of the expectation value of a single operator
+\end_layout
+
+\begin_layout Standard
+Consider an observable 
+\begin_inset Formula $A$
+\end_inset
+
+ with discrete eigenvalues 
+\begin_inset Formula $a_{i}$
+\end_inset
+
+ and corresponding orthonormal eigenvectors 
+\begin_inset Formula $\left|a_{i}\right\rangle $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Its spectral representation is:
+\begin_inset Formula 
+\begin{eqnarray}
+A & = & \sum_{i}a_{i}\left|a_{i}\right\rangle \left\langle a_{i}\right|
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A system is prepared in the normalized state:
+\begin_inset Formula 
+\begin{eqnarray}
+\left|\psi\right\rangle  & = & \sum_{i}c_{i}\left|a_{i}\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+According to Born's probability rule:
+\begin_inset Formula 
+\begin{eqnarray}
+P\left(a_{i}\right) & = & \left|\left\langle \psi\right\rangle \right|^{2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+From ordinary probability theory,
+ the expectation of the measured quantity is:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(A\right) & = & \sum_{i}a_{i}P\left(a_{i}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Substituting Born's rule:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(A\right) & = & \sum_{i}a_{i}\left|\left\langle a_{i}\mid\psi\right\rangle \right|^{2}\\
+ & = & \sum_{i}a_{i}\left|\psi|\mid a_{i}\right\rangle \left\langle a_{i}\mid\psi\right|\\
+ & = & \left\langle \psi\right|\left(\sum_{i}a_{i}\left|a_{i}\right\rangle \left\langle a_{i}\right|\right)\left|\psi\right\rangle \\
+ & = & \left\langle \psi\right|A\left|\psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+What is particularly significant here is that the expectation-value expression is not an arbitrary mathematical construction.
+ Once Born's probability rule and the spectral representation are accepted it follows from the ordinary statistical definition of expectation.
+\end_layout
+
+\begin_layout Section
+Why introduce a product of operators?
+\end_layout
+
+\begin_layout Standard
+Consider two simultaneously measurable physical quantities represented by commuting Hermitian operators 
+\begin_inset Formula $\left[A,B\right]=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For simplicity,
+ assume a finite-dimensional Hilbert space.
+\end_layout
+
+\begin_layout Standard
+Because the operators commute,
+ we can construct a common orthonormal eigenbasis 
+\begin_inset Formula $(|u_{i}\rangle)$
+\end_inset
+
+ satisfying:
+\begin_inset Formula 
+\begin{eqnarray}
+A\left|u_{i}\right\rangle  & = & a_{i}\left|u_{i}\right\rangle \\
+B\left|u_{i}\right\rangle  & = & b_{i}\left|u_{i}\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Now consider the product operator:
+\begin_inset Formula 
+\begin{eqnarray}
+AB\left|u_{i}\right\rangle  & = & A\left(B\left|u_{i}\right\rangle \right)\\
+ & = & A\left(b_{i}\left|u_{i}\right\rangle \right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore,
+ the eigenvalues of the product operator 
+\begin_inset Formula $(AB)$
+\end_inset
+
+ are the products of the individual measurement values:
+\begin_inset Formula 
+\begin{eqnarray}
+AB & = & \sum_{i}a_{i}b_{i}\left|u_{i}\right\rangle \left\langle u_{i}\right|
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+From ordinary probability theory,
+ the expectation of the product of two jointly measured random variables 
+\backslash
+
+\backslash
+(X
+\backslash
+
+\backslash
+) and 
+\backslash
+
+\backslash
+(Y
+\backslash
+
+\backslash
+) is:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(XY\right) & = & \sum_{i}a_{i}b_{i}P_{i}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where 
+\backslash
+
+\backslash
+(P_i
+\backslash
+
+\backslash
+) is the probability associated with the common eigenstate.
+\end_layout
+
+\begin_layout Standard
+Applying Born's rule:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(XY\right) & = & \sum_{i}a_{i}b_{i}\left|\left\langle u_{i}\mid\psi\right\rangle \right|^{2}\\
+ & = & \left\langle \psi\right|AB\left|\psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This is the fundamental mathematical reason for the use of the product expression 
+\begin_inset Formula $\left\langle \psi\right|AB\left|\psi\right\rangle $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+The product of commuting quantum operators represents the product of their jointly measured eigenvalues
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+The restriction to commuting operators is important.
+ The same statistical interpretation cannot generally be given to the product of two noncommuting observables.
+\end_layout
+
+\begin_layout Section
+The special case of projection operators
+\end_layout
+
+\begin_layout Standard
+This is where the historical development becomes particularly relevant to Freedman's experiment
+\end_layout
+
+\begin_layout Standard
+Von Neumann recognized that a projection operator 
+\begin_inset Formula $(P)$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $P^{2}=P$
+\end_inset
+
+ and 
+\begin_inset Formula $P^{\dagger}=P$
+\end_inset
+
+ only has the possible eigenvalues 
+\begin_inset Formula $0$
+\end_inset
+
+ and 
+\begin_inset Formula $1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+These eigenvalues can be interpreted as the answers to a physical yes-or-no question.
+\end_layout
+
+\begin_layout Standard
+For example:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Quotes eld
+\end_inset
+
+Is the photon polarized along a particular axis?
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The expectation value is:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(X\right) & = & 0\times P\left(X=0\right)+1\times P\left(X=1\right)\\
+ & = & P\left(X=1\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+begin{aligned} E[X] &=0
+\backslash
+times P(X=0)+1
+\backslash
+times P(X=1)
+\backslash
+
+\backslash
+
+\backslash
+ &=P(X=1).
+ 
+\backslash
+end{aligned} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Consequently:
+\begin_inset Formula 
+\begin{eqnarray}
+P\left(X=1\right) & = & \left\langle \psi\right|P\left|\psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+An expectation value has become a probability precisely because the observable is binary.
+\end_layout
+
+\begin_layout Standard
+Von Neumann explicitly recognized the logical significance of this relationship between projection operators and physical propositions.
+\end_layout
+
+\begin_layout Section
+The product as a logical AND operation
+\end_layout
+
+\begin_layout Standard
+Now consider two commuting projection operators 
+\begin_inset Formula $P$
+\end_inset
+
+ and 
+\begin_inset Formula $Q$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Their product is itself a projection operator because:
+\begin_inset Formula 
+\begin{eqnarray}
+\left(PQ\right)^{2} & = & PQPQ\\
+ & = & P^{2}Q^{2}\\
+ & = & PQ
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Furthermore:
+\begin_inset Formula 
+\begin{eqnarray}
+\left(PQ\right)^{\dagger} & = & QP\\
+ & = & PQ
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The product projects onto the intersection of the two corresponding subspaces.
+\end_layout
+
+\begin_layout Standard
+The corresponding classical binary variables have the following properties:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+X
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Y
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+XY
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Thus:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(XY\right) & = & P\left(X=1,Y=1\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The corresponding quantum-mechanical expression is:
+\begin_inset Formula 
+\begin{eqnarray}
+P\left(X=1,Y=1\right) & = & \left\langle \psi\right|PQ\left|\psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefor there is a direct relationship between:
+\end_layout
+
+\begin_layout Itemize
+The logical conjunction of two propositions.
+\end_layout
+
+\begin_layout Itemize
+The intersection of two Hilbert subspaces.
+\end_layout
+
+\begin_layout Itemize
+The product of two commuting projection operators.
+\end_layout
+
+\begin_layout Itemize
+The probability of two affirmative measurement outcomes.
+\end_layout
+
+\begin_layout Standard
+This is a rather beautiful connection between logic,
+ linear algebra and probability theory.
+\end_layout
+
+\begin_layout Section
+Application to Freedman's experiment
+\end_layout
+
+\begin_layout Standard
+Returning considerations of identity operators,
+ consider two ideal polarizers.
+\end_layout
+
+\begin_layout Standard
+On the composite Hilbert space their transmission projectors are:
+\begin_inset Formula 
+\begin{eqnarray}
+\Pi_{1} & = & P_{1}\otimes I_{2}\\
+\Pi_{2} & = & I_{1}\otimes P_{2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+These necessarily commute,
+ so:
+\begin_inset Formula 
+\begin{eqnarray}
+\Pi_{1}\Pi_{2} & = & P_{1}\otimes P_{2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore:
+\begin_inset Formula 
+\begin{eqnarray}
+P\left(X=1,Y=1\right) & = & \left\langle \psi\right|P_{1}\otimes P_{2}\left|\psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The product operator represents the proposition that Photon 1 is transmitted AND photon 2 is transmitted which is the physical meaning of the product in the ideal polarizer case.
+\end_layout
+
+\begin_layout Section
+An important complication in Freedman's formulation
+\end_layout
+
+\begin_layout Standard
+There is,
+ however,
+ a distinction that deserves particular attention in your paper.
+\end_layout
+
+\begin_layout Standard
+Freedman's polarizer operators are not generally projection operators.
+\end_layout
+
+\begin_layout Standard
+In the principal-axis basis:
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{i} & = & \begin{bmatrix}\epsilon^{i}_{M} & 0\\
+0 & \epsilon^{i}_{m}
+\end{bmatrix}\\
+\pi^{2}_{i} & = & \begin{bmatrix}\left(\epsilon^{i}_{M}\right)^{2} & 0\\
+0 & \left(\epsilon^{i}_{m}\right)^{2}
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In general,
+\begin_inset Formula 
+\begin{eqnarray}
+\pi^{2}_{i} & \neq & \pi_{i}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Their eigenvalues are transmission probabilities rather than the binary values zero and one.
+\end_layout
+
+\begin_layout Standard
+In modern quantum measurement theory,
+ such operators are called effects that satisfy:
+\begin_inset Formula 
+\begin{eqnarray*}
+0\leq & \pi_{1} & \leq I_{i}
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The two possible transmission outcomes are represented by the operators 
+\begin_inset Formula $\left\{ \pi_{i},I_{i}-\pi_{i}\right\} $
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This is a positive operator-valued measure (POVM).
+\end_layout
+
+\begin_layout Standard
+For independent local measurement apparatuses the joint measurement is represented by four effects:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="2">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Physical outcome
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Quantum effect
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Both transmitted
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\pi_{1}\otimes\pi_{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Only photon 1 transmitted
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\pi_{1}\otimes(I_{2}-\pi_{2})$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Only photon 2 transmitted
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $(I_{1}-\pi_{1})\otimes\pi_{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Neither transmitted
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $(I_{1}-\pi_{1})\otimes(I_{2}-\pi_{2})$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Adding these four operators gives:
+\begin_inset Formula 
+\begin{eqnarray}
+\left(\pi_{1}+(I_{1}-\pi_{1})\right)\otimes\left(\pi_{2}+(I_{2}-\pi_{2})\right) & = & I_{1}\otimes I_{2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Hence the four outcome probabilities sum to unity.
+\end_layout
+
+\begin_layout Standard
+Under this measurement model,
+ Freedman's expression 
+\begin_inset Formula $\left\langle \varPsi\right|\pi_{1}\otimes\pi_{2}\left|\varPsi\right\rangle $
+\end_inset
+
+ has a well-defined interpretation as a joint transmission probability even though the operators themselves do not have binary eigenvalues.
+\end_layout
+
+\begin_layout Standard
+The distinction is that the measurement outcomes are binary but the eigenvalues of the measurement effects need not be binary.
+\end_layout
+
+\begin_layout Section
+Historical references worth investigating
+\end_layout
+
+\begin_layout Standard
+Given an interest in Dirac's 1927 transformation theory the following original works particularly rewarding.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="7" columns="2">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Reference
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Significance 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Born (1926),
+\end_layout
+
+\begin_layout Plain Layout
+Zur Quantenmechanik der Stoßvorgänge 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Probability interpretation of amplitudes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Dirac (1927),
+ 
+\end_layout
+
+\begin_layout Plain Layout
+The Physical Interpretation of the Quantum Dynamics
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Statistical transformation theory 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+von Neumann (1927),
+ 
+\end_layout
+
+\begin_layout Plain Layout
+Mathematische Begründung der Quantenmechanik
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Mathematical foundations and spectral projections
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+von Neumann (1927),
+\end_layout
+
+\begin_layout Plain Layout
+Wahrscheinlichkeitstheoretischer Aufbau der Quantenmechanik
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Probability-theoretic foundations of quantum mechanics 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+von Neumann (1932),
+\end_layout
+
+\begin_layout Plain Layout
+Mathematical Foundations of Quantum Mechanics
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Systematic treatment of ensembles,
+ expectation values and
+\end_layout
+
+\begin_layout Plain Layout
+measurements
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Birkhoff and von Neumann (1936),
+\end_layout
+
+\begin_layout Plain Layout
+The Logic of Quantum Mechanics
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Relationship between logic and projection operators
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+There is also a particularly useful modern historical study:
+\end_layout
+
+\begin_layout Standard
+A.
+ Duncan and M.
+ Janssen (2013),
+ Mind your p's and q's:
+ Von Neumann versus Jordan on the foundations of quantum theory](https://doi.org/10.1140/epjh/e2012-30024-5?utm_source=chatgpt.com),
+ European Physical Journal H,
+ 38,
+ 175–259.
+\end_layout
+
+\begin_layout Standard
+[Freely accessible full paper (PDF)](https://philsci-archive.pitt.edu/9283/1/JordanvsVonNeumann-rev.pdf?utm_source=chatgpt.com)
+\end_layout
+
+\begin_layout Standard
+Sections 5 and 6 discuss von Neumann's development of projection operators,
+ conditional probabilities and ensemble expectation values in considerable historical detail.
+\end_layout
+
+\begin_layout Section
+Significance for your paper
+\end_layout
+
+\begin_layout Standard
+I now distinguish three separate relationships in the theoretical development:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="1">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\left\langle \varPsi\right|\pi_{1}\otimes\pi_{2}\left|\varPsi\right\rangle $
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+Quantum Measurememt Theory
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\downarrow$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $E\left\{ X_{1}X_{2}\right\} $
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+Statistical Expectation
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\downarrow$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\frac{E\left(R\left(\phi\right)\right)}{E\left(R_{0}\right)}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+Experimental Rate Theory
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Theoretical Development
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The first relationship follows from the quantum measurement model and the probability rule.
+\end_layout
+
+\begin_layout Standard
+The second requires a physical and statistical model of the detection,
+ counting and normalization processes.
+\end_layout
+
+\begin_layout Standard
+I suspect that von Neumann's original motivation will be of considerable interest as he was attempting to establish a mathematically coherent connection between Hilbert space operators and the statistical properties of physical ensembles.
+\end_layout
+
+\begin_layout Standard
+In a sense,
+ your present investigation is taking that connection one stage further,
+ by examining how those ensemble properties become numerical quantities registered by an actual experimental apparatus.
+\end_layout
+
+\begin_layout Section
+Part 2
+\end_layout
+
+\begin_layout Standard
+The commutativity argument gets to the heart of the question without requiring the more elaborate machinery of quantum measurement theory.
+\end_layout
+
+\begin_layout Standard
+The essential mathematical development is remarkably simple.
+\end_layout
+
+\begin_layout Standard
+Given two Hermitian operators 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+ satisfying 
+\begin_inset Formula $\left[A,B=0\right]$
+\end_inset
+
+ there exists,
+ in finite dimensions,
+ a common orthonormal eigenbasis such that
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ A|u_i
+\backslash
+rangle=a_i|u_i
+\backslash
+rangle,
+ 
+\backslash
+qquad B|u_i
+\backslash
+rangle=b_i|u_i
+\backslash
+rangle.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Consequently,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ AB|u_i
+\backslash
+rangle=a_ib_i|u_i
+\backslash
+rangle.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+The product operator therefore has eigenvalues equal to the products of the individual eigenvalues.
+\end_layout
+
+\begin_layout Standard
+Applying Born's probability rule and the ordinary statistical definition of expectation gives
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+begin{aligned} E[XY] &=
+\backslash
+sum_i a_ib_iP_i
+\backslash
+
+\backslash
+
+\backslash
+ &=
+\backslash
+sum_i a_ib_i|
+\backslash
+langle u_i|
+\backslash
+psi
+\backslash
+rangle|^2
+\backslash
+
+\backslash
+
+\backslash
+ &=
+\backslash
+langle
+\backslash
+psi|AB|
+\backslash
+psi
+\backslash
+rangle.
+ 
+\backslash
+end{aligned} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+It is the existence of a common eigenbasis that provides the mathematical connection between the operator product and the statistical product.
+\end_layout
+
+\begin_layout Standard
+# Application to Freedman
+\end_layout
+
+\begin_layout Standard
+The particularly satisfying aspect of Freedman's case is that commutativity follows immediately from the tensor product structure that we have recently been discussing:
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ 
+\backslash
+begin{aligned} &(
+\backslash
+pi_1
+\backslash
+otimes I_2)(I_1
+\backslash
+otimes
+\backslash
+pi_2)
+\backslash
+
+\backslash
+
+\backslash
+ &=(I_1
+\backslash
+otimes
+\backslash
+pi_2)(
+\backslash
+pi_1
+\backslash
+otimes I_2)
+\backslash
+
+\backslash
+
+\backslash
+ &=
+\backslash
+pi_1
+\backslash
+otimes
+\backslash
+pi_2.
+ 
+\backslash
+end{aligned} 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Thus,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ [
+\backslash
+pi_1
+\backslash
+otimes I_2,
+\backslash
+ I_1
+\backslash
+otimes
+\backslash
+pi_2]=0.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+The operators commute irrespective of the polarization angles because they act on different subsystems.
+\end_layout
+
+\begin_layout Standard
+There is,
+ however,
+ one distinction worth preserving in your paper.
+ The common-eigenbasis argument establishes the expectation of the product of the eigenvalues.
+ Since Freedman's imperfect polarizers have transmission probabilities as eigenvalues,
+ an additional measurement interpretation is required to connect those values to binary transmission events.
+ This is where the generalized measurement theory discussed previously enters.
+\end_layout
+
+\begin_layout Standard
+# Reading von Neumann
+\end_layout
+
+\begin_layout Standard
+In your copy of *Mathematical Foundations of Quantum Mechanics*,
+ I would investigate the discussions of:
+\end_layout
+
+\begin_layout Standard
+- Simultaneous measurability of physical quantities.
+\end_layout
+
+\begin_layout Standard
+- Commuting operators and their spectral resolutions.
+\end_layout
+
+\begin_layout Standard
+- Functions of simultaneously measurable quantities.
+\end_layout
+
+\begin_layout Standard
+- Statistical expectation values.
+\end_layout
+
+\begin_layout Standard
+In particular,
+ look for his treatment of a function of two compatible physical quantities,
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ C=f(A,B).
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+Freedman's operator product is simply the special case
+\end_layout
+
+\begin_layout Standard
+
+\backslash
+
+\backslash
+[ f(a,b)=ab.
+ 
+\backslash
+
+\backslash
+]
+\end_layout
+
+\begin_layout Standard
+I haven't established the precise page reference in von Neumann's book,
+ but this is the mathematical development I would look for.
+\end_layout
+
+\begin_layout Standard
+It would be rather nice to establish a continuous theoretical progression in your paper from von Neumann's original formulation,
+ through Freedman's transmission operators,
+ to the photodetection and coincidence-counting theory of Mandel and Wolf.
+\end_layout
+
+\end_body
+\end_document
