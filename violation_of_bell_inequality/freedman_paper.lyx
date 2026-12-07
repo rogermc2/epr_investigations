@@ -865,6 +865,32 @@ where:
 \end_layout
 
 \begin_layout Subsection
+Adaption Of Theoretical Analysis To Experimental Parameters
+\end_layout
+
+\begin_layout Standard
+Estimated detector quantum efficiencies after accounting for various effects are reported by Freedman as 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "section IIIC.3"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+\eta_{1} & = & \left(1.7\pm0.1\right)\times10^{-3}\\
+\eta_{2} & \approx & 0.88\eta_{1}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
 Inequalities
 \end_layout
 
@@ -2400,7 +2426,7 @@ D_{ik} & = & \begin{cases}
 \end_layout
 
 \begin_layout Standard
-Let the quantum efficiency 
+The quantum efficiency 
 \begin_inset Formula $\eta_{i}$
 \end_inset
 
@@ -2408,7 +2434,7 @@ Let the quantum efficiency
 \begin_inset Formula $i$
 \end_inset
 
- be:
+ is given by:
 \begin_inset Formula 
 \begin{eqnarray}
 \eta_{i} & = & P\left(D_{ik}=1|X_{ik}=1\right)
