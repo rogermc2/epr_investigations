@@ -105,7 +105,7 @@
 \begin_body
 
 \begin_layout Title
-A Short Review Of The 1972 Freedman-Clauser And 1982 Aspect Experiments:
+A Review Of The 1972 Freedman-Clauser And 1982 Aspect Experiments:
  An Empirical Mapping of Continuous Attenuation Functions vs.
  Discrete Binary Products
 \end_layout
@@ -795,774 +795,14 @@ The expectation value with both polarizers removed is given by:
 \end_layout
 
 \begin_layout Subsection
-Coincidence Counting
+Statistical Analysis
 \end_layout
 
 \begin_layout Standard
-This section defines a figure of merit related to the rate of data collection and addresses the relative importance of the quantities that determine it.
-\end_layout
-
-\begin_layout Standard
-For a cascade excitation rate 
-\begin_inset Formula $N$
-\end_inset
-
- the individual excitation rates for photons 
-\begin_inset Formula $\gamma_{1}$
-\end_inset
-
- and 
-\begin_inset Formula $\gamma_{2}$
-\end_inset
-
- are given by 
-\begin_inset CommandInset citation
-LatexCommand cite
-after "Equations (III.2)  and (III.3)"
-key "Freedman1972"
-literal "false"
-
-\end_inset
-
-:
-\begin_inset Formula 
-\begin{eqnarray}
-N_{1} & = & n_{1}N+B_{1}\label{eq:FIII2}\\
-N_{2} & = & n_{2}\xi N+B_{2}\label{eq:FIII3}
-\end{eqnarray}
-
-\end_inset
-
-where:
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $N_{i}$
-\end_inset
-
- represents the 
-\begin_inset Formula $\gamma_{i}$
-\end_inset
-
- excitation rate with polarizer 
-\begin_inset Formula $i$
-\end_inset
-
- absent,
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $n_{i}$
-\end_inset
-
- represents the overall counter efficiency rate of counter 
-\begin_inset Formula $i$
-\end_inset
-
-,
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $B_{i}$
-\end_inset
-
- represents the counter 
-\begin_inset Formula $i$
-\end_inset
-
- background counts,
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $\xi$
-\end_inset
-
- represents a factor greater than one that depends on the details of the excitation and decay process.
- 
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $\xi$
-\end_inset
-
- accounts for all the decays in addition to the desired cascade with which a 
-\begin_inset Formula $\gamma_{2}$
-\end_inset
-
- photon is emitted.
-\end_layout
-
-\begin_layout Standard
-The coincidence rate 
-\begin_inset Formula $N_{c}$
-\end_inset
-
- is given by:
-\begin_inset Formula 
-\begin{eqnarray}
-N_{c} & = & n_{1}n_{2}P\left(\theta\right)E\left(w\right)N\label{eq:NC}\\
-E\left(w\right) & = & 1-e^{-\frac{w}{\tau}}
-\end{eqnarray}
-
-\end_inset
-
- where:
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $P\left(\theta\right)$
-\end_inset
-
- represents a factor that accounts for the angular distribution of the emission directions of 
-\begin_inset Formula $\gamma_{1}$
-\end_inset
-
- and 
-\begin_inset Formula $\gamma_{2}$
-\end_inset
-
-.· 
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $E\left(w\right)$
-\end_inset
-
- represents the finite width 
-\begin_inset Formula $w$
-\end_inset
-
- of the coincidence window,
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $\tau$
-\end_inset
-
- represents the the lifetime of the intermediate state.
-\end_layout
-
-\begin_layout Standard
-The angular distribution probability is proportional to 
-\begin_inset Formula $1+\left(\hat{n}_{1}·\hat{n}_{2}\right)^{2}$
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-Integrating 
-\begin_inset Formula $\hat{n}_{1}$
-\end_inset
-
- and 
-\begin_inset Formula $\hat{n}_{2}$
-\end_inset
-
- over the solid angle 
-\begin_inset Formula $\left(30\textdegree\right)$
-\end_inset
-
- of each detector gives 
-\begin_inset Formula $P\left(30\textdegree\right)=1.3$
-\end_inset
-
-.
- Including proper normalization gives 
-\begin_inset Formula $P\left(180\textdegree\right)=1]$
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-For 
-\begin_inset Formula $w=8\,nsec$
-\end_inset
-
- and 
-\begin_inset Formula $T\sim5\,nsec$
-\end_inset
-
-,
- 
-\begin_inset Formula $E\left(w\right)$
-\end_inset
-
- is approximately 0.8.
-\end_layout
-
-\begin_layout Standard
-As 
-\begin_inset Formula $P\left(30\textdegree\right)E\left(8\,nsec\right)=1.3$
-\end_inset
-
-,
- an approximate equation is given by 
-\begin_inset CommandInset citation
-LatexCommand cite
-after "equation (III.4)"
-key "Freedman1972"
-literal "false"
-
-\end_inset
-
-:
-\begin_inset Formula 
-\begin{eqnarray}
-N_{c} & = & n_{1}n_{2}N\label{eq:FIII4}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The expression for the accidental coincidence rate is:
-\begin_inset Formula 
-\begin{eqnarray}
-N_{A} & = & wN_{1}N_{2}\\
- & = & w\left(n_{1}N+B_{1}\right)\left(n_{2}N+B_{2}\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The magnitude of the signal-to-noise ratio with both polarizers removed indicates that the statistical significance of the data collected during a time 
-\begin_inset Formula $T$
-\end_inset
-
- is given by 
-\begin_inset Formula $\frac{N_{c}T}{\sqrt{N_{c}T+2N_{A}T}}$
-\end_inset
-
- from which can be defined a quality factor 
-\begin_inset Formula $Q$
-\end_inset
-
- 
-\begin_inset CommandInset citation
-LatexCommand cite
-after "equation (III.5)"
-key "Freedman1972"
-literal "false"
-
-\end_inset
-
-:
-\begin_inset Formula 
-\begin{eqnarray}
-Q & = & \frac{N_{c}}{\sqrt{N_{c}+2N_{A}}}\\
- & = & \frac{n_{1}n_{2}N}{\sqrt{n_{1}n_{2}N+2w\left(n_{1}N+B_{1}\right)\left(n_{2}N+B_{2}\right)}}\label{eq:FIII5}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Q increases with N and,
- as 
-\begin_inset Formula $N\rightarrow\infty$
-\end_inset
-
-,
- asymptotically approaches a maximun
-\end_layout
-
-\begin_layout Standard
-value given by:
-\begin_inset Formula 
-\begin{eqnarray}
-Q_{M} & = & \sqrt{\frac{n_{1}n_{2}}{2w\xi}}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsection
-Relationship Between Quantum-Mechanical Expectation Values and Coincidence Count Rates
-\end_layout
-
-\begin_layout Standard
-Maintain a clear distinction between the quantum-mechanical prediction,
- the optical transmission process,
- the detector response and the statistical measurement by establishing relationships through a sequence of mathematical arguments rather than through a direct substitution of one quantity for another.
-\end_layout
-
-\begin_layout Standard
-An important distinction is that there are two different kinds of expectation values involved:
-\end_layout
-
-\begin_layout Itemize
-The quantum-mechanical expectation value which predicts the joint transmission probability.
-\end_layout
-
-\begin_layout Itemize
-The statistical expectation value which predicts the mean number of registered coincidences.
-\end_layout
-
-\begin_layout Standard
-The detector model provides the mathematical bridge between them while the counting and normalization procedures complete the connection.
-\end_layout
-
-\begin_layout Itemize
-Quantum-mechanical transmission probability - 
-\begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
-Statistical Description Of Polarizer Outcomes
-\end_layout
-
-\begin_layout Standard
-Consider an ensemble of photon pairs and define random variables 
-\begin_inset Formula $\left\{ X_{k1},X_{k2}\right\} \in\left\{ 0,1\right\} $
-\end_inset
-
- such that,
- for the k-th pair:
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $X_{ki}=0$
-\end_inset
-
- means that the k-th photon was not transmitted by a polarizer.
- 
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $X_{ki}=1$
-\end_inset
-
- means that the k-th photon was transmitted by a polarizer.
- 
-\end_layout
-
-\begin_layout Standard
-The product 
-\begin_inset Formula $X_{k1}X_{k2}=1$
-\end_inset
-
- represents the transmission of both photons of a pair by a polarizer.
-\end_layout
-
-\begin_layout Standard
-The product 
-\begin_inset Formula $X_{k1}X_{k2}=0$
-\end_inset
-
- represents at least one photon of a pair not being transmitted by a polarizer.
- Therefore,
- the expectstion value 
-\begin_inset Formula $E\left(X_{k1}X_{k2}\right)$
-\end_inset
-
- represents the probability 
-\begin_inset Formula $P_{12}\left(\phi_{1},\phi_{2}\right)$
-\end_inset
-
- that a pair of photons is transmitted by polarizers having orientations 
-\begin_inset Formula $\phi_{1}$
-\end_inset
-
- and 
-\begin_inset Formula $\phi_{3}$
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-As 
-\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
-\end_inset
-
- is the theoretical probability that each photon of a pair passes through its respective anlyser 
-\begin_inset Formula $E\left(X_{1}X_{2}\right)$
-\end_inset
-
- is an estimate of the quantum-mechanical prediction 
-\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Float table
-placement H
-alignment center
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\begin_inset Tabular
-<lyxtabular version="3" rows="5" columns="4">
-<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
-<column alignment="center" valignment="top" color="default">
-<column alignment="center" valignment="top" color="default">
-<column alignment="center" valignment="top" color="default">
-<column alignment="center" valignment="top" color="default">
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $X_{k1}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $X_{k2}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $X_{k1}X_{k2}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Physical Result
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-0
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-0
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-0
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Neither transmitted
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-0
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-1
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-0
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-only Photon 2 transmitted
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-1
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-0
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-0
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-only Photon 1 transmitted
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-1
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-1
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-1
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Both transmitted
-\end_layout
-
-\end_inset
-</cell>
-</row>
-</lyxtabular>
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Product Of Joint Transmission
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Consequently,
- in accordance with the quantum-mechanical prediction:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(X_{1}X_{2}\right) & = & P_{12}\left(\phi_{1},\phi_{2}\right)\\
- & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:exxeqme}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The random variables 
-\begin_inset Formula $X_{k1}$
-\end_inset
-
- and 
-\begin_inset Formula $X_{k2}$
-\end_inset
-
- describe polarizer outcomes at respective polarizer settings and do not require the assignment of simultaneous outcomes for other polarizer settings.
-\end_layout
-
-\begin_layout Subsubsection
-Statistical Description Of Detector Operation
-\end_layout
-
-\begin_layout Standard
-Detection can be described as another stochastic process.
-\end_layout
-
-\begin_layout Standard
-Define a random variable that represents the output of detector 
-\begin_inset Formula $i$
-\end_inset
-
- for photon 
-\begin_inset Formula $k$
-\end_inset
-
-:
-\begin_inset Formula 
-\begin{eqnarray}
-D_{ik} & = & \begin{cases}
-1 & pulse\,generated\\
-0 & no\,pulse\,generated
-\end{cases}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Let the quantum efficiency 
-\begin_inset Formula $\eta_{i}$
-\end_inset
-
- of detector 
-\begin_inset Formula $i$
-\end_inset
-
- be:
-\begin_inset Formula 
-\begin{eqnarray}
-\eta_{i} & = & P\left(D_{ik}=1|X_{ik}=1\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Initially,
- neglecting dark counts:
-\begin_inset Formula 
-\begin{eqnarray}
-P\left(D_{ik}=1|X_{ik}=1\right) & = & 0\\
-\therefore E\left(D_{ik}|X_{ik}\right) & = & \eta_{i}X_{ik}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-By the law of total expectation:
-\begin_inset Formula 
-\begin{eqnarray}
-\therefore E\left(D_{ik}\right) & = & E\left(E\left(D_{ik}|X_{ik}\right)\right)\\
- & = & \eta_{i}E\left(X_{ik}\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-For two detectors,
- assuming conditionally independent detection processes with constant efficiencies:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(D_{1k}D_{2k}|X_{1k},X_{2k}\right) & = & \eta_{1}\eta_{2}X_{1k}X_{2k}\\
-E\left(D_{1k}D_{2k}\right) & = & \eta_{1}\eta_{2}E\left(X_{1k}X_{2k}\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Therefore,
- using equation 
+The statistical theory applicable to Freedman's experiment is given in Appendix 
 \begin_inset CommandInset ref
-LatexCommand eqref
-reference "eq:exxeqme"
+LatexCommand ref
+reference "sec:Statistical-Description"
 plural "false"
 caps "false"
 noprefix "false"
@@ -1571,681 +811,7 @@ tuple "list"
 
 \end_inset
 
-,
- the expected value for the detection of both photons of a pair is:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(D_{1}D_{2}\right) & = & \eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:eDD}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
-Coincidence Counting
-\end_layout
-
-\begin_layout Standard
-The counting mechanism effectively acts as an integrator of coincidence incidents.
-\end_layout
-
-\begin_layout Standard
-Define:
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $C_{k}=D_{1k}D_{2k}$
-\end_inset
-
- as the joint detection of photon pair 
-\begin_inset Formula $k$
-\end_inset
-
 .
-\end_layout
-
-\begin_layout Standard
-Initially,
- assume that the coincidence circuitry correctly identifies detections belonging to the same photon pair.
-\end_layout
-
-\begin_layout Standard
-The accumulated coincidence count 
-\begin_inset Formula $N_{12}$
-\end_inset
-
- is:
-\begin_inset Formula 
-\begin{eqnarray}
-N_{12} & = & \sum^{N}_{k=1}C_{k}\label{eq:NeqSumCk}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The statistical expectation value of 
-\begin_inset Formula $N_{12}$
-\end_inset
-
- is given by:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(N_{12}\right) & = & E\left(\sum^{N}_{k=1}C_{k}\right)\\
- & = & \sum^{N}_{k=1}E\left(C_{k}\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-which for identically prepared photon pairs is:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(N_{12}\right) & = & NE\left(C_{k}\right)\\
- & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-This fundamental equation explicitly establishes the proportionality between the expected coincidence count 
-\begin_inset Formula $E\left(N_{12}\right)$
-\end_inset
-
- and the quantum-mechanical expectation value 
-\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-Independence between successive photon pairs is not required for this derivation of the mean.
- However,
- it does become relevant when deriving the variance and convergence properties of the measured counts.
-\end_layout
-
-\begin_layout Standard
-Freedman's experiment employs a continuously operating source rather than a sequence of explicitly numbered photon-pair trials.
-\end_layout
-
-\begin_layout Standard
-Define the mean production rate 
-\begin_inset Formula $\lambda$
-\end_inset
-
- of relevant photon pairs as:
-\begin_inset Formula 
-\begin{eqnarray}
-\lambda & = & \frac{E\left(N\left(T\right)\right)}{T}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-where 
-\begin_inset Formula $T$
-\end_inset
-
- is the duration of the measurement.
-\end_layout
-
-\begin_layout Standard
-For a stationary source and stable transmission and detection probabilities:
- 
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(N_{12}\left(T\right)\right) & = & \lambda T\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Define the measured coincidence rate 
-\begin_inset Formula $R\left(\phi\right)$
-\end_inset
-
- as:
-\begin_inset Formula 
-\begin{eqnarray}
-R\left(\phi\right) & = & \frac{N_{12}\left(T\right)}{T}\\
-\therefore E\left(R\left(\phi\right)\right) & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Float table
-placement H
-alignment center
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\begin_inset Tabular
-<lyxtabular version="3" rows="7" columns="2">
-<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
-<column alignment="center" valignment="top" color="default">
-<column alignment="center" valignment="top" color="default">
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Quantity
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Units
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Quantum-mechanical expectation value
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Dimensionless
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Detector efficiencies 
-\begin_inset Formula $\eta_{i}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Dimensionless
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Pair production rate 
-\begin_inset Formula $\lambda$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\mathrm{s}^{-1}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Measurement duration 
-\begin_inset Formula $T$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $s$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Coincidence count 
-\begin_inset Formula $N_{12}(T)$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Dimensionless integer
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Coincidence rate 
-\begin_inset Formula $R(\phi)$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset Formula $\mathrm{s}^{-1}$
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-</row>
-</lyxtabular>
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Dimensionally Relationship
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-The expected coincidence count accumulation over time 
-\begin_inset Formula $T$
-\end_inset
-
- is given by:
- 
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(N_{12}\left(T\right)\right) & = & \lambda TE\left(D_{1}D_{2}\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The normalized theoretical coincidence rate is given by the rate calculation and normalization 
-\begin_inset Formula $\frac{E\left(R\left(\phi\right)\right)}{E\left(R_{0}\right)}$
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-With both polarizers removed:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(R_{0}\right) & = & \lambda\eta_{1}\eta_{2}\left\langle \Psi\right|I_{1}\otimes I_{2}\left|\Psi\right\rangle 
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Therefore,
- provided the source rate and detector efficiencies remain unchanged between the two experimental configurations:
-\begin_inset Formula 
-\begin{eqnarray}
-\frac{E\left(R_{\phi}\right)}{E\left(R_{0}\right)} & = & \frac{\lambda\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle }{\lambda\eta_{1}\eta_{2}}\\
- & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \\
-\frac{E\left(R_{1}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|\pi_{1}\otimes I_{2}\left|\Psi\right\rangle \\
-\frac{E\left(R_{2}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|I_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The normalization procedure eliminates common experimental proportionality factors.
-\end_layout
-
-\begin_layout Standard
-There is an important difference between 
-\begin_inset Formula $\frac{E\left(R\left(\phi\right)\right)}{E\left(R_{0}\right)}$
-\end_inset
-
-and 
-\begin_inset Formula $E\left(\frac{R\left(\phi\right)}{R_{0}}\right)$
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-In general:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(\frac{X}{Y}\right) & \neq & \frac{E\left(X\right)}{E\left(Y\right)}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Exact eqivalence of the expectation value of the measured ratio with respect to the quantum-mechanical prediction has not been established.
-\end_layout
-
-\begin_layout Standard
-For sufficiently large counts and under suitable statistical convergence conditions the measured ratio may be a consistent estimator of the theoretical ratio:
-\begin_inset Formula 
-\begin{eqnarray}
-\frac{R_{\phi}}{R_{0}} & \overset{P}{\longrightarrow} & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-But this is a different mathematical statement from exact equality of expectation values.
-\end_layout
-
-\begin_layout Standard
-I would be quite careful about this distinction in your paper.
-\end_layout
-
-\begin_layout Subsubsection
-Assumptions Underlying Proportionality
-\end_layout
-
-\begin_layout Standard
-The derivation above is a simplified photo-detection model.
- For its application to Freedman's apparatus the following conditions need to be examined.
-\end_layout
-
-\begin_layout Standard
-\begin_inset Float table
-placement H
-alignment center
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\begin_inset Tabular
-<lyxtabular version="3" rows="8" columns="2">
-<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
-<column alignment="center" valignment="top" color="default">
-<column alignment="center" valignment="top" color="default">
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Assumption
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Physical Significance
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Stable photon-pair production rate
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Allows the source rate to cancel upon normalization
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Stable detector efficiencies
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Allows detector efficiencies to cancel
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Polarization-independent detector response
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Prevents additional angular dependence
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Negligible or corrected dark counts
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Excludes false detection events
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Negligible or corrected accidental coincidences
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Ensures coincidences represent the same photon pair
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Stable coincidence timing acceptance
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Prevents configuration-dependent counting losses
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row color="default">
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Negligible or corrected dead time
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Ensures linearity of the counting process
-\end_layout
-
-\end_inset
-</cell>
-</row>
-</lyxtabular>
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Assumptions Underlying Proportionality
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
 \end_layout
 
 \begin_layout Subsection
@@ -3394,6 +1960,1471 @@ Effectively,
 \end_inset
 
 .
+\end_layout
+
+\begin_layout Section
+Statistical Description
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Statistical-Description"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Statistical Description Of Polarizer Outcomes
+\end_layout
+
+\begin_layout Standard
+Consider an ensemble of photon pairs and define random variables 
+\begin_inset Formula $\left\{ X_{k1},X_{k2}\right\} \in\left\{ 0,1\right\} $
+\end_inset
+
+ such that,
+ for the k-th pair:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $X_{ki}=0$
+\end_inset
+
+ means that the k-th photon was not transmitted by a polarizer.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $X_{ki}=1$
+\end_inset
+
+ means that the k-th photon was transmitted by a polarizer.
+ 
+\end_layout
+
+\begin_layout Standard
+The product 
+\begin_inset Formula $X_{k1}X_{k2}=1$
+\end_inset
+
+ represents the transmission of both photons of a pair by a polarizer.
+\end_layout
+
+\begin_layout Standard
+The product 
+\begin_inset Formula $X_{k1}X_{k2}=0$
+\end_inset
+
+ represents at least one photon of a pair not being transmitted by a polarizer.
+ Therefore,
+ the expectstion value 
+\begin_inset Formula $E\left(X_{k1}X_{k2}\right)$
+\end_inset
+
+ represents the probability 
+\begin_inset Formula $P_{12}\left(\phi_{1},\phi_{2}\right)$
+\end_inset
+
+ that a pair of photons is transmitted by polarizers having orientations 
+\begin_inset Formula $\phi_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\phi_{3}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+As 
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
+\end_inset
+
+ is the theoretical probability that each photon of a pair passes through its respective anlyser 
+\begin_inset Formula $E\left(X_{1}X_{2}\right)$
+\end_inset
+
+ is an estimate of the quantum-mechanical prediction 
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="4">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $X_{k1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $X_{k2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $X_{k1}X_{k2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Physical Result
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Neither transmitted
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+only Photon 2 transmitted
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+only Photon 1 transmitted
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Both transmitted
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Product Of Joint Transmission
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Consequently,
+ in accordance with the quantum-mechanical prediction:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(X_{1}X_{2}\right) & = & P_{12}\left(\phi_{1},\phi_{2}\right)\\
+ & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:exxeqme}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The random variables 
+\begin_inset Formula $X_{k1}$
+\end_inset
+
+ and 
+\begin_inset Formula $X_{k2}$
+\end_inset
+
+ describe polarizer outcomes at respective polarizer settings and do not require the assignment of simultaneous outcomes for other polarizer settings.
+\end_layout
+
+\begin_layout Subsection
+Statistical Description Of Detector Operation
+\end_layout
+
+\begin_layout Standard
+Detection can be described as another stochastic process.
+\end_layout
+
+\begin_layout Standard
+Define a random variable that represents the output of detector 
+\begin_inset Formula $i$
+\end_inset
+
+ for photon 
+\begin_inset Formula $k$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+D_{ik} & = & \begin{cases}
+1 & pulse\,generated\\
+0 & no\,pulse\,generated
+\end{cases}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Let the quantum efficiency 
+\begin_inset Formula $\eta_{i}$
+\end_inset
+
+ of detector 
+\begin_inset Formula $i$
+\end_inset
+
+ be:
+\begin_inset Formula 
+\begin{eqnarray}
+\eta_{i} & = & P\left(D_{ik}=1|X_{ik}=1\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Initially,
+ neglecting dark counts:
+\begin_inset Formula 
+\begin{eqnarray}
+P\left(D_{ik}=1|X_{ik}=1\right) & = & 0\\
+\therefore E\left(D_{ik}|X_{ik}\right) & = & \eta_{i}X_{ik}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+By the law of total expectation:
+\begin_inset Formula 
+\begin{eqnarray}
+\therefore E\left(D_{ik}\right) & = & E\left(E\left(D_{ik}|X_{ik}\right)\right)\\
+ & = & \eta_{i}E\left(X_{ik}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For two detectors,
+ assuming conditionally independent detection processes with constant efficiencies:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(D_{1k}D_{2k}|X_{1k},X_{2k}\right) & = & \eta_{1}\eta_{2}X_{1k}X_{2k}\\
+E\left(D_{1k}D_{2k}\right) & = & \eta_{1}\eta_{2}E\left(X_{1k}X_{2k}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore,
+ using equation 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:exxeqme"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+,
+ the expected value for the detection of both photons of a pair is:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(D_{1}D_{2}\right) & = & \eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:eDD}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Coincidence Counting
+\end_layout
+
+\begin_layout Standard
+The counting mechanism effectively acts as an integrator of coincidence incidents.
+\end_layout
+
+\begin_layout Standard
+Define:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $C_{k}=D_{1k}D_{2k}$
+\end_inset
+
+ as the joint detection of photon pair 
+\begin_inset Formula $k$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Initially,
+ assume that the coincidence circuitry correctly identifies detections belonging to the same photon pair.
+\end_layout
+
+\begin_layout Standard
+The accumulated coincidence count 
+\begin_inset Formula $N_{12}$
+\end_inset
+
+ is:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{12} & = & \sum^{N}_{k=1}C_{k}\label{eq:NeqSumCk}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The statistical expectation value of 
+\begin_inset Formula $N_{12}$
+\end_inset
+
+ is given by:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(N_{12}\right) & = & E\left(\sum^{N}_{k=1}C_{k}\right)\\
+ & = & \sum^{N}_{k=1}E\left(C_{k}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+which for identically prepared photon pairs is:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(N_{12}\right) & = & NE\left(C_{k}\right)\\
+ & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This fundamental equation explicitly establishes the proportionality between the expected coincidence count 
+\begin_inset Formula $E\left(N_{12}\right)$
+\end_inset
+
+ and the quantum-mechanical expectation value 
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Independence between successive photon pairs is not required for this derivation of the mean.
+ However,
+ it does become relevant when deriving the variance and convergence properties of the measured counts.
+\end_layout
+
+\begin_layout Standard
+Freedman's experiment employs a continuously operating source rather than a sequence of explicitly numbered photon-pair trials.
+\end_layout
+
+\begin_layout Standard
+Define the mean production rate 
+\begin_inset Formula $\lambda$
+\end_inset
+
+ of relevant photon pairs as:
+\begin_inset Formula 
+\begin{eqnarray}
+\lambda & = & \frac{E\left(N\left(T\right)\right)}{T}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where 
+\begin_inset Formula $T$
+\end_inset
+
+ is the duration of the measurement.
+\end_layout
+
+\begin_layout Standard
+For a stationary source and stable transmission and detection probabilities:
+ 
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(N_{12}\left(T\right)\right) & = & \lambda T\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Define the measured coincidence rate 
+\begin_inset Formula $R\left(\phi\right)$
+\end_inset
+
+ as:
+\begin_inset Formula 
+\begin{eqnarray}
+R\left(\phi\right) & = & \frac{N_{12}\left(T\right)}{T}\\
+\therefore E\left(R\left(\phi\right)\right) & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="7" columns="2">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Quantity
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Units
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Quantum-mechanical expectation value
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Dimensionless
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Detector efficiencies 
+\begin_inset Formula $\eta_{i}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Dimensionless
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Pair production rate 
+\begin_inset Formula $\lambda$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathrm{s}^{-1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Measurement duration 
+\begin_inset Formula $T$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $s$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Coincidence count 
+\begin_inset Formula $N_{12}(T)$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Dimensionless integer
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Coincidence rate 
+\begin_inset Formula $R(\phi)$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathrm{s}^{-1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Dimensionally Relationship
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+The expected coincidence count accumulation over time 
+\begin_inset Formula $T$
+\end_inset
+
+ is given by:
+ 
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(N_{12}\left(T\right)\right) & = & \lambda TE\left(D_{1}D_{2}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The normalized theoretical coincidence rate is given by the rate calculation and normalization 
+\begin_inset Formula $\frac{E\left(R\left(\phi\right)\right)}{E\left(R_{0}\right)}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+With both polarizers removed:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(R_{0}\right) & = & \lambda\eta_{1}\eta_{2}\left\langle \Psi\right|I_{1}\otimes I_{2}\left|\Psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore,
+ provided the source rate and detector efficiencies remain unchanged between the two experimental configurations:
+\begin_inset Formula 
+\begin{eqnarray}
+\frac{E\left(R_{\phi}\right)}{E\left(R_{0}\right)} & = & \frac{\lambda\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle }{\lambda\eta_{1}\eta_{2}}\\
+ & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \\
+\frac{E\left(R_{1}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|\pi_{1}\otimes I_{2}\left|\Psi\right\rangle \\
+\frac{E\left(R_{2}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|I_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The normalization procedure eliminates common experimental proportionality factors.
+\end_layout
+
+\begin_layout Standard
+There is an important difference between 
+\begin_inset Formula $\frac{E\left(R\left(\phi\right)\right)}{E\left(R_{0}\right)}$
+\end_inset
+
+and 
+\begin_inset Formula $E\left(\frac{R\left(\phi\right)}{R_{0}}\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+In general:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(\frac{X}{Y}\right) & \neq & \frac{E\left(X\right)}{E\left(Y\right)}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Exact eqivalence of the expectation value of the measured ratio with respect to the quantum-mechanical prediction has not been established.
+\end_layout
+
+\begin_layout Standard
+For sufficiently large counts and under suitable statistical convergence conditions the measured ratio may be a consistent estimator of the theoretical ratio:
+\begin_inset Formula 
+\begin{eqnarray}
+\frac{R_{\phi}}{R_{0}} & \overset{P}{\longrightarrow} & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+But this is a different mathematical statement from exact equality of expectation values.
+\end_layout
+
+\begin_layout Standard
+I would be quite careful about this distinction in your paper.
+\end_layout
+
+\begin_layout Subsection
+Coincidence Counting
+\end_layout
+
+\begin_layout Standard
+This section defines a figure of merit related to the rate of data collection and addresses the relative importance of the quantities that determine it.
+\end_layout
+
+\begin_layout Standard
+For a cascade excitation rate 
+\begin_inset Formula $N$
+\end_inset
+
+ the individual excitation rates for photons 
+\begin_inset Formula $\gamma_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\gamma_{2}$
+\end_inset
+
+ are given by 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Equations (III.2)  and (III.3)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{1} & = & n_{1}N+B_{1}\label{eq:FIII2}\\
+N_{2} & = & n_{2}\xi N+B_{2}\label{eq:FIII3}
+\end{eqnarray}
+
+\end_inset
+
+where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $N_{i}$
+\end_inset
+
+ represents the 
+\begin_inset Formula $\gamma_{i}$
+\end_inset
+
+ excitation rate with polarizer 
+\begin_inset Formula $i$
+\end_inset
+
+ absent,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $n_{i}$
+\end_inset
+
+ represents the overall counter efficiency rate of counter 
+\begin_inset Formula $i$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $B_{i}$
+\end_inset
+
+ represents the counter 
+\begin_inset Formula $i$
+\end_inset
+
+ background counts,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\xi$
+\end_inset
+
+ represents a factor greater than one that depends on the details of the excitation and decay process.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\xi$
+\end_inset
+
+ accounts for all the decays in addition to the desired cascade with which a 
+\begin_inset Formula $\gamma_{2}$
+\end_inset
+
+ photon is emitted.
+\end_layout
+
+\begin_layout Standard
+The coincidence rate 
+\begin_inset Formula $N_{c}$
+\end_inset
+
+ is given by:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{c} & = & n_{1}n_{2}P\left(\theta\right)E\left(w\right)N\label{eq:NC}\\
+E\left(w\right) & = & 1-e^{-\frac{w}{\tau}}
+\end{eqnarray}
+
+\end_inset
+
+ where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $P\left(\theta\right)$
+\end_inset
+
+ represents a factor that accounts for the angular distribution of the emission directions of 
+\begin_inset Formula $\gamma_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\gamma_{2}$
+\end_inset
+
+.· 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $E\left(w\right)$
+\end_inset
+
+ represents the finite width 
+\begin_inset Formula $w$
+\end_inset
+
+ of the coincidence window,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\tau$
+\end_inset
+
+ represents the the lifetime of the intermediate state.
+\end_layout
+
+\begin_layout Standard
+The angular distribution probability is proportional to 
+\begin_inset Formula $1+\left(\hat{n}_{1}·\hat{n}_{2}\right)^{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Integrating 
+\begin_inset Formula $\hat{n}_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\hat{n}_{2}$
+\end_inset
+
+ over the solid angle 
+\begin_inset Formula $\left(30\textdegree\right)$
+\end_inset
+
+ of each detector gives 
+\begin_inset Formula $P\left(30\textdegree\right)=1.3$
+\end_inset
+
+.
+ Including proper normalization gives 
+\begin_inset Formula $P\left(180\textdegree\right)=1]$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $w=8\,nsec$
+\end_inset
+
+ and 
+\begin_inset Formula $T\sim5\,nsec$
+\end_inset
+
+,
+ 
+\begin_inset Formula $E\left(w\right)$
+\end_inset
+
+ is approximately 0.8.
+\end_layout
+
+\begin_layout Standard
+As 
+\begin_inset Formula $P\left(30\textdegree\right)E\left(8\,nsec\right)=1.3$
+\end_inset
+
+,
+ an approximate equation is given by 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (III.4)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{c} & = & n_{1}n_{2}N\label{eq:FIII4}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The expression for the accidental coincidence rate is:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{A} & = & wN_{1}N_{2}\\
+ & = & w\left(n_{1}N+B_{1}\right)\left(n_{2}N+B_{2}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The magnitude of the signal-to-noise ratio with both polarizers removed indicates that the statistical significance of the data collected during a time 
+\begin_inset Formula $T$
+\end_inset
+
+ is given by 
+\begin_inset Formula $\frac{N_{c}T}{\sqrt{N_{c}T+2N_{A}T}}$
+\end_inset
+
+ from which can be defined a quality factor 
+\begin_inset Formula $Q$
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (III.5)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+Q & = & \frac{N_{c}}{\sqrt{N_{c}+2N_{A}}}\\
+ & = & \frac{n_{1}n_{2}N}{\sqrt{n_{1}n_{2}N+2w\left(n_{1}N+B_{1}\right)\left(n_{2}N+B_{2}\right)}}\label{eq:FIII5}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Q increases with N and,
+ as 
+\begin_inset Formula $N\rightarrow\infty$
+\end_inset
+
+,
+ asymptotically approaches a maximun
+\end_layout
+
+\begin_layout Standard
+value given by:
+\begin_inset Formula 
+\begin{eqnarray}
+Q_{M} & = & \sqrt{\frac{n_{1}n_{2}}{2w\xi}}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Relationship Between Quantum-Mechanical Expectation Values and Coincidence Count Rates
+\end_layout
+
+\begin_layout Standard
+Maintain a clear distinction between the quantum-mechanical prediction,
+ the optical transmission process,
+ the detector response and the statistical measurement by establishing relationships through a sequence of mathematical arguments rather than through a direct substitution of one quantity for another.
+\end_layout
+
+\begin_layout Standard
+An important distinction is that there are two different kinds of expectation values involved:
+\end_layout
+
+\begin_layout Itemize
+The quantum-mechanical expectation value which predicts the joint transmission probability.
+\end_layout
+
+\begin_layout Itemize
+The statistical expectation value which predicts the mean number of registered coincidences.
+\end_layout
+
+\begin_layout Standard
+The detector model provides the mathematical bridge between them while the counting and normalization procedures complete the connection.
+\end_layout
+
+\begin_layout Itemize
+Quantum-mechanical transmission probability - 
+\begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Assumptions Underlying Proportionality
+\end_layout
+
+\begin_layout Standard
+The derivation above is a simplified photo-detection model.
+ For its application to Freedman's apparatus the following conditions need to be examined.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="8" columns="2">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Assumption
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Physical Significance
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Stable photon-pair production rate
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Allows the source rate to cancel upon normalization
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Stable detector efficiencies
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Allows detector efficiencies to cancel
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Polarization-independent detector response
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Prevents additional angular dependence
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Negligible or corrected dark counts
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Excludes false detection events
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Negligible or corrected accidental coincidences
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Ensures coincidences represent the same photon pair
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Stable coincidence timing acceptance
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Prevents configuration-dependent counting losses
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Negligible or corrected dead time
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Ensures linearity of the counting process
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Assumptions Underlying Proportionality
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Section
