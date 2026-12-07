@@ -1583,6 +1583,110 @@ E\left(D_{1}D_{2}\right) & = & \eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\o
 
 \end_layout
 
+\begin_layout Subsubsection
+Coincidence Counting
+\end_layout
+
+\begin_layout Standard
+The counting mechanism effectively acts as an integrator of coincidence incidents.
+\end_layout
+
+\begin_layout Standard
+Define a coincidence random variable 
+\begin_inset Formula $C_{k}=D_{1k}D_{2k}$
+\end_inset
+
+ as the joint detection of photon pair 
+\begin_inset Formula $k$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Initially,
+ assume that the coincidence circuitry correctly identifies detections belonging to the same photon pair.
+\end_layout
+
+\begin_layout Standard
+The accumulated coincidence count is:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{12} & = & \sum^{N}_{k=1}C_{k}\label{eq:NeqSumCk}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The statistical expectation of equation 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:NeqSumCk"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+is:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(N_{12}\right) & = & E\left(\sum^{N}_{k=1}C_{k}\right)\\
+ & = & \sum^{N}_{k=1}E\left(C_{k}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For identically prepared photon pairs:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(N_{12}\right) & = & NE\left(C_{k}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Substituting equation (5):
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(N_{12}\right) & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This is the fundamental  equation that explicitly establishes the proportionality between the expected coincidence count 
+\begin_inset Formula $E\left(N_{12}\right)$
+\end_inset
+
+ and the quantum-mechanical expectation value 
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Note that independence between successive photon pairs is not required for this particular derivation of the mean.
+ However,
+ it becomes relevant when deriving the variance and convergence properties of the measured counts.
+\end_layout
+
 \begin_layout Itemize
 Expected coincidence count - Accumulation over time 
 \begin_inset Formula $E\left(N_{12}\left(T\right)\right)=\lambda TE\left(D_{1}D_{2}\right)$
