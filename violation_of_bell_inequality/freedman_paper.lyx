@@ -815,9 +815,9 @@ tuple "list"
  which derives the following count-rate expectation values:
 \begin_inset Formula 
 \begin{eqnarray}
-\frac{E\left(R_{\phi}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \\
-\frac{E\left(R_{1}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|\pi_{1}\otimes I_{2}\left|\Psi\right\rangle \\
-\frac{E\left(R_{2}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|I_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+\frac{E\left(R_{\phi}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:ERphiER0}\\
+\frac{E\left(R_{1}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|\pi_{1}\otimes I_{2}\left|\Psi\right\rangle \label{eq:ER1ER0}\\
+\frac{E\left(R_{2}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|I_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:ER2ER0}
 \end{eqnarray}
 
 \end_inset
@@ -883,6 +883,81 @@ literal "false"
 \begin{eqnarray}
 \eta_{1} & = & \left(1.7\pm0.1\right)\times10^{-3}\\
 \eta_{2} & \approx & 0.88\eta_{1}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Appendix 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "sec:Derivation-Of-Equation"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ extends equations 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:ERphiER0"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+,
+ 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:ER1ER0"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ and 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:ER2ER0"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ to the folllowing expectation values 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equations (IV.1) .. (IV.3)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(\frac{R\left(\phi\right)}{R_{0}}\right)_{\Lambda} & = & \left(0.251\pm0.004\right)+\left(0.213\pm0.004\right)Cos\left(2\phi\right)\label{eq:FIV.1-1}\\
+E\left(\frac{R_{1}}{R_{0}}\right)_{\varLambda} & = & 0.504\pm0.005\label{eq:FIV.2-1}\\
+E\left(\frac{R_{2}}{R_{0}}\right)_{\varLambda} & = & 0.499\pm0.005\label{eq:FIV.3-1}
 \end{eqnarray}
 
 \end_inset
@@ -1489,13 +1564,22 @@ Analysis Of Freedman's Experimental Results
 \end_layout
 
 \begin_layout Standard
-Freedman's primary experimental metric was defined as the normalized coincidence ratio:
+Freedman's primary experimental metric was defined as the normalized coincidence ratio 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (II.10)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
 \end_layout
 
 \begin_layout Standard
 \begin_inset Formula 
 \begin{eqnarray}
-\frac{R(\phi)}{R_{0}} & = & \frac{1}{4}\left\{ (\epsilon^{1}_{1}+\epsilon^{2}_{1})(\epsilon^{1}_{2}+\epsilon^{2}_{2})+(\epsilon^{1}_{1}-\epsilon^{2}_{1})(\epsilon^{1}_{2}-\epsilon^{2}_{2})F(0)\cos(2\phi)\right\} 
+\frac{R(\phi)}{R_{0}} & = & \frac{1}{4}\left\{ (\epsilon^{1}_{1}+\epsilon^{2}_{1})(\epsilon^{1}_{2}+\epsilon^{2}_{2})+(\epsilon^{1}_{1}-\epsilon^{2}_{1})(\epsilon^{1}_{2}-\epsilon^{2}_{2})F(0)\cos(2\phi)\right\} \label{eq:FII.10}
 \end{eqnarray}
 
 \end_inset
@@ -2908,9 +2992,9 @@ Therefore,
 \begin_inset Formula 
 \begin{eqnarray}
 \frac{E\left(R_{\phi}\right)}{E\left(R_{0}\right)} & = & \frac{\lambda\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle }{\lambda\eta_{1}\eta_{2}}\\
- & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \\
-\frac{E\left(R_{1}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|\pi_{1}\otimes I_{2}\left|\Psi\right\rangle \\
-\frac{E\left(R_{2}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|I_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+ & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:ERphiR0}\\
+\frac{E\left(R_{1}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|\pi_{1}\otimes I_{2}\left|\Psi\right\rangle \label{eq:ER1R0}\\
+\frac{E\left(R_{2}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|I_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:ER2R0}
 \end{eqnarray}
 
 \end_inset
@@ -3690,7 +3774,19 @@ where
 \end_layout
 
 \begin_layout Standard
-The probability that both photons are transmitted is given by matrix element 
+From equation 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:ERphiR0"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ the probability that both photons are transmitted is given by matrix element 
 \begin_inset CommandInset citation
 LatexCommand cite
 after "equation (II.9)"
@@ -3767,7 +3863,32 @@ E\left(\frac{R\left(\phi\right)}{R_{0}}\right)_{\varLambda} & = & \frac{1}{4}\le
 \end_layout
 
 \begin_layout Standard
-Similarly 
+Similarly,
+ from equations 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:ER1R0"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ and 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:ER2R0"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ 
 \begin_inset CommandInset citation
 LatexCommand cite
 after "equations (II.11a) and  (II.11b)"
