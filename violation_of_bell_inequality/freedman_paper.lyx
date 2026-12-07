@@ -74,6 +74,7 @@
 \shortcut idx
 \color #008000
 \end_index
+\spellchecker_ignore english k-th
 \leftmargin 10mm
 \topmargin 10mm
 \rightmargin 10mm
@@ -221,7 +222,7 @@ These possibilities are not mutually exclusive and should be examined before con
 \begin_layout Standard
 
 \strikeout on
-In the case of the experiments investigated in this article it aappears to be the second of these possibilities that is responsible for disagreement.
+In the case of the experiments investigated in this article it appears to be the second of these possibilities that is responsible for disagreement.
  The experimental results investigated are numeric coincidence rates whereas the inequalities that they are compared with are derived from and are only applicable to experiments in which the experimental results are binary values.
 \end_layout
 
@@ -713,7 +714,7 @@ where
 \end_layout
 
 \begin_layout Standard
-The folllowing expectation values are derived in Appendix 
+The following expectation values are derived in Appendix 
 \begin_inset CommandInset ref
 LatexCommand eqref
 reference "sec:Derivation-Of-Equation"
@@ -811,7 +812,56 @@ tuple "list"
 
 \end_inset
 
-.
+ which derives the following count-rate expectation values:
+\begin_inset Formula 
+\begin{eqnarray}
+\frac{E\left(R_{\phi}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \\
+\frac{E\left(R_{1}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|\pi_{1}\otimes I_{2}\left|\Psi\right\rangle \\
+\frac{E\left(R_{2}\right)}{E\left(R_{0}\right)} & = & \left\langle \Psi\right|I_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
+\end_inset
+
+ is the matrix element that defines the theoretical probability that each photon of a pair passes through its respective analyzer.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $R_{\phi}$
+\end_inset
+
+ represents the coincidence rate with both polarizers in place.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $R_{0}$
+\end_inset
+
+ represents the coincidence rate with both polarizers removed.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $R_{1}$
+\end_inset
+
+ represents the coincidence rate with polarizer 2 removed.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $R_{2}$
+\end_inset
+
+ represents the coincidence rate with polarizer 1 removed.
 \end_layout
 
 \begin_layout Subsection
@@ -1252,7 +1302,7 @@ where:
 \begin_inset Formula $P_{++}\left(\overrightarrow{a},\overrightarrow{b}\right)$
 \end_inset
 
- represents the probabilty of detection of a particle pair with each polarization being 
+ represents the probability of detection of a particle pair with each polarization being 
 \begin_inset Formula $+$
 \end_inset
 
@@ -1263,14 +1313,14 @@ where:
 \begin_inset Formula $P_{1}\left(\overrightarrow{d}\right)$
 \end_inset
 
- represents the probabilty of detection of a particle pair with polarizer 2 removed.
+ represents the probability of detection of a particle pair with polarizer 2 removed.
 \end_layout
 
 \begin_layout Standard
 \begin_inset Formula $P_{2}\left(\overrightarrow{b}\right)$
 \end_inset
 
- represents the probabilty of detection of a particle pair with polarizer 1 removed.
+ represents the probability of detection of a particle pair with polarizer 1 removed.
 \end_layout
 
 \begin_layout Standard
@@ -2017,7 +2067,7 @@ The product
 
  represents at least one photon of a pair not being transmitted by a polarizer.
  Therefore,
- the expectstion value 
+ the expectation value 
 \begin_inset Formula $E\left(X_{k1}X_{k2}\right)$
 \end_inset
 
@@ -2037,11 +2087,12 @@ The product
 \end_layout
 
 \begin_layout Standard
-As 
 \begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
 \end_inset
 
- is the theoretical probability that each photon of a pair passes through its respective anlyser 
+ is the theoretical probability that each photon of a pair passes through its respective analyzer.
+ Therefor,
+ 
 \begin_inset Formula $E\left(X_{1}X_{2}\right)$
 \end_inset
 
@@ -2049,7 +2100,7 @@ As
 \begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
 \end_inset
 
-
+.
 \end_layout
 
 \begin_layout Standard
@@ -2870,7 +2921,7 @@ E\left(\frac{X}{Y}\right) & \neq & \frac{E\left(X\right)}{E\left(Y\right)}
 \end_layout
 
 \begin_layout Standard
-Exact eqivalence of the expectation value of the measured ratio with respect to the quantum-mechanical prediction has not been established.
+Exact equivalence of the expectation value of the measured ratio with respect to the quantum-mechanical prediction has not been established.
 \end_layout
 
 \begin_layout Standard
@@ -3171,7 +3222,7 @@ Q increases with N and,
 \end_inset
 
 ,
- asymptotically approaches a maximun
+ asymptotically approaches a maximum
 \end_layout
 
 \begin_layout Standard
@@ -4227,7 +4278,7 @@ I_{1}\otimes I_{2} & = & I_{4}
 \end_layout
 
 \begin_layout Standard
-Ttherefore:
+Therefore:
 \begin_inset Formula 
 \begin{eqnarray}
 P_{0} & = & \left\langle \gamma_{1}\gamma_{2}\right|I_{4}\left|\gamma_{1}\gamma_{2}\right\rangle \\
