@@ -864,6 +864,15 @@ where:
  represents the coincidence rate with polarizer 1 removed.
 \end_layout
 
+\begin_layout Standard
+Be quite careful about the distinction that in general:
+ 
+\begin_inset Formula $\frac{E\left(X\right)}{E\left(Y\right)}\neq E\left(\frac{X}{Y}\right)$
+\end_inset
+
+.
+\end_layout
+
 \begin_layout Subsection
 Adaption Of Theoretical Analysis To Experimental Parameters
 \end_layout
@@ -963,6 +972,39 @@ E\left(\frac{R_{2}}{R_{0}}\right)_{\varLambda} & = & 0.499\pm0.005\label{eq:FIV.
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+A more realistic expected count rate could be written as
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+E[R(\phi)] & = & \lambda\eta_{1}\eta_{2}\kappa p_{12}(\phi)+r_{\mathrm{acc}}(\phi),
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\kappa$
+\end_inset
+
+ is the coincidence timing acceptance,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $r_{\mathrm{acc}}$
+\end_inset
+
+ is the accidental coincidence rate.
 \end_layout
 
 \begin_layout Subsection
@@ -3373,12 +3415,34 @@ The statistical expectation value which predicts the mean number of registered c
 The detector model provides the mathematical bridge between them while the counting and normalization procedures complete the connection.
 \end_layout
 
-\begin_layout Itemize
+\begin_layout Standard
 Quantum-mechanical transmission probability - 
 \begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+In Glauber's more general electromagnetic field formulation,
+ the joint detection probability density is proportional to the second-order correlation function
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+G^{(2)}(t_{1},t_{2}) & = & \left\langle \hat{E}^{(-)}_{1}(t_{1})\hat{E}^{(-)}_{2}(t_{2})\hat{E}^{(+)}_{2}(t_{2})\hat{E}^{(+)}_{1}(t_{1})\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The expected coincidence count is obtained by integrating this correlation function over the accepted detection time intervals,
+ incorporating the detector efficiencies.
+ This provides a more fundamental justification for your description of the counting system as an integrator.
 \end_layout
 
 \begin_layout Subsection
