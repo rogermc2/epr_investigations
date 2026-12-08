@@ -2772,15 +2772,15 @@ E\left(N_{12}\left(T\right)\right) & = & \lambda T\eta_{1}\eta_{2}\left\langle \
 \end_layout
 
 \begin_layout Standard
-Define the measured coincidence rate 
+Define the expected value of the coincidence rate 
 \begin_inset Formula $R\left(\phi\right)$
 \end_inset
 
  as:
 \begin_inset Formula 
 \begin{eqnarray}
-R\left(\phi\right) & = & \frac{N_{12}\left(T\right)}{T}\\
-\therefore E\left(R\left(\phi\right)\right) & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+E\left(R\left(\phi\right)\right) & = & \frac{N_{12}\left(T\right)}{T}\\
+ & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
 \end{eqnarray}
 
 \end_inset
