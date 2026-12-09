@@ -2500,7 +2500,7 @@ Consequently,
 \begin_inset Formula 
 \begin{eqnarray}
 E\left(X_{1}X_{2}\right) & = & P_{12}\left(\phi_{1},\phi_{2}\right)\\
- & = & \left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:exxeqme}
+ & = & \left\langle \Psi\right|\pi_{1}(\phi_{1})\otimes\pi_{2}(21)\left|\Psi\right\rangle \label{eq:exxeqme}
 \end{eqnarray}
 
 \end_inset
@@ -2520,6 +2520,35 @@ The random variables
  describe polarizer outcomes at respective polarizer settings and do not require the assignment of simultaneous outcomes for other polarizer settings.
 \end_layout
 
+\begin_layout Standard
+The joint transmission probability is
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+p_{12}(\phi_{1},\phi_{2})=\langle\Psi|\pi_{1}(\phi_{1})\otimes\pi_{2}(\phi_{2})|\Psi\rangle.\tag{1}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Similarly,
+ the individual transmission probabilities are:
+\begin_inset Formula 
+\begin{eqnarray}
+p_{1}(\phi_{1}) & = & \tag{\langle\Psi|\pi_{1}(\phi_{1})\otimes I_{2}|\Psi\rangle}\\
+p_{2}(\phi_{2}) & = & \langle\Psi|I_{1}\otimes\pi_{2}(\phi_{2})|\Psi\rangle
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
 \begin_layout Subsection
 Statistical Description Of Detector Operation
 \end_layout
@@ -2529,7 +2558,11 @@ Detection can be described as another stochastic process.
 \end_layout
 
 \begin_layout Standard
-Define a random variable that represents the output of detector 
+Define a random variable 
+\begin_inset Formula $D_{ik}$
+\end_inset
+
+ that represents the output of detector 
 \begin_inset Formula $i$
 \end_inset
 
@@ -2572,11 +2605,10 @@ The quantum efficiency
 \end_layout
 
 \begin_layout Standard
-Initially,
- neglecting dark counts:
+Neglecting dark counts:
 \begin_inset Formula 
 \begin{eqnarray}
-P\left(D_{ik}=1|X_{ik}=1\right) & = & 0\\
+P\left(D_{ik}=1|X_{ik}=0\right) & = & 0\\
 \therefore E\left(D_{ik}|X_{ik}\right) & = & \eta_{i}X_{ik}
 \end{eqnarray}
 
@@ -2647,15 +2679,12 @@ The counting mechanism effectively acts as an integrator of coincidence incident
 \end_layout
 
 \begin_layout Standard
-Define:
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $C_{k}=D_{1k}D_{2k}$
+Define the joint detection of photon pair 
+\begin_inset Formula $k$
 \end_inset
 
- as the joint detection of photon pair 
-\begin_inset Formula $k$
+ as 
+\begin_inset Formula $C_{k}=D_{1k}D_{2k}\in\left\{ 0,1\right\} $
 \end_inset
 
 .
@@ -2671,7 +2700,7 @@ The accumulated coincidence count
 \begin_inset Formula $N_{12}$
 \end_inset
 
- is:
+ is therefore:
 \begin_inset Formula 
 \begin{eqnarray}
 N_{12} & = & \sum^{N}_{k=1}C_{k}\label{eq:NeqSumCk}
@@ -2683,11 +2712,15 @@ N_{12} & = & \sum^{N}_{k=1}C_{k}\label{eq:NeqSumCk}
 \end_layout
 
 \begin_layout Standard
-The statistical expectation value of 
+with the statistical expectation value 
+\begin_inset Formula $E\left(N_{12}\right)$
+\end_inset
+
+ of 
 \begin_inset Formula $N_{12}$
 \end_inset
 
- is given by:
+ given by:
 \begin_inset Formula 
 \begin{eqnarray}
 E\left(N_{12}\right) & = & E\left(\sum^{N}_{k=1}C_{k}\right)\\
@@ -2700,7 +2733,7 @@ E\left(N_{12}\right) & = & E\left(\sum^{N}_{k=1}C_{k}\right)\\
 \end_layout
 
 \begin_layout Standard
-which for identically prepared photon pairs is:
+For identically prepared photon pairs this is:
 \begin_inset Formula 
 \begin{eqnarray}
 E\left(N_{12}\right) & = & NE\left(C_{k}\right)\\
