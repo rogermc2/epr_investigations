@@ -160,8 +160,17 @@ The analysis follows the original mathematical formulations,
 \end_layout
 
 \begin_layout Abstract
-It is argued that the excellent experimental agreement with the predicted angular dependence of coincidence rates must be distinguished from the separate question of whether or not those measurements establish a violation of local realism.
+It is argued that the excellent experimental agreement with the predicted angular dependence of coincidence rates must be distinguished from the separate question of whether or not those measurements establish a violation of localrealism.
  The implications of this distinction for the interpretation of the reported experimental results are discussed.
+\end_layout
+
+\begin_layout Abstract
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Section
@@ -1005,6 +1014,171 @@ where:
 \end_inset
 
  is the accidental coincidence rate.
+\end_layout
+
+\begin_layout Standard
+Measured polarizer efficiencies are 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Table I (page 53)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\varepsilon^{1}_{M}=0.97\pm0.01$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varepsilon^{1}_{m}=0.038\pm0.004$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\varepsilon^{2}_{M}=0.96\pm0.01$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varepsilon^{2}_{m}=0.037\pm0.004$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)=0.504$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)=0.466$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{1}\left(\phi_{1}\right) & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right) & \frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\\
+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)
+\end{bmatrix}\\
+ & = & \begin{bmatrix}0.504+0.466\,cos\left(2\phi_{1}\right) & 0.466sin\left(2\phi_{1}\right)\\
+0.466\,sin\left(2\phi_{i}\right) & 0.504-0.466\,cos\left(2\phi_{1}\right)
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)=0.499$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)=0.462$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{2}\left(\phi_{2}\right) & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right) & \frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\\
+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right) & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)
+\end{bmatrix}\\
+ & = & \begin{bmatrix}0.499+0.462\,cos\left(2\phi_{2}\right) & 0.462\,sin\left(2\phi_{2}\right)\\
+0.462\,sin\left(2\phi_{2}\right) & 0.499-0.462\,cos\left(2\phi_{2}\right)
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+;
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right) & = & \begin{bmatrix}\pi_{11} & \pi_{12} & \pi_{13} & \pi_{14}\\
+\pi_{21} & \pi_{22} & \pi_{13} & \pi_{24}\\
+\pi_{31} & \pi_{32} & \pi_{13} & \pi_{34}\\
+\pi_{41} & \pi_{42} & \pi_{13} & \pi_{44}
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{11}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\right)\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{12}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\times0.462\,sin\left(2\phi_{2}\right)\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{21}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\times0.462\,sin\left(2\phi_{2}\right)\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{22}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\left(0.499-0.462\,cos\left(2\phi_{2}\right)\right)\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{13}=0.466sin\left(2\phi_{1}\right)\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{14}=0.466sin\left(2\phi_{1}\right)\times0.462\,sin\left(2\phi_{2}\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{23}=0.466sin\left(2\phi_{1}\right)\times0.462\,sin\left(2\phi_{2}\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{24}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\right)\left(0.499-0.462\,cos\left(2\phi_{2}\right)\right)$
+\end_inset
+
+
 \end_layout
 
 \begin_layout Subsection
