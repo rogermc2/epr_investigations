@@ -235,6 +235,11 @@ In the case of the experiments investigated in this article it appears to be the
  The experimental results investigated are numeric coincidence rates whereas the inequalities that they are compared with are derived from and are only applicable to experiments in which the experimental results are binary values.
 \end_layout
 
+\begin_layout Standard
+While the mathematics addressed in this article is specifically the mathentics of quantum mechanics,
+ the underlying mathematics is fundamentallt the mathematics of linear algebra and Kolmogorov probability theory.
+\end_layout
+
 \begin_layout Section
 The Two-Photon System Investigated
 \end_layout
@@ -1133,21 +1138,21 @@ where:
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\pi_{12}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\times0.462\,sin\left(2\phi_{2}\right)\right)$
+\begin_inset Formula $\pi_{12}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\right)\times0.462\,sin\left(2\phi_{2}\right)$
 \end_inset
 
 
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\pi_{21}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\times0.462\,sin\left(2\phi_{2}\right)\right)$
+\begin_inset Formula $\pi_{21}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\right)\times0.462\,sin\left(2\phi_{2}\right)$
 \end_inset
 
 
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\pi_{22}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\left(0.499-0.462\,cos\left(2\phi_{2}\right)\right)\right)$
+\begin_inset Formula $\pi_{22}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\right)\left(0.499-0.462\,cos\left(2\phi_{2}\right)\right)$
 \end_inset
 
 
@@ -1176,6 +1181,62 @@ where:
 
 \begin_layout Standard
 \begin_inset Formula $\pi_{24}=\left(0.504+0.466\,cos\left(2\phi_{1}\right)\right)\left(0.499-0.462\,cos\left(2\phi_{2}\right)\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{31}=0.462\,sin\left(2\phi_{2}\right)\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{32}=0.462\,sin\left(2\phi_{2}\right)\times0.462\,sin\left(2\phi_{2}\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{41}=0.462\,sin\left(2\phi_{2}\right)\times0.462\,sin\left(2\phi_{2}\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{42}=0.462\,sin\left(2\phi_{2}\right)\left(0.499-0.462\,cos\left(2\phi_{2}\right)\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{33}=\left(0.504-0.466\,cos\left(2\phi_{1}\right)\right)\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{34}=\left(0.504-0.466\,cos\left(2\phi_{1}\right)\right)\times0.462\,sin\left(2\phi_{2}\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{43}=\left(0.504-0.466\,cos\left(2\phi_{1}\right)\right)\times0.462\,sin\left(2\phi_{2}\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\pi_{44}=\left(0.504-0.466\,cos\left(2\phi_{1}\right)\right)\left(0.499-0.462\,cos\left(2\phi_{2}\right)\right)$
 \end_inset
 
 
