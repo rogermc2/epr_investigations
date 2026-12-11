@@ -536,7 +536,7 @@ literal "false"
 :
 \begin_inset Formula 
 \begin{eqnarray}
-\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left[\begin{bmatrix}1\\
+\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left(\begin{bmatrix}1\\
 0
 \end{bmatrix}_{1}\otimes\begin{bmatrix}1\\
 0
@@ -544,7 +544,7 @@ literal "false"
 1
 \end{bmatrix}_{1}\otimes\begin{bmatrix}0\\
 1
-\end{bmatrix}_{2}\right]\label{eq:FI.7-2}
+\end{bmatrix}_{2}\right)\label{eq:FI.7-2}
 \end{eqnarray}
 
 \end_inset
@@ -618,7 +618,7 @@ tuple "list"
  can also be written:
 \begin_inset Formula 
 \begin{eqnarray*}
-\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left[\begin{bmatrix}H\\
+\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left(\begin{bmatrix}H\\
 0
 \end{bmatrix}_{1}\otimes\begin{bmatrix}H\\
 0
@@ -626,7 +626,7 @@ tuple "list"
 V
 \end{bmatrix}_{1}\otimes\begin{bmatrix}0\\
 V
-\end{bmatrix}_{2}\right]
+\end{bmatrix}_{2}\right)
 \end{eqnarray*}
 
 \end_inset
@@ -1241,28 +1241,60 @@ C_{1}C_{2}-B_{1}B_{2}
 \end_inset
 
 
-\end_layout
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)=0.504$
+\end_inset
 
-\begin_layout Standard
-\begin_inset Formula $cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)=\frac{1}{2}\left(cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)+cos\left(2\left(\phi_{1}-\phi_{2}\right)\right)\right)$
+,
+ 
+\begin_inset Formula $\varepsilon^{1}_{M}+\varepsilon^{1}_{m}=1.008$
 \end_inset
 
 
-\begin_inset Formula 
-\begin{eqnarray}
- &  & \left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\\
- & = & \varepsilon^{1}_{M}\varepsilon^{2}_{M}-\varepsilon^{1}_{M}\varepsilon^{2}_{m}+\varepsilon^{1}_{m}\varepsilon^{2}_{M}-\varepsilon^{1}_{m}\varepsilon^{2}_{m}+\varepsilon^{1}_{M}\varepsilon^{2}_{M}+\varepsilon^{1}_{M}\varepsilon^{2}_{m}-\varepsilon^{1}_{m}\varepsilon^{2}_{M}-\varepsilon^{1}_{m}\varepsilon^{2}_{m}\\
- & = & 2\varepsilon^{1}_{M}\varepsilon^{2}_{M}-2\varepsilon^{1}_{m}\varepsilon^{2}_{m}
-\end{eqnarray}
+\end_layout
 
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)=0.466$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varepsilon^{1}_{M}-\varepsilon^{1}_{m}=0.932$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)=0.499$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varepsilon^{2}_{M}+\varepsilon^{2}_{m}=0.998$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)=0.462$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varepsilon^{2}_{M}-\varepsilon^{2}_{m}=0.924$
 \end_inset
 
 
 \begin_inset Formula 
 \begin{eqnarray}
  &  & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
- & = & \frac{1}{8}\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+2\left(\varepsilon^{1}_{M}\varepsilon^{2}_{M}-\varepsilon^{1}_{m}\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)\\
- &  & +\frac{1}{8}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
+ & = & \frac{1}{8}\left(1.008\times0.998+\left(1.008\times0.924+0.932\times0.998\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & +\frac{1}{8}0.932\times0.924cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\\
+ & = & \frac{1}{8}\left(1.006+\left(0.931+0.930\right)cos\left(2\phi_{2}\right)+0.861\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & \frac{1}{8}\left(1.006+0.866\,cos\left(2\phi_{2}\right)+0.861\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & 0.126+\left(0.108+0.108\,cos\left(2\phi_{1}\right)\right)cos\left(2\phi_{2}\right)\\
+ & = & 0.126+0.108\left(1+cos\left(2\phi_{1}\right)\right)cos\left(2\phi_{2}\right)
 \end{eqnarray}
 
 \end_inset
