@@ -1218,10 +1218,7 @@ C_{1}C_{2}-B_{1}B_{2}
  &  & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
  & = & \frac{1}{2}\left(\left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\right)\\
  &  & -\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\\
- &  & +\frac{1}{2}\left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
- & = & \frac{1}{8}\left(\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\right)\left(\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\right)\\
- &  & -\frac{1}{4}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
- &  & +\frac{1}{8}\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)
+ &  & +\frac{1}{2}\left(\left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\right)
 \end{eqnarray}
 
 \end_inset
@@ -1229,13 +1226,34 @@ C_{1}C_{2}-B_{1}B_{2}
 
 \begin_inset Formula 
 \begin{eqnarray}
- &  & \frac{1}{8}\left(\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\right)\left(\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\right)\\
- & = & \frac{1}{8}\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
- &  & +\frac{1}{8}\left(\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
- & = & \frac{1}{8}\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\right)cos\left(2\phi_{2}\right)\right)\\
- &  & +\frac{1}{8}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\\
- & = & \frac{1}{8}\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\left(\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)+\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\right)cos\left(2\phi_{2}\right)\right)\\
- &  & +\frac{1}{8}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
+ &  & \left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\\
+ &  & +\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\\
+ &  & +\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & \left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & -\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & \frac{1}{2}\left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & +\frac{1}{2}\left(\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\right)\\
+ &  & -\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
+ &  & +\frac{1}{2}\left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\right)\\
+ &  & -\frac{1}{2}\left(\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\right)
 \end{eqnarray}
 
 \end_inset
@@ -1245,11 +1263,6 @@ C_{1}C_{2}-B_{1}B_{2}
 \end_inset
 
 ,
- 
-\begin_inset Formula $\varepsilon^{1}_{M}+\varepsilon^{1}_{m}=1.008$
-\end_inset
-
-
 \end_layout
 
 \begin_layout Standard
@@ -1257,11 +1270,6 @@ C_{1}C_{2}-B_{1}B_{2}
 \end_inset
 
 ,
- 
-\begin_inset Formula $\varepsilon^{1}_{M}-\varepsilon^{1}_{m}=0.932$
-\end_inset
-
-
 \end_layout
 
 \begin_layout Standard
@@ -1269,32 +1277,34 @@ C_{1}C_{2}-B_{1}B_{2}
 \end_inset
 
 ,
- 
-\begin_inset Formula $\varepsilon^{2}_{M}+\varepsilon^{2}_{m}=0.998$
-\end_inset
-
-
 \end_layout
 
 \begin_layout Standard
 \begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)=0.462$
 \end_inset
 
-,
- 
-\begin_inset Formula $\varepsilon^{2}_{M}-\varepsilon^{2}_{m}=0.924$
+.
+\begin_inset Formula 
+\begin{eqnarray}
+ &  & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & \frac{1}{2}\left(0.504\times0.499+0.462\,cos\left(2\phi_{2}\right)\right)\\
+ &  & +\frac{1}{2}\left(0.466\left(0.462+0.462\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\right)\\
+ &  & -\frac{1}{2}0.466\times0.462\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
+ &  & +\frac{1}{2}\left(0.504\left(0.499-0.462\,cos\left(2\phi_{2}\right)\right)\right)\\
+ &  & -\frac{1}{2}\left(\frac{1}{2}0.466\,cos\left(2\phi_{1}\right)\left(0.499-0.462\,cos\left(2\phi_{2}\right)\right)\right)
+\end{eqnarray}
+
 \end_inset
 
 
 \begin_inset Formula 
 \begin{eqnarray}
  &  & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
- & = & \frac{1}{8}\left(1.008\times0.998+\left(1.008\times0.924+0.932\times0.998\right)cos\left(2\phi_{2}\right)\right)\\
- &  & +\frac{1}{8}0.932\times0.924cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\\
- & = & \frac{1}{8}\left(1.006+\left(0.931+0.930\right)cos\left(2\phi_{2}\right)+0.861\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)\\
- & = & \frac{1}{8}\left(1.006+0.866\,cos\left(2\phi_{2}\right)+0.861\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)\\
- & = & 0.126+\left(0.108+0.108\,cos\left(2\phi_{1}\right)\right)cos\left(2\phi_{2}\right)\\
- & = & 0.126+0.108\left(1+cos\left(2\phi_{1}\right)\right)cos\left(2\phi_{2}\right)
+ & = & \frac{1}{2}\left(0.251+0.462\,cos\left(2\phi_{2}\right)\right)\\
+ &  & +\frac{1}{2}\left(0.466\left(0.462+0.462\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\right)\\
+ &  & -\frac{1}{2}0.215\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
+ &  & +\frac{1}{2}\left(0.251-0.233\,cos\left(2\phi_{2}\right)\right)\\
+ &  & -\frac{1}{2}\left(\left(0.233-0.215\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\right)
 \end{eqnarray}
 
 \end_inset
