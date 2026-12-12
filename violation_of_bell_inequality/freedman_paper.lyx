@@ -5360,7 +5360,9 @@ A_{1}A_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\
  &  & +\frac{1}{2}\varepsilon^{1}_{M}\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
  &  & -\frac{1}{2}\varepsilon^{1}_{m}\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
  & = & \frac{1}{2}\varepsilon^{1}_{M}\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\left(1+cos\left(2\phi_{1}\right)\right)\\
- &  & +\frac{1}{2}\varepsilon^{1}_{m}\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\left(1-cos\left(2\phi_{1}\right)\right)
+ &  & +\frac{1}{2}\varepsilon^{1}_{m}\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\left(1-cos\left(2\phi_{1}\right)\right)\\
+ & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & +\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)
 \end{eqnarray}
 
 \end_inset
@@ -5391,44 +5393,12 @@ A_{1}A_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $\varepsilon^{1}_{M}=\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)=0.504+0.466=0.970$
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $\frac{1}{2}\varepsilon^{1}_{M}=0.485$
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $\varepsilon^{1}_{m}=\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)=0.504-0.466=0.038$
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula $\frac{1}{2}\varepsilon^{1}_{m}=0.019$
-\end_inset
-
-
 \begin_inset Formula 
 \begin{eqnarray}
-A_{1}A_{2} & = & 0.485\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)\left(1+cos\left(2\phi_{1}\right)\right)\\
- &  & +0.019\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)\left(1-cos\left(2\phi_{1}\right)\right)\\
- & = & \left(0.242+0.224\,cos\left(2\phi_{2}\right)\right)\left(1+cos\left(2\phi_{1}\right)\right)\\
- &  & +\left(0.499+0.009\,cos\left(2\phi_{2}\right)\right)\left(1-cos\left(2\phi_{1}\right)\right)\\
- & = & 0.242+0.224\,cos\left(2\phi_{2}\right)+\left(0.242+0.224\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
- &  & +0.499+0.009\,cos\left(2\phi_{2}\right)-\left(0.499+0.009\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
- & = & 0.741+0.233\,cos\left(2\phi_{2}\right)+\left(-0.257+0.215\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
- & = & 0.741-\left(0.257-0.215\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)+0.233\,cos\left(2\phi_{2}\right)
+A_{1}A_{2} & = & 0.504\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)\\
+ &  & +0.466\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
+ & = & 0.251+0.233\,cos\left(2\phi_{2}\right)+0.233+0.215\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
+ & = & 0.484+\left(0.233+0.215\,cos\left(2\phi_{1}\right)\right)cos\left(2\phi_{2}\right)
 \end{eqnarray}
 
 \end_inset
