@@ -3748,15 +3748,15 @@ literal "false"
 :
 \begin_inset Formula 
 \begin{eqnarray}
-\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left[\begin{pmatrix}1\\
+\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left[\begin{bmatrix}1\\
 0
-\end{pmatrix}_{1}\otimes\begin{pmatrix}1\\
+\end{bmatrix}_{1}\otimes\begin{bmatrix}1\\
 0
-\end{pmatrix}_{2}-\begin{pmatrix}0\\
+\end{bmatrix}_{2}-\begin{bmatrix}0\\
 1
-\end{pmatrix}_{1}\otimes\begin{pmatrix}0\\
+\end{bmatrix}_{1}\otimes\begin{bmatrix}0\\
 1
-\end{pmatrix}_{2}\right]\label{eq:FI.7}
+\end{bmatrix}_{2}\right]\label{eq:FI.7}
 \end{eqnarray}
 
 \end_inset
@@ -3776,15 +3776,15 @@ where:
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\begin{pmatrix}1\\
+\begin_inset Formula $\begin{bmatrix}1\\
 0
-\end{pmatrix}_{i}$
+\end{bmatrix}_{i}$
 \end_inset
 
-represents the linear horizontal polarization state 
-\begin_inset Formula $\begin{pmatrix}H\\
+ represents the linear horizontal polarization state 
+\begin_inset Formula $\begin{bmatrix}H\\
 0
-\end{pmatrix}_{1}$
+\end{bmatrix}_{i}$
 \end_inset
 
  of photon 
@@ -3795,15 +3795,15 @@ represents the linear horizontal polarization state
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\begin{pmatrix}0\\
+\begin_inset Formula $\begin{bmatrix}0\\
 1
-\end{pmatrix}_{i}$
+\end{bmatrix}_{i}$
 \end_inset
 
-represents the linear vertical polarization state 
-\begin_inset Formula $\begin{pmatrix}0\\
+ represents the linear vertical polarization state 
+\begin_inset Formula $\begin{bmatrix}0\\
 V
-\end{pmatrix}_{1}$
+\end{bmatrix}_{i}$
 \end_inset
 
  of photon 
@@ -3829,15 +3829,15 @@ tuple "list"
  can also be written:
 \begin_inset Formula 
 \begin{eqnarray*}
-\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left[\begin{pmatrix}H\\
+\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left[\begin{bmatrix}H\\
 0
-\end{pmatrix}_{1}\otimes\begin{pmatrix}H\\
+\end{bmatrix}_{1}\otimes\begin{bmatrix}H\\
 0
-\end{pmatrix}_{2}-\begin{pmatrix}0\\
+\end{bmatrix}_{2}-\begin{bmatrix}0\\
 V
-\end{pmatrix}_{1}\otimes\begin{pmatrix}0\\
+\end{bmatrix}_{1}\otimes\begin{bmatrix}0\\
 V
-\end{pmatrix}_{2}\right]
+\end{bmatrix}_{2}\right]
 \end{eqnarray*}
 
 \end_inset
@@ -4168,7 +4168,7 @@ literal "false"
 :
 \begin_inset Formula 
 \begin{eqnarray}
-P\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right) & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \label{eq:FII.9-1-1}
+P\left(\pi_{1}\left(\phi_{1}\right)\pi_{2}\left(\phi_{2}\right)\right)_{\varLambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \label{eq:FII.9-1-1}
 \end{eqnarray}
 
 \end_inset
