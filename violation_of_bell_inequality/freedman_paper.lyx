@@ -5334,7 +5334,7 @@ C_{1}A_{2}-B_{1}C_{2}\\
 C_{1}C_{2}-B_{1}B_{2}
 \end{bmatrix}\\
  & = & \frac{1}{2}\left(A_{1}A_{2}-C_{1}C_{2}-\left(C_{1}C_{2}-B_{1}B_{2}\right)\right)\\
- & = & \frac{1}{2}\left(A_{1}A_{2}-2C_{1}C_{2}+B_{1}B_{2}\right)
+ & = & \frac{1}{2}A_{1}A_{2}-C_{1}C_{2}+\frac{1}{2}B_{1}B_{2}
 \end{eqnarray}
 
 \end_inset
@@ -5368,6 +5368,24 @@ A_{1}A_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\
 \end_inset
 
 
+\begin_inset Formula 
+\begin{eqnarray}
+B_{1}B_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & -\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & \frac{1}{2}\varepsilon^{1}_{M}\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & +\frac{1}{2}\varepsilon^{1}_{m}\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & -\frac{1}{2}\varepsilon^{1}_{M}cos\left(2\phi_{1}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & +\frac{1}{2}\varepsilon^{1}_{m}cos\left(2\phi_{1}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & -\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & -\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)
+\end{eqnarray}
+
+\end_inset
+
+
 \begin_inset Formula $\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)=0.504$
 \end_inset
 
@@ -5382,23 +5400,23 @@ A_{1}A_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)=0.499$
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)=0.4985$
 \end_inset
 
 ,
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)=0.462$
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)=0.4615$
 \end_inset
 
 
 \begin_inset Formula 
 \begin{eqnarray}
-A_{1}A_{2} & = & 0.504\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)\\
- &  & +0.466\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
- & = & 0.251+0.233\,cos\left(2\phi_{2}\right)+0.233+0.215\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
- & = & 0.484+\left(0.233+0.215\,cos\left(2\phi_{1}\right)\right)cos\left(2\phi_{2}\right)
+A_{1}A_{2} & = & 0.504\left(0.4985+0.4615\,cos\left(2\phi_{2}\right)\right)\\
+ &  & +0.466\left(0.4985+0.4615\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
+ & = & 0.2512+0.2326\,cos\left(2\phi_{2}\right)+0.2323\,cos\left(2\phi_{1}\right)+0.2151\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
+ & = & 0.2512+0.2323\,cos\left(2\phi_{1}\right)+0.2326\,cos\left(2\phi_{2}\right)+0.2151\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
 \end{eqnarray}
 
 \end_inset
@@ -5406,8 +5424,8 @@ A_{1}A_{2} & = & 0.504\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)\\
 
 \begin_inset Formula 
 \begin{eqnarray}
-\frac{1}{2}A_{1}A_{2} & = & \frac{1}{2}\left(0.484+\left(0.233+0.215\,cos\left(2\phi_{1}\right)\right)cos\left(2\phi_{2}\right)\right)\\
- & = & 0.242+\left(0.117+0.108\,cos\left(2\phi_{1}\right)\right)cos\left(2\phi_{2}\right)
+\frac{1}{2}A_{1}A_{2} & = & \frac{1}{2}\left(0.2512+0.2323\,cos\left(2\phi_{1}\right)+0.2326\,cos\left(2\phi_{2}\right)+0.2151\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)\\
+ & = & 0.1256+0.1162\,cos\left(2\phi_{1}\right)+0.1163\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
 \end{eqnarray}
 
 \end_inset
@@ -5416,8 +5434,8 @@ A_{1}A_{2} & = & 0.504\left(0.499+0.462\,cos\left(2\phi_{2}\right)\right)\\
 \begin_inset Formula 
 \begin{eqnarray}
 C_{1}C_{2} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\\
- & = & \left(0.466\times0.462\right)sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
- & = & 0.215\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)
+ & = & 0.466\times0.4615\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
+ & = & 0.2151\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)
 \end{eqnarray}
 
 \end_inset
@@ -5425,11 +5443,12 @@ C_{1}C_{2} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)
 
 \begin_inset Formula 
 \begin{eqnarray}
-B_{1}B_{2} & = & \left(0.504-0.466\,cos\left(2\phi_{1}\right)\right)\left(0.499-0.462cos\left(2\phi_{2}\right)\right)\\
- & = & 0.504\left(0.499-0.462\,cos\left(2\phi_{2}\right)\right)-0.466\,cos\left(2\phi_{1}\right)\left(0.499-0.462cos\left(2\phi_{2}\right)\right)\\
- & = & 0.251-0.233\,cos\left(2\phi_{2}\right)-\left(0.233-0.215\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
- & = & 0.251-0.233\,cos\left(2\phi_{2}\right)-0.233\,cos\left(2\phi_{1}\right)+0.215\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\\
- & = & 0.251\left(1+cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)-0.233\,\left(cos\left(2\phi_{1}\right)+cos\left(2\phi_{2}\right)\right)
+B_{1}B_{2} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & -\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
+ & = & 0.504\left(0.4985-0.4615\,cos\left(2\phi_{2}\right)\right)\\
+ & = & -0.466\left(0.4985-0.4615cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
+ & = & 0.2512-0.2326\,cos\left(2\phi_{2}\right)-0.2323\,cos\left(2\phi_{1}\right)+0.2151\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
+ & = & 0.2512-0.2323\,cos\left(2\phi_{1}\right)-0.2326\,cos\left(2\phi_{2}\right)+0.2151\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)
 \end{eqnarray}
 
 \end_inset
@@ -5437,7 +5456,7 @@ B_{1}B_{2} & = & \left(0.504-0.466\,cos\left(2\phi_{1}\right)\right)\left(0.499-
 
 \begin_inset Formula 
 \begin{eqnarray*}
-\frac{1}{2}B_{1}B_{2} & = & 0.126\left(1+cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)-0.117\left(cos\left(2\phi_{1}\right)+cos\left(2\phi_{2}\right)\right)
+\frac{1}{2}B_{1}B_{2} & = & 0.1256-0.1162\,cos\left(2\phi_{1}\right)-0.1163\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)
 \end{eqnarray*}
 
 \end_inset
@@ -5449,13 +5468,12 @@ B_{1}B_{2} & = & \left(0.504-0.466\,cos\left(2\phi_{1}\right)\right)\left(0.499-
 \begin_inset Formula 
 \begin{eqnarray}
  &  & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
- & = & \frac{1}{2}\left(A_{1}A_{2}-2C_{1}C_{2}+B_{1}B_{2}\right)\\
  & = & \frac{1}{2}A_{1}A_{2}-C_{1}C_{2}+\frac{1}{2}B_{1}B_{2}\\
- & = & 0.242+\left(0.117+0.108\,cos\left(2\phi_{1}\right)\right)cos\left(2\phi_{2}\right)-0.215\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
- &  & +0.126\left(1+cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)-0.117\left(cos\left(2\phi_{1}\right)+cos\left(2\phi_{2}\right)\right)\\
- & = & 0.242+0.117cos\left(2\phi_{2}\right)+0.108\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-0.215\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
- &  & +0.126+0.126\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-0.117\,cos\left(2\phi_{1}\right)-0.117\,cos\left(2\phi_{2}\right)\\
- & = & 0.368-\left(0.117-0.234\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)-0.215\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)
+ & = & 0.1256+0.1162\,cos\left(2\phi_{1}\right)+0.1163\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\\
+ &  & -0.2151\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
+ &  & +0.1256-0.1162\,cos\left(2\phi_{1}\right)-0.1163\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
+ & = & 0.2512+0.2512\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-0.2151\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
+ & \approx & 0.2512\left(1+cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\right)\\
 \end{eqnarray}
 
 \end_inset
