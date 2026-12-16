@@ -5413,7 +5413,9 @@ B_{1}B_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\
 
 \begin_inset Formula 
 \begin{eqnarray}
-A_{1}A_{2} & = & 0.504\left(0.4985+0.4615\,cos\left(2\phi_{2}\right)\right)\\
+A_{1}A_{2} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
+ &  & +\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
+ & = & 0.504\left(0.4985+0.4615\,cos\left(2\phi_{2}\right)\right)\\
  &  & +0.466\left(0.4985+0.4615\,cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
  & = & 0.2512+0.2326\,cos\left(2\phi_{2}\right)+0.2323\,cos\left(2\phi_{1}\right)+0.2151\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
  & = & 0.2512+0.2323\,cos\left(2\phi_{1}\right)+0.2326\,cos\left(2\phi_{2}\right)+0.2151\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
@@ -5431,6 +5433,14 @@ A_{1}A_{2} & = & 0.504\left(0.4985+0.4615\,cos\left(2\phi_{2}\right)\right)\\
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+which agrees with Mathematica except for 
+\begin_inset Formula $0.1075\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)$
+\end_inset
+
+.
 \begin_inset Formula 
 \begin{eqnarray}
 C_{1}C_{2} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\\
@@ -5441,12 +5451,16 @@ C_{1}C_{2} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+which agrees with Mathematica.
 \begin_inset Formula 
 \begin{eqnarray}
 B_{1}B_{2} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
  &  & -\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
  & = & 0.504\left(0.4985-0.4615\,cos\left(2\phi_{2}\right)\right)\\
- & = & -0.466\left(0.4985-0.4615cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
+ &  & -0.466\left(0.4985-0.4615cos\left(2\phi_{2}\right)\right)cos\left(2\phi_{1}\right)\\
  & = & 0.2512-0.2326\,cos\left(2\phi_{2}\right)-0.2323\,cos\left(2\phi_{1}\right)+0.2151\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
  & = & 0.2512-0.2323\,cos\left(2\phi_{1}\right)-0.2326\,cos\left(2\phi_{2}\right)+0.2151\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)
 \end{eqnarray}
@@ -5465,20 +5479,93 @@ B_{1}B_{2} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)
 \end_layout
 
 \begin_layout Standard
+which agrees with Mathematica.
+\end_layout
+
+\begin_layout Standard
 \begin_inset Formula 
 \begin{eqnarray}
  &  & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
  & = & \frac{1}{2}A_{1}A_{2}-C_{1}C_{2}+\frac{1}{2}B_{1}B_{2}\\
- & = & 0.1256+0.1162\,cos\left(2\phi_{1}\right)+0.1163\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\\
+ & = & 0.1256+0.1162\,cos\left(2\phi_{1}\right)+0.11grap63\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\\
  &  & -0.2151\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
  &  & +0.1256-0.1162\,cos\left(2\phi_{1}\right)-0.1163\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
- & = & 0.2512+0.2512\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-0.2151\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
- & \approx & 0.2512\left(1+cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\right)\\
+ & = & 0.2512+0.2512\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-0.2152\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
+ & = & 0.2512+0.2512\,\left(cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\right)\\
+ & = & 0.2512+0.2512\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)
 \end{eqnarray}
 
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+which agrees with Mathematica except for 
+\begin_inset Formula $0.2511\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Therefore,
+ after removing uncertainty in the last decimal place:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.251\left(1+cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement document
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\noindent
+\align center
+\begin_inset Graphics
+	filename freedman_graph_1.eps
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+\begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+End.
 \end_layout
 
 \begin_layout Standard
