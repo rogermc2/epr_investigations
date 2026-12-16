@@ -5137,6 +5137,13 @@ where:
  represents the coincidence rate with only polarizer 2 in place meaning that photon 2 is polarization-selected while photon 1 provides the second detection without polarization selection.
 \end_layout
 
+\begin_layout Standard
+\begin_inset Newpage pagebreak
+\end_inset
+
+
+\end_layout
+
 \begin_layout Section
 Calculation Of Predicted Coincidence
 \begin_inset CommandInset label
@@ -5149,7 +5156,19 @@ name "sec:Calculation-Of-Prediction"
 \end_layout
 
 \begin_layout Standard
-Measured polarizer efficiencies are 
+Coincidence prediction is given by the expectation value 
+\begin_inset Formula $E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\varLambda}$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\varLambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+the calculated value of which is determined below for the measured polarizer efficiencies 
 \begin_inset CommandInset citation
 LatexCommand cite
 after "Table I (page 53)"
@@ -5523,7 +5542,7 @@ Therefore,
 
 \begin_layout Standard
 \begin_inset Float figure
-placement document
+placement H
 alignment center
 wide false
 sideways false
@@ -5562,10 +5581,6 @@ status open
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
-End.
 \end_layout
 
 \begin_layout Standard
