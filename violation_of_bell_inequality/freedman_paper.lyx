@@ -643,7 +643,7 @@ The transmission or non-transmission of a photon through polarizer
 \begin_inset Formula $\pi_{i}$
 \end_inset
 
- is given by:
+ is given by the observable representation:
 \begin_inset Formula 
 \begin{eqnarray}
 \pi_{i} & = & \begin{bmatrix}\varepsilon^{i}_{M} & 0\\
@@ -973,7 +973,7 @@ Sin\left(\phi\right) & Cos\left(\phi\right)
 \end_layout
 
 \begin_layout Standard
-Transforming 
+Transformation of the observable 
 \begin_inset Formula $\pi_{i}$
 \end_inset
 
