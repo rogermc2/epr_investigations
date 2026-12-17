@@ -210,7 +210,41 @@ A measurement on subsystem
 \end_inset
 
  with respective probabilities 
-\begin_inset Formula $\left|\left(\phi,\phi_{n}\right)\right|^{2}\,\,\,n\in\left\{ 1,2,\cdots\right\} $
+\begin_inset Formula $\left|\left\langle \phi,\phi_{n}\right\rangle \right|^{2}\,\,\,n\in\left\{ 1,2,\cdots\right\} $
+\end_inset
+
+
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+\begin_inset Formula $\left\langle x,y\right\rangle $
+\end_inset
+
+ define the inner product of 
+\begin_inset Formula $x$
+\end_inset
+
+ and 
+\begin_inset Formula $y.$
+\end_inset
+
+ This is defined in 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "ISectionVI.3"
+key "vonneuman1955"
+literal "false"
+
+\end_inset
+
+ by 
+\begin_inset Formula $\left(x,y\right)$
+\end_inset
+
+
+\end_layout
+
 \end_inset
 
 .
@@ -225,7 +259,7 @@ Define:
 \end_inset
 
  to represent a set of possible measurement values 
-\begin_inset Formula $\left\{ a_{1},a_{2},\cdots\right\} $
+\begin_inset Formula $\left\{ a_{1},a_{2},\cdots,a_{m}\right\} $
 \end_inset
 
 ,
@@ -233,7 +267,32 @@ Define:
 
 \begin_layout Standard
 B to represent a set of possible measurement values 
-\begin_inset Formula $\left\{ b_{1},b_{2},\cdots\right\} $
+\begin_inset Formula $\left\{ b_{1},b_{2},\cdots,b_{n}\right\} $
+\end_inset
+
+ where 
+\begin_inset Formula $b_{n}$
+\end_inset
+
+ is associated with 
+\begin_inset Formula $a_{n}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Thus,
+ let 
+\begin_inset Formula $AB$
+\end_inset
+
+ represent the set of paired values 
+\begin_inset Formula $\left\{ a_{i},b_{i}\right\} $
+\end_inset
+
+ for 
+\begin_inset Formula $i\in\left\{ 1,2,\cdots,Min\left(m,n\right)\right\} $
 \end_inset
 
 .
@@ -244,11 +303,181 @@ For the composite system
 \begin_inset Formula $S_{12}$
 \end_inset
 
- observed by 
+ is observed by 
 \begin_inset Formula $S_{O}$
 \end_inset
 
+.
+\end_layout
+
+\begin_layout Standard
+Consider initially that 
+\begin_inset Formula $SS_{1}$
+\end_inset
+
+ is in an unknown state 
+\begin_inset Formula $\phi\left(q\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $SS_{2}$
+\end_inset
+
+ is in a known state 
+\begin_inset Formula $\psi\left(r\right)$
+\end_inset
+
  
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Formula $\psi$
+\end_inset
+
+ corresponds to 
+\begin_inset Formula $\xi$
+\end_inset
+
+of 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "ISectionVI.3"
+key "vonneuman1955"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Therefore 
+\begin_inset Formula $S_{12}$
+\end_inset
+
+ is in the state 
+\begin_inset Formula $\Phi\left(q,r\right)=\phi\left(q\right)\psi\left(r\right)$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Consider a measurement of 
+\begin_inset Formula $SS_{1}$
+\end_inset
+
+ on 
+\begin_inset Formula $SS_{2}$
+\end_inset
+
+ in 
+\begin_inset Formula $S_{12}$
+\end_inset
+
+ results from an energy operator 
+\begin_inset Formula $H$
+\end_inset
+
+ in the time 
+\begin_inset Formula $t\,\,:$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+This process transforms the state 
+\begin_inset Formula $\phi$
+\end_inset
+
+ into the state 
+\begin_inset Formula $\phi_{t}$
+\end_inset
+
+ via:
+\begin_inset Formula 
+\begin{eqnarray}
+\phi_{t} & = & e^{-\frac{tH}{\hbar}}\phi
+\end{eqnarray}
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+From the point of view of the observer 
+\begin_inset Formula $S_{O}$
+\end_inset
+
+ a measurement only occurs if the simultaneously measurable quantities 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+ are measured.
+\end_layout
+
+\begin_layout Standard
+In such a case,
+ the pair of values 
+\begin_inset Formula $\left(a_{m},b_{n}\right)$
+\end_inset
+
+ would have probability 0 for 
+\begin_inset Formula $m\neq n$
+\end_inset
+
+ and probability 
+\begin_inset Formula $w_{n}$
+\end_inset
+
+ for 
+\begin_inset Formula $m=n$
+\end_inset
+
+.
+ That is,
+ it suffices to 
+\begin_inset Quotes eld
+\end_inset
+
+look at
+\begin_inset Quotes erd
+\end_inset
+
+ 
+\begin_inset Formula $SS_{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $A$
+\end_inset
+
+ measured in 
+\begin_inset Formula $SS_{1}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Additionally,
+ quantum mechanics requires that 
+\begin_inset Formula $w_{n}=\left|\left\langle \phi,\phi_{n}\right\rangle \right|^{2}$
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
