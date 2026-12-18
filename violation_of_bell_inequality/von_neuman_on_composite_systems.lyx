@@ -118,7 +118,47 @@ literal "false"
 
 \end_inset
 
- the observation of a composite system of two objects is described.
+ the observation of a composite system comprising an system and a measuring device is described.
+\end_layout
+
+\begin_layout Description
+Process 1:
+\begin_inset Formula 
+\begin{eqnarray}
+U\rightarrow U^{\prime} & = & \sum^{\infty}_{n=1}\left\langle U\phi_{n^{\prime}},\phi_{n}\right\rangle P_{\left[\phi_{n}\right]}
+\end{eqnarray}
+
+\end_inset
+
+where 
+\begin_inset Formula $\left\{ \phi_{1},\phi_{2},\cdots\ldots\right\} $
+\end_inset
+
+ is a cpmolete orthonormanal set.
+\end_layout
+
+\begin_layout Description
+Process 2:
+\begin_inset Formula 
+\begin{eqnarray}
+U\rightarrow U_{t} & = & e^{-i\frac{t}{\hbar}}Ue^{i\frac{t}{\hbar}}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where 
+\begin_inset Formula $H$
+\end_inset
+
+ is an egergy operator independent of 
+\begin_inset Formula $t$
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
@@ -138,7 +178,7 @@ The symbols
 \begin_inset Formula $S_{O}$
 \end_inset
 
- representing an observer system.
+ representing an observer.
 \begin_inset Foot
 status collapsed
 
@@ -197,11 +237,15 @@ A measurement on subsystem
 \begin_inset Formula $SS_{1}$
 \end_inset
 
+ by 
+\begin_inset Formula $SS_{2}$
+\end_inset
+
  is described as transforming 
 \begin_inset Formula $SS_{1}$
 \end_inset
 
- in a state 
+ from a state 
 \begin_inset Formula $\phi$
 \end_inset
 
@@ -215,7 +259,7 @@ A measurement on subsystem
 
 
 \begin_inset Foot
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \begin_inset Formula $\left\langle x,y\right\rangle $
@@ -258,7 +302,7 @@ Define:
 \begin_inset Formula $A$
 \end_inset
 
- to represent a set of possible measurement values 
+ to represent the set of measurable values 
 \begin_inset Formula $\left\{ a_{1},a_{2},\cdots,a_{m}\right\} $
 \end_inset
 
@@ -266,7 +310,10 @@ Define:
 \end_layout
 
 \begin_layout Standard
-B to represent a set of possible measurement values 
+\begin_inset Formula $B$
+\end_inset
+
+ to represent the set of possible measurement values 
 \begin_inset Formula $\left\{ b_{1},b_{2},\cdots,b_{n}\right\} $
 \end_inset
 
@@ -274,7 +321,7 @@ B to represent a set of possible measurement values
 \begin_inset Formula $b_{n}$
 \end_inset
 
- is associated with 
+ is a measured value of 
 \begin_inset Formula $a_{n}$
 \end_inset
 
@@ -287,7 +334,7 @@ Thus,
 \begin_inset Formula $AB$
 \end_inset
 
- represent the set of paired values 
+ represent the set of paired valu 
 \begin_inset Formula $\left\{ a_{i},b_{i}\right\} $
 \end_inset
 
@@ -303,7 +350,7 @@ For the composite system
 \begin_inset Formula $S_{12}$
 \end_inset
 
- is observed by 
+ is observable by 
 \begin_inset Formula $S_{O}$
 \end_inset
 
@@ -373,7 +420,7 @@ Consider a measurement of
 \begin_inset Formula $SS_{1}$
 \end_inset
 
- on 
+ by 
 \begin_inset Formula $SS_{2}$
 \end_inset
 
@@ -381,7 +428,7 @@ Consider a measurement of
 \begin_inset Formula $S_{12}$
 \end_inset
 
- results from an energy operator 
+ resulting from an energy operator 
 \begin_inset Formula $H$
 \end_inset
 
@@ -431,10 +478,10 @@ From the point of view of the observer
 \begin_layout Standard
 In such a case,
  the pair of values 
-\begin_inset Formula $\left(a_{m},b_{n}\right)$
+\begin_inset Formula $a_{m},b_{n}$
 \end_inset
 
- would have probability 0 for 
+ has probability 0 of being observed for 
 \begin_inset Formula $m\neq n$
 \end_inset
 
@@ -442,39 +489,234 @@ In such a case,
 \begin_inset Formula $w_{n}$
 \end_inset
 
- for 
+ of being observed for 
 \begin_inset Formula $m=n$
 \end_inset
 
 .
- That is,
- it suffices to 
-\begin_inset Quotes eld
-\end_inset
-
-look at
-\begin_inset Quotes erd
-\end_inset
-
  
-\begin_inset Formula $SS_{2}$
-\end_inset
+\end_layout
 
- and 
-\begin_inset Formula $A$
-\end_inset
-
- measured in 
-\begin_inset Formula $SS_{1}$
+\begin_layout Standard
+Quantum mechanics requires that the probability 
+\begin_inset Formula $w_{n}=\left|\left\langle P_{\psi_{n}}\phi,\phi_{n}\right\rangle \right|^{2}$
 \end_inset
 
 .
 \end_layout
 
 \begin_layout Standard
-Additionally,
- quantum mechanics requires that 
-\begin_inset Formula $w_{n}=\left|\left\langle \phi,\phi_{n}\right\rangle \right|^{2}$
+Given a complete orthonormal set 
+\begin_inset Formula $\left\{ \phi_{1},\phi_{2},\cdots\right\} $
+\end_inset
+
+ in 
+\begin_inset Formula $SS_{1}$
+\end_inset
+
+ and a set 
+\begin_inset Formula $\left\{ \psi_{1},\psi_{2},\cdots\right\} $
+\end_inset
+
+ in 
+\begin_inset Formula $\Re^{SS_{2vv}}$
+\end_inset
+
+ as well as a state 
+\begin_inset Formula $\psi$
+\end_inset
+
+ in 
+\begin_inset Formula $\Re^{SS_{1}}$
+\end_inset
+
+,
+ an energy operator in 
+\begin_inset Formula $\Re^{S_{12}}$
+\end_inset
+
+ and a time 
+\begin_inset Formula $t$
+\end_inset
+
+ then,
+ if 
+\begin_inset Formula $\phi$
+\end_inset
+
+ is an arbitrary state in 
+\begin_inset Formula $\Re^{SS_{1}}$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+\varPhi\left(q,r\right) & = & \phi\left(q\right)\psi\left(r\right)\\
+\varPhi\prime\left(q,r\right) & = & e^{-\frac{tH}{\hbar}}\varPhi\left(q,r\right)
+\end{eqnarray}
+
+\end_inset
+
+then 
+\begin_inset Formula $\varPhi^{\prime}\left(q,r\right)$
+\end_inset
+
+ must have the form:
+\begin_inset Formula 
+\begin{equation}
+\sum^{\infty}_{n-1}c_{n}\phi_{n}\left(q\right)\psi_{n}c\left(r\right)
+\end{equation}
+
+\end_inset
+
+where the 
+\begin_inset Formula $c_{n}$
+\end_inset
+
+ are naturally dependent on 
+\begin_inset Formula $\phi$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Therefor:
+\begin_inset Formula 
+\begin{eqnarray}
+\left|c_{n}\right|^{2} & = & \left|\left\langle \phi,\phi_{n}\right\rangle \right|^{2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For fixed 
+\begin_inset Formula $\phi_{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $\psi_{n}$
+\end_inset
+
+ and 
+\begin_inset Formula $\varPhi,c_{n}$
+\end_inset
+
+ dependent on 
+\begin_inset Formula $\phi$
+\end_inset
+
+,
+ determine a fixed 
+\begin_inset Formula $\varDelta$
+\end_inset
+
+ that,
+ for 
+\begin_inset Formula $\varPhi^{\prime}=\varDelta\varPhi$
+\end_inset
+
+,
+ these 
+\begin_inset Formula $c_{n},\phi_{n},\psi_{n}$
+\end_inset
+
+ results.
+\end_layout
+
+\begin_layout Standard
+Let the 
+\begin_inset Formula $\phi_{m}\left(m=0,\pm1,\pm2,\cdots\right)$
+\end_inset
+
+ and the 
+\begin_inset Formula $\psi_{n}\left(n=0,\pm1,\pm2,\cdots\right)$
+\end_inset
+
+ be,
+ respectively,
+ two given sets in 
+\begin_inset Formula $\Re^{SS_{1}}$
+\end_inset
+
+ and 
+\begin_inset Formula $\Re^{SS_{2}}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+With 
+\begin_inset Formula $\psi$
+\end_inset
+
+ set to 
+\begin_inset Formula $\psi_{0}$
+\end_inset
+
+ for simplicity,
+ define the operator 
+\begin_inset Formula $\varDelta$
+\end_inset
+
+ by:
+\begin_inset Formula 
+\begin{eqnarray}
+\text{\varDelta}\sum^{\infty}_{m,n=-\infty}x_{m,n}\phi_{m}\left(q\right)\psi_{n}\left(r\right) & = & \sum^{\infty}_{m,n=-\infty}x_{m,n}\phi_{m}\left(q\right)\psi_{m+n}\left(r\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+As 
+\begin_inset Formula $\phi_{m}\left(q\right)$
+\end_inset
+
+ and 
+\begin_inset Formula $\psi_{m+n}\left(r\right)$
+\end_inset
+
+ form a complete orthonormal set in 
+\begin_inset Formula $\Re^{S_{12}}$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varDelta$
+\end_inset
+
+ is unitary.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+\phi\left(q\right) & = & \sum^{\infty}_{m=-\infty}\left\langle \phi,\phi_{m}\right\rangle \cdot\phi_{m}\left(q\right)\\
+\psi\left(r\right) & = & \psi_{0}\left(r\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefor:
+\begin_inset Formula 
+\begin{eqnarray}
+\varPhi\left(q,r\right) & = & \phi_{r}\left(q\right)\psi\left(r\right)\\
+ & = & \sum^{\infty}_{m=-\infty}\left\langle \phi,\phi_{m}\right\rangle \cdot\phi_{m}\left(q\right)\psi_{0}\left(r\right)\\
+\varPhi^{\prime}\left(q,r\right) & = & \varDelta\,\varPhi\left(q,r\right)\\
+ & = & \sum^{\infty}_{m=-\infty}\left\langle \phi,\phi_{m}\right\rangle \cdot\phi_{m}\left(q\right)\psi\left(r\right)
+\end{eqnarray}
+
 \end_inset
 
 
