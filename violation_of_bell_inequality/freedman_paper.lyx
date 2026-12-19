@@ -634,6 +634,10 @@ V
 
 \end_layout
 
+\begin_layout Subsubsection
+Polarizer Theory
+\end_layout
+
 \begin_layout Standard
 The transmission or non-transmission of a photon through polarizer 
 \begin_inset Formula $i$
@@ -849,7 +853,15 @@ With both polarizers removed:
 
 \end_inset
 
-To account for the finite detector signals detector incident cone angles,
+
+\end_layout
+
+\begin_layout Subsubsection
+Detector Theory
+\end_layout
+
+\begin_layout Standard
+To account for the finite detector incident ray cone angles,
  the expectation value for 
 \begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
 \end_inset
@@ -928,6 +940,123 @@ The expectation value with both polarizers removed is given by:
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle \gamma_{1}\gamma_{2}\left|I_{1}\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 1
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Detection can be described as another stochastic process.
+\end_layout
+
+\begin_layout Standard
+Define a random variable 
+\begin_inset Formula $D_{ik}$
+\end_inset
+
+ that represents the output of detector 
+\begin_inset Formula $i$
+\end_inset
+
+ for photon 
+\begin_inset Formula $k$
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+D_{ik} & = & \begin{cases}
+1 & pulse\,generated\\
+0 & no\,pulse\,generated
+\end{cases}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The quantum efficiency 
+\begin_inset Formula $\eta_{i}$
+\end_inset
+
+ of detector 
+\begin_inset Formula $i$
+\end_inset
+
+ is given by:
+\begin_inset Formula 
+\begin{eqnarray}
+\eta_{i} & = & P\left(D_{ik}=1|X_{ik}=1\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Neglecting dark counts:
+\begin_inset Formula 
+\begin{eqnarray}
+P\left(D_{ik}=1|X_{ik}=0\right) & = & 0\\
+\therefore E\left(D_{ik}|X_{ik}\right) & = & \eta_{i}X_{ik}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+By the law of total expectation:
+\begin_inset Formula 
+\begin{eqnarray}
+\therefore E\left(D_{ik}\right) & = & E\left(E\left(D_{ik}|X_{ik}\right)\right)\\
+ & = & \eta_{i}E\left(X_{ik}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For two detectors,
+ assuming conditionally independent detection processes with constant efficiencies:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(D_{1k}D_{2k}|X_{1k},X_{2k}\right) & = & \eta_{1}\eta_{2}X_{1k}X_{2k}\\
+E\left(D_{1k}D_{2k}\right) & = & \eta_{1}\eta_{2}E\left(X_{1k}X_{2k}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore,
+ using equation 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:exxeqme"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+,
+ the expected value for the detection of both photons of a pair is:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(D_{1}D_{2}\right) & = & \eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:eDD-1}
 \end{eqnarray}
 
 \end_inset
