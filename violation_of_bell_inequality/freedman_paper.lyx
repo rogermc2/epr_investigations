@@ -569,7 +569,11 @@ where:
 \end{bmatrix}_{i}$
 \end_inset
 
-represents the linear horizontal polarization state 
+repre
+\end_layout
+
+\begin_layout Standard
+sents the linear horizontal polarization state 
 \begin_inset Formula $\begin{bmatrix}H\\
 0
 \end{bmatrix}_{i}$
@@ -687,6 +691,37 @@ where:
 \end_inset
 
 .
+\end_layout
+
+\begin_layout Standard
+The operator 
+\begin_inset Formula $\pi_{i}\left(\phi_{i}\right)$
+\end_inset
+
+ is given by transforming 
+\begin_inset Formula $\pi_{i}$
+\end_inset
+
+ by a rotation 
+\begin_inset Formula $\phi_{i}$
+\end_inset
+
+ about the z-axis:
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{i}\left(\phi_{i}\right) & = & \begin{array}{cc}
+\\\\\end{array}\begin{bmatrix}\varepsilon^{i}_{M} & 0\\
+0 & \varepsilon^{i}_{m}
+\end{bmatrix}\begin{array}{cc}
+\\\\\end{array}\\
+ & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{i}\right)\\
+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{i}\right)
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
