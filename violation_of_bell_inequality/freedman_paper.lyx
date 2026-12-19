@@ -5431,7 +5431,34 @@ E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\
 \end_layout
 
 \begin_layout Standard
-The tensor product of the states 
+Coordinate-frame convention:
+ 
+\end_layout
+
+\begin_layout Standard
+On page 11 (and again on page 27 when deriving the imperfect polarizer operator 
+\begin_inset Formula $\pi_{i}(\phi_{i})$
+\end_inset
+
+ in Section II.C),
+ Freedman defines a separate right-handed coordinate system for each photon where each photon's 
+\begin_inset Formula $+z$
+\end_inset
+
+-axis points along its own direction of propagation and their 
+\begin_inset Formula $x$
+\end_inset
+
+- and 
+\begin_inset Formula $y$
+\end_inset
+
+-axes are parallel.
+ 
+\end_layout
+
+\begin_layout Standard
+Because 
 \begin_inset Formula $\gamma_{1}$
 \end_inset
 
@@ -5439,31 +5466,101 @@ The tensor product of the states
 \begin_inset Formula $\gamma_{2}$
 \end_inset
 
- that represent incident correlated photon-pair states is given by:
+ travel in opposite directions,
+ a rotation by 
+\begin_inset Formula $\phi_{1}$
+\end_inset
+
+ in frame 1 and 
+\begin_inset Formula $\phi_{2}$
+\end_inset
+
+ in frame 2 means that the relative angle between the polarizers in laboratory space is 
+\begin_inset Formula $\phi=\phi_{1}+\phi_{2}$
+\end_inset
+
+ (or 
+\begin_inset Formula $\ensuremath{\phi_{1}-\phi_{2}}$
+\end_inset
+
+) depending on sign convention,
+ giving 
+\begin_inset Formula $\cos2\phi$
+\end_inset
+
+ in Eq.
+ I.9.
+\end_layout
+
+\begin_layout Standard
 \begin_inset Formula 
 \begin{eqnarray}
-\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left(\begin{bmatrix}1\\
-0
-\end{bmatrix}_{1}\otimes\begin{bmatrix}1\\
-0
-\end{bmatrix}_{2}-\begin{bmatrix}0\\
-1
-\end{bmatrix}_{1}\otimes\begin{bmatrix}0\\
-1
-\end{bmatrix}_{2}\right)\\
- & = & \frac{1}{\sqrt{2}}\left(\begin{bmatrix}1\\
-0\\
-0\\
-0
-\end{bmatrix}-\begin{bmatrix}0\\
-0\\
-0\\
-1
-\end{bmatrix}\right)\\
- & = & \frac{1}{\sqrt{2}}\begin{bmatrix}1\\
-0\\
-0\\
--1
+σ_{i}\left(ϕ_{i}\right) & = & Cos\left(2ϕ_{i}\right)Sin\left(2ϕ_{i}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The rotation matrix for the rotation of a 
+\begin_inset Formula $2\times2$
+\end_inset
+
+ matrix about an orthogonal z axis is:
+\begin_inset Formula 
+\begin{eqnarray}
+R_{z}\left(\phi\right) & = & \begin{bmatrix}Cos\left(\phi\right) & -Sin\left(\phi\right)\\
+Sin\left(\phi\right) & Cos\left(\phi\right)
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore the transformation of an observable 
+\begin_inset Formula $\pi_{i}$
+\end_inset
+
+ by a rotation 
+\begin_inset Formula $\phi_{i}$
+\end_inset
+
+ about the z axis defines the operator 
+\begin_inset Formula $\pi_{i}\left(\phi_{i}\right)$
+\end_inset
+
+ for an arbitrary polarizer orientation 
+\begin_inset Formula $\phi_{i}$
+\end_inset
+
+ as:
+\begin_inset Formula 
+\begin{eqnarray}
+\pi_{i}\left(\phi_{i}\right) & = & R_{z}\left(\phi_{i}\right)\begin{bmatrix}\varepsilon^{i}_{M} & 0\\
+0 & \varepsilon^{i}_{m}
+\end{bmatrix}R^{T}_{z}\left(\phi_{i}\right)\\
+ & = & \begin{bmatrix}Cos\left(\phi_{i}\right) & -Sin\left(\phi_{i}\right)\\
+Sin\left(\phi_{i}\right) & Cos\left(\phi_{i}\right)
+\end{bmatrix}\begin{bmatrix}\varepsilon^{i}_{M} & 0\\
+0 & \varepsilon^{i}_{m}
+\end{bmatrix}\begin{bmatrix}Cos\left(\phi_{i}\right) & Sin\left(\phi_{i}\right)\\
+-Sin\left(\phi_{i}\right) & Cos\left(\phi_{i}\right)
+\end{bmatrix}\\
+ & = & \begin{bmatrix}\varepsilon^{i}_{M}Cos\left(\phi_{i}\right) & -Sin\left(\phi_{i}\right)\varepsilon^{i}_{m}\\
+\varepsilon^{i}_{M}Sin\left(\phi_{i}\right) & \varepsilon^{i}_{m}Cos\left(\phi_{i}\right)
+\end{bmatrix}\begin{bmatrix}Cos\left(\phi_{i}\right) & Sin\left(\phi_{i}\right)\\
+-Sin\left(\phi_{i}\right) & Cos\left(\phi_{i}\right)
+\end{bmatrix}\\
+ & = & \begin{bmatrix}\varepsilon^{i}_{M}Cos^{2}\left(\phi_{i}\right)+\varepsilon^{i}_{m}Sin^{2}\left(\phi_{i}\right) & \varepsilon^{i}_{M}Cos\left(\phi_{i}\right)Sin\left(\phi_{i}\right)-\varepsilon^{i}_{m}Sin\left(\phi_{i}\right)Cos\left(\phi_{i}\right)\\
+\varepsilon^{i}_{M}Sin\left(\phi_{i}\right)Cos\left(\phi_{i}\right)-\varepsilon^{i}_{m}Cos\left(\phi_{i}\right)Sin\left(\phi_{i}\right) & \varepsilon^{i}_{M}Sin^{2}\left(\phi_{i}\right)+\varepsilon^{i}_{m}Cos^{2}\left(\phi_{i}\right)
+\end{bmatrix}\\
+ & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)Cos\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)Sin\left(2\phi_{i}\right)\\
+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)Sin\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)-\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)Cos\left(2\phi_{i}\right)
 \end{bmatrix}
 \end{eqnarray}
 
@@ -5500,6 +5597,48 @@ literal "false"
 \end{bmatrix}\\
 \pi_{2}\left(\phi_{2}\right) & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right) & \frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\\
 \frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right) & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)-\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The tensor product of the states 
+\begin_inset Formula $\gamma_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\gamma_{2}$
+\end_inset
+
+ that represent incident correlated photon-pair states is given by:
+\begin_inset Formula 
+\begin{eqnarray}
+\left|\gamma_{1}\otimes\gamma_{2}\right\rangle  & = & \frac{1}{\sqrt{2}}\left(\begin{bmatrix}1\\
+0
+\end{bmatrix}_{1}\otimes\begin{bmatrix}1\\
+0
+\end{bmatrix}_{2}-\begin{bmatrix}0\\
+1
+\end{bmatrix}_{1}\otimes\begin{bmatrix}0\\
+1
+\end{bmatrix}_{2}\right)\\
+ & = & \frac{1}{\sqrt{2}}\left(\begin{bmatrix}1\\
+0\\
+0\\
+0
+\end{bmatrix}-\begin{bmatrix}0\\
+0\\
+0\\
+1
+\end{bmatrix}\right)\\
+ & = & \frac{1}{\sqrt{2}}\begin{bmatrix}1\\
+0\\
+0\\
+-1
 \end{bmatrix}
 \end{eqnarray}
 
