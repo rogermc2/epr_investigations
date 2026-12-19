@@ -690,10 +690,10 @@ where:
 \end_layout
 
 \begin_layout Standard
-The following expectation values are derived in Appendix 
+The following expectation value is derived in Appendix 
 \begin_inset CommandInset ref
-LatexCommand eqref
-reference "sec:Derivation-Of-Equation"
+LatexCommand ref
+reference "sec:Calculation-Of-Prediction"
 plural "false"
 caps "false"
 noprefix "false"
@@ -702,7 +702,7 @@ tuple "list"
 
 \end_inset
 
-Equation 
+ equation 
 \begin_inset CommandInset ref
 LatexCommand eqref
 reference "eq:ME_Value"
@@ -719,6 +719,13 @@ tuple "list"
 \end_layout
 
 \begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.251\left(1+cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)\label{eq:ME_Value-1}
+\end{eqnarray}
+
+\end_inset
+
 To account for the finite detector signals detector incident cone angles,
  the expectation value for 
 \begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
@@ -728,12 +735,11 @@ To account for the finite detector signals detector incident cone angles,
 \begin_inset Formula $F\left(\theta\right)=0.988$
 \end_inset
 
- for the detectors used in Freedman's 1972 experiement.
- 
+ for the detectors used in Freedman's 1972 experiment where 
 \begin_inset Formula $\theta$
 \end_inset
 
- represents the half-angle of the photon detection cone that defines the detector solid angles so that the the expectation value for the product of the detector input signals is given by:
+ represents the half-angle of the photon detection cone that defines the detector solid angles so that the the expectation value for the hermitian product of the detector input signals is given by:
 \begin_inset Formula 
 \begin{eqnarray}
 E_{det}\left(\phi_{1},\phi_{2}\right) & = & 0.251\left(1+0.988\times cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)\\
@@ -746,10 +752,11 @@ E_{det}\left(\phi_{1},\phi_{2}\right) & = & 0.251\left(1+0.988\times cos\left(2\
 \end_layout
 
 \begin_layout Standard
-The expectation value with both polarizers is given by:
+The expectation value at the detectors with both polarizers is therefore:
 \begin_inset Formula 
 \begin{eqnarray}
-E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle 
+E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & 0.251+0.248\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)
 \end{eqnarray}
 
 \end_inset
@@ -762,7 +769,9 @@ The expectation value with one polarizer removed is given by:
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle \pi_{1}\otimes I_{1}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)F\left(\theta\right)\\
-\left\langle \pi_{2}\otimes I_{2}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)F\left(\theta\right)
+ & = & 0.494\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
+\left\langle \pi_{2}\otimes I_{2}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)F\left(\theta\right)\\
+ & = & 0.494\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)
 \end{eqnarray}
 
 \end_inset
