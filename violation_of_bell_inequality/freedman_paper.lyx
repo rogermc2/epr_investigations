@@ -690,6 +690,75 @@ where:
 \end_layout
 
 \begin_layout Standard
+The measured polarizer efficiencies are 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "Table I (page 53)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\varepsilon^{1}_{M}=0.97\pm0.01$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varepsilon^{1}_{m}=0.038\pm0.004$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\varepsilon^{2}_{M}=0.96\pm0.01$
+\end_inset
+
+,
+ 
+\begin_inset Formula $\varepsilon^{2}_{m}=0.037\pm0.004$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Therefore:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)=0.504$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)=0.466$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)=0.4985$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)=0.4615$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 The following expectation value is derived in Appendix 
 \begin_inset CommandInset ref
 LatexCommand ref
@@ -769,9 +838,11 @@ The expectation value with one polarizer removed is given by:
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle \pi_{1}\otimes I_{1}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)F\left(\theta\right)\\
- & = & 0.494\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
+ & = & 0.988\times\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
+ & = & 0.498\\
 \left\langle \pi_{2}\otimes I_{2}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)F\left(\theta\right)\\
- & = & 0.494\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)
+ & = & 0.988\times\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\\
+ & = & 0.493
 \end{eqnarray}
 
 \end_inset
