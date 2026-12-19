@@ -569,11 +569,7 @@ where:
 \end{bmatrix}_{i}$
 \end_inset
 
-repre
-\end_layout
-
-\begin_layout Standard
-sents the linear horizontal polarization state 
+represents the linear horizontal polarization state 
 \begin_inset Formula $\begin{bmatrix}H\\
 0
 \end{bmatrix}_{i}$
@@ -709,11 +705,13 @@ The operator
  about the z-axis:
 \begin_inset Formula 
 \begin{eqnarray}
-\pi_{i}\left(\phi_{i}\right) & = & \begin{array}{cc}
-\\\\\end{array}\begin{bmatrix}\varepsilon^{i}_{M} & 0\\
+\pi_{i}\left(\phi_{i}\right) & = & \begin{bmatrix}cos\left(\phi_{i}\right) & -sin\left(\phi_{i}\right)\\
+sin\left(\phi_{i}\right) & cos\left(\phi_{i}\right)
+\end{bmatrix}\begin{bmatrix}\varepsilon^{i}_{M} & 0\\
 0 & \varepsilon^{i}_{m}
-\end{bmatrix}\begin{array}{cc}
-\\\\\end{array}\\
+\end{bmatrix}\begin{bmatrix}cos\left(\phi_{i}\right) & sin\left(\phi_{i}\right)\\
+-sin\left(\phi_{i}\right) & cos\left(\phi_{i}\right)
+\end{bmatrix}\\
  & = & \begin{bmatrix}\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{i}\right)\\
 \frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{i}\right) & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)-\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{i}\right)
 \end{bmatrix}
@@ -794,7 +792,7 @@ Therefore:
 \end_layout
 
 \begin_layout Standard
-The following expectation value is derived in Appendix 
+The following expectation values is derived in Appendix 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "sec:Calculation-Of-Prediction"
@@ -826,6 +824,27 @@ tuple "list"
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.251\left(1+cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)\label{eq:ME_Value-1}
+\end{eqnarray}
+
+\end_inset
+
+With one polarizer removed:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \pi_{1}\otimes I_{2}\right\rangle _{\Lambda} & = & 0.504\\
+\left\langle I_{1}\otimes\pi_{2}\right\rangle _{\Lambda} & = & 0.499
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+With both polarizers removed:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\right|I_{4}\left|\gamma_{1}\gamma_{2}\right\rangle _{\varLambda} & = & 1
 \end{eqnarray}
 
 \end_inset
@@ -865,18 +884,37 @@ E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\
 
 \end_inset
 
+which is somewhat different to 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (IV.1)"
+key "Freedman1972"
+literal "false"
 
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+\frac{R\left(\phi\right)}{R_{0}} & = & 0.251+0.213\,cos\left(2\phi\right)
+\end{eqnarray}
+
+\end_inset
+
+ where 
+\begin_inset Formula $\phi=\phi_{1}-\phi_{2}$
+\end_inset
+
+ is the angle between the polarizer axes..
 \end_layout
 
 \begin_layout Standard
-The expectation value with one polarizer removed is given by:
+The expectation values with one polarizer removed are:
 \begin_inset Formula 
 \begin{eqnarray}
-\left\langle \pi_{1}\otimes I_{1}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)F\left(\theta\right)\\
- & = & 0.988\times\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
+F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.988\times\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
  & = & 0.498\\
-\left\langle \pi_{2}\otimes I_{2}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)F\left(\theta\right)\\
- & = & 0.988\times\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\\
+F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{2}\left(\phi_{1}\right)\otimes I_{1}\right|\gamma_{1}\gamma_{2}\right\rangle {}_{\Lambda} & = & 0.988\times\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\\
  & = & 0.493
 \end{eqnarray}
 
@@ -889,7 +927,7 @@ The expectation value with one polarizer removed is given by:
 The expectation value with both polarizers removed is given by:
 \begin_inset Formula 
 \begin{eqnarray}
-\left\langle I_{4}\right\rangle _{\Lambda} & = & 1
+\left\langle \gamma_{1}\gamma_{2}\left|I_{1}\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 1
 \end{eqnarray}
 
 \end_inset
@@ -5366,7 +5404,7 @@ where:
 \end_layout
 
 \begin_layout Section
-Calculation Of Predicted Coincidence
+Calculation Of Predicted Coincidence Rates
 \begin_inset CommandInset label
 LatexCommand label
 name "sec:Calculation-Of-Prediction"
@@ -5543,6 +5581,121 @@ C_{1}C_{2}-B_{1}B_{2}
 \end{bmatrix}\\
  & = & \frac{1}{2}\left(A_{1}A_{2}-C_{1}C_{2}-\left(C_{1}C_{2}-B_{1}B_{2}\right)\right)\\
  & = & \frac{1}{2}A_{1}A_{2}-C_{1}C_{2}+\frac{1}{2}B_{1}B_{2}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+One Polarizer Removed
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+I_{1} & = & \begin{bmatrix}1 & 0\\
+0 & 1
+\end{bmatrix}\\
+I_{2} & = & \begin{bmatrix}1 & 0\\
+0 & 1
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The transmission probability for both photons with polarizer 2 removed is given by:
+\begin_inset Formula 
+\begin{eqnarray}
+P_{1} & = & \left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\otimes I_{2}\left|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & \frac{1}{2}\begin{bmatrix}1 & 0 & 0 & -1\end{bmatrix}\begin{bmatrix}A_{1} & 0 & C_{1} & 0\\
+0 & A_{1} & 0 & C_{1}\\
+C_{1} & 0 & B_{1} & 0\\
+0 & C_{1} & 0 & B_{1}
+\end{bmatrix}\begin{bmatrix}1\\
+0\\
+0\\
+-1
+\end{bmatrix}\\
+ & = & \frac{1}{2}\begin{bmatrix}1 & 0 & 0 & -1\end{bmatrix}\begin{bmatrix}A_{1}\\
+-C_{1}\\
+C_{1}\\
+-B_{1}
+\end{bmatrix}\\
+ & = & \frac{1}{2}\left(A_{1}+B_{1}\right)\\
+ & = & \frac{1}{2}\left(\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)+\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)+\frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)-\frac{1}{2}\left(\varepsilon^{i}_{M}-\varepsilon^{i}_{m}\right)cos\left(2\phi_{i}\right)\right)\\
+ & = & \frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \pi_{1}\otimes I_{2}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{i}_{M}+\varepsilon^{i}_{m}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Similarly:
+\begin_inset Formula 
+\begin{eqnarray}
+P_{2} & = & \left\langle \gamma_{1}\gamma_{2}\right|I_{1}\otimes\pi_{2}\left|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\\
+\left\langle \pi_{2}\otimes I_{2}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Both Polarizers Removed
+\end_layout
+
+\begin_layout Standard
+If both polarizers are removed the composite operator is:
+\begin_inset Formula 
+\begin{eqnarray}
+I_{4} & = & I_{1}\otimes I_{2}\\
+ & = & \begin{bmatrix}1 & 0\\
+0 & 1
+\end{bmatrix}\otimes\begin{bmatrix}1 & 0\\
+0 & 1
+\end{bmatrix}\\
+ & = & \begin{bmatrix}1 & 0 & 0 & 0\\
+0 & 1 & 0 & 0\\
+0 & 0 & 1 & 0\\
+0 & 0 & 0 & 1
+\end{bmatrix}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore:
+\begin_inset Formula 
+\begin{eqnarray}
+P_{0} & = & \left\langle \gamma_{1}\gamma_{2}\right|I_{4}\left|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & \left\langle \gamma_{1}\gamma_{2}|\gamma_{1}\gamma_{2}\right\rangle \\
+\left\langle I_{4}\right\rangle _{\Lambda} & = & 1
 \end{eqnarray}
 
 \end_inset
@@ -5832,6 +5985,31 @@ status open
 \begin_layout Plain Layout
 
 \end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \pi_{1}\otimes I_{2}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
+ & = & 0.504\\
+\left\langle I_{1}\otimes\pi_{2}\right\rangle _{\Lambda} & = & \frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\\
+ & = & 0.499
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\right|I_{4}\left|\gamma_{1}\gamma_{2}\right\rangle _{\varLambda} & = & 1
+\end{eqnarray}
 
 \end_inset
 
