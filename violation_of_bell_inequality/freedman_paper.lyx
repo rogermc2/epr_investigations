@@ -5457,9 +5457,6 @@ Components Of The Coincidence Matrix Element
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
 \begin_inset Formula 
 \begin{eqnarray}
 A_{1}A_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)+\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)cos\left(2\phi_{1}\right)\right)\left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)+\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)cos\left(2\phi_{2}\right)\right)\\
@@ -5498,9 +5495,6 @@ B_{1}B_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\
 \end_inset
 
 
-\end_layout
-
-\begin_layout Standard
 \begin_inset Formula 
 \begin{eqnarray}
 C_{1}C_{2} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)
@@ -5571,13 +5565,6 @@ Therefore:
 \end_layout
 
 \begin_layout Standard
-\begin_inset Formula $\frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)=0.466$
-\end_inset
-
-,
-\end_layout
-
-\begin_layout Standard
 \begin_inset Formula $\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)=0.4985$
 \end_inset
 
@@ -5595,7 +5582,7 @@ A_{1}A_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\
  & = & \left(0.4985+0.4615\,cos\left(2\phi_{2}\right)\right)\left(0.504+0.466\,cos\left(2\phi_{1}\right)\right)\\
  & = & 0.4985\times0.504+0.4985\times0.466\,cos\left(2\phi_{1}\right)+0.504\times0.4615\,cos\left(2\phi_{2}\right)\\
  &  & +0.4615\,cos\left(2\phi_{2}\right)\times0.466\,cos\left(2\phi_{1}\right)\\
- & = & 0.2512+0.2323\,cos\left(2\phi_{1}\right)+0.2326\,cos\left(2\phi_{2}\right)+0.2151\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
+ & = & 0.251244+0.232301\,cos\left(2\phi_{1}\right)+0.232596\,cos\left(2\phi_{2}\right)+0.215059\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
 \end{eqnarray}
 
 \end_inset
@@ -5604,17 +5591,23 @@ A_{1}A_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\
 \begin_inset Formula 
 \begin{eqnarray}
 \frac{1}{2}A_{1}A_{2} & = & \frac{1}{2}\left(0.2512+0.2323\,cos\left(2\phi_{1}\right)+0.2326\,cos\left(2\phi_{2}\right)+0.2151\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\right)\\
- & = & 0.1256+0.1162\,cos\left(2\phi_{1}\right)+0.1163\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
+ & = & 0.125622+0.116151\,cos\left(2\phi_{1}\right)+0.116298\,cos\left(2\phi_{2}\right)+0.107530\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\\
+ & \approx & 0.1256+0.1162\,cos\left(2\phi_{1}\right)+0.1163\,cos\left(2\phi_{2}\right)+0.1075\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
 \end{eqnarray}
 
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+which agrees with Mathematica.
 \begin_inset Formula 
 \begin{eqnarray}
 C_{1}C_{2} & = & \frac{1}{2}\left(\varepsilon^{1}_{M}-\varepsilon^{1}_{m}\right)sin\left(2\phi_{1}\right)\frac{1}{2}\left(\varepsilon^{2}_{M}-\varepsilon^{2}_{m}\right)sin\left(2\phi_{2}\right)\\
  & = & 0.466\times0.4615\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
- & = & 0.2151\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)
+ & = & 0.215059\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
+ & \approx & 0.2151\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)
 \end{eqnarray}
 
 \end_inset
@@ -5630,16 +5623,17 @@ B_{1}B_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\
  & = & \left(0.4985-0.4615\,cos\left(2\phi_{2}\right)\right)\left(0.504-0.466\,cos\left(2\phi_{1}\right)\right)\\
  & = & 0.4985\times0.504-0.4985\times0.466\,cos\left(2\phi_{1}\right)-0.504\times0.4615\,cos\left(2\phi_{2}\right)\\
  &  & +0.4615\,cos\left(2\phi_{2}\right)\times0.466\,cos\left(2\phi_{1}\right)\\
- & = & 0.2512-0.2323\,cos\left(2\phi_{1}\right)-0.2326\,cos\left(2\phi_{2}\right)+2151\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
+ & = & 0.251244-0.232301\,cos\left(2\phi_{1}\right)-0.232596\,cos\left(2\phi_{2}\right)+215059\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)
 \end{eqnarray}
 
 \end_inset
 
 
 \begin_inset Formula 
-\begin{eqnarray*}
-\frac{1}{2}B_{1}B_{2} & = & 0.1256-0.1162\,cos\left(2\phi_{1}\right)-0.1163\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)
-\end{eqnarray*}
+\begin{eqnarray}
+\frac{1}{2}B_{1}B_{2} & = & 0.125622-0.116151\,cos\left(2\phi_{1}\right)-0.116298\,cos\left(2\phi_{2}\right)+0.10753\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
+ & \approx & 0.1256-0.1162\,cos\left(2\phi_{1}\right)-0.1163\,cos\left(2\phi_{2}\right)+0.1075\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)
+\end{eqnarray}
 
 \end_inset
 
