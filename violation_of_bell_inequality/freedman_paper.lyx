@@ -5631,7 +5631,7 @@ B_{1}B_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\
 
 \begin_inset Formula 
 \begin{eqnarray}
-\frac{1}{2}B_{1}B_{2} & = & 0.125622-0.116151\,cos\left(2\phi_{1}\right)-0.116298\,cos\left(2\phi_{2}\right)+0.10753\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
+\frac{1}{2}B_{1}B_{2} & = & 0.125622-0.116151\,cos\left(2\phi_{1}\right)-0.116298\,cos\left(2\phi_{2}\right)+0.107530\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
  & \approx & 0.1256-0.1162\,cos\left(2\phi_{1}\right)-0.1163\,cos\left(2\phi_{2}\right)+0.1075\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)
 \end{eqnarray}
 
@@ -5641,15 +5641,22 @@ B_{1}B_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\
 \end_layout
 
 \begin_layout Standard
+which agrees with Mathematica.
+\end_layout
+
+\begin_layout Standard
 \begin_inset Formula 
 \begin{eqnarray}
  &  & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
  & = & \frac{1}{2}A_{1}A_{2}-C_{1}C_{2}+\frac{1}{2}B_{1}B_{2}\\
- & = & 0.1256+0.1162\,cos\left(2\phi_{1}\right)+0.1163\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\\
- &  & -0.2151\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
- &  & +0.1256-0.1162\,cos\left(2\phi_{1}\right)-0.1163\,cos\left(2\phi_{2}\right)+0.1076\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
- & = & 0.2512+0.2512\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-0.2151\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
-\\
+ & = & 0.125622+0.116151\,cos\left(2\phi_{1}\right)+0.116298\,cos\left(2\phi_{2}\right)+0.107530\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)\\
+ &  & -0.215059\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
+ &  & +0.125622-0.116151\,cos\left(2\phi_{1}\right)-0.116298\,cos\left(2\phi_{2}\right)+0.107530\,cos\left(2\phi_{2}\right)cos\left(2\phi_{1}\right)\\
+ & = & 0.251244+0.215059\,cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-0.215059\,sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\\
+ & = & 0.251244+0.215059\,\left(cos\left(2\phi_{1}\right)cos\left(2\phi_{2}\right)-sin\left(2\phi_{1}\right)sin\left(2\phi_{2}\right)\right)\\
+ & = & 0.251244+0.215059\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\\
+ & \approx & 0.251+0.215\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\\
+ & = & 0.251\left(1+cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)
 \end{eqnarray}
 
 \end_inset
@@ -5658,8 +5665,11 @@ B_{1}B_{2} & = & \left(\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\
 \end_layout
 
 \begin_layout Standard
-Therefore,
- after removing uncertainty in the last decimal place:
+which agrees with Mathematica.
+\end_layout
+
+\begin_layout Standard
+Therefore:
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.251\left(1+cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)\label{eq:ME_Value}
