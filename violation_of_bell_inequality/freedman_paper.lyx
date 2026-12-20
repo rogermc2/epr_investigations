@@ -1290,7 +1290,7 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-The expectation values with one polarizer removed are:
+The expectation values for one polarizer removed are:
 \begin_inset Formula 
 \begin{eqnarray}
 F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.988\times\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
@@ -1305,7 +1305,7 @@ F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{2}\left(\phi_{1}
 \end_layout
 
 \begin_layout Standard
-The expectation value with both polarizers removed is given by:
+The expectation value with both polarizers removed is:
 \begin_inset Formula 
 \begin{eqnarray}
 \left\langle \gamma_{1}\gamma_{2}\left|I_{1}\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 1
@@ -1317,7 +1317,7 @@ The expectation value with both polarizers removed is given by:
 \end_layout
 
 \begin_layout Standard
-Detection can be described as another stochastic process.
+Detection can be described as astochastic process.
 \end_layout
 
 \begin_layout Standard
@@ -1457,8 +1457,7 @@ Define the joint detection of photon pair
 \end_layout
 
 \begin_layout Standard
-Initially,
- assume that the coincidence circuitry correctly identifies detections belonging to the same photon pair.
+Assuming that the coincidence circuitry correctly identifies detections belonging to the same photon pair.
 \end_layout
 
 \begin_layout Standard
@@ -1466,7 +1465,7 @@ The accumulated coincidence count
 \begin_inset Formula $N_{12}$
 \end_inset
 
- is therefore:
+ is:
 \begin_inset Formula 
 \begin{eqnarray}
 N_{12} & = & \sum^{N}_{k=1}C_{k}\label{eq:NeqSumCk}
@@ -1499,7 +1498,7 @@ E\left(N_{12}\right) & = & E\left(\sum^{N}_{k=1}C_{k}\right)\\
 \end_layout
 
 \begin_layout Standard
-For identically prepared photon pairs this is:
+For identical photon pairs this is:
 \begin_inset Formula 
 \begin{eqnarray}
 E\left(N_{12}\right) & = & NE\left(C_{k}\right)\\
