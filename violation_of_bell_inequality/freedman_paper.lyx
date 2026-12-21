@@ -1450,11 +1450,11 @@ Coincidence Counting
 \end_layout
 
 \begin_layout Standard
-The counting mechanism effectively acts as an integrator of coincidence incidents.
-\end_layout
+With the occurence of individual detector output pulses defined for the 
+\begin_inset Formula $k$
+\end_inset
 
-\begin_layout Standard
-With occurence of detector output pulses defined by 
+-th photon pair of an experimentail sequence by 
 \begin_inset Formula 
 \begin{eqnarray}
 D_{ik} & = & \begin{cases}
@@ -1465,7 +1465,11 @@ D_{ik} & = & \begin{cases}
 
 \end_inset
 
+where 
+\begin_inset Formula $i\in\left\{ 1,2\right\} $
+\end_inset
 
+ identifies either of two detectors.
 \end_layout
 
 \begin_layout Standard
@@ -1496,7 +1500,11 @@ The accumulated coincidence count
 \begin_inset Formula $N_{12}$
 \end_inset
 
- is:
+ for a sequence of 
+\begin_inset Formula $N$
+\end_inset
+
+ photon pairs is:
 \begin_inset Formula 
 \begin{eqnarray}
 N_{12} & = & \sum^{N}_{k=1}C_{k}\label{eq:NeqSumCk}
@@ -1508,14 +1516,10 @@ N_{12} & = & \sum^{N}_{k=1}C_{k}\label{eq:NeqSumCk}
 \end_layout
 
 \begin_layout Standard
-with the statistical sample mean of 
-\begin_inset Formula $N_{12}$
-\end_inset
-
- given by:
+with the statistical expected value being given by:
 \begin_inset Formula 
 \begin{eqnarray}
-\overline{N_{12}} & = & \frac{1}{N}\sum^{N}_{k=1}C_{k}
+E\left(N_{12}\right) & = & \frac{1}{N}\sum^{N}_{k=1}C_{k}
 \end{eqnarray}
 
 \end_inset
@@ -1582,14 +1586,18 @@ where
 \end_layout
 
 \begin_layout Standard
+
+\strikeout on
 Define the expected value of the coincidence rate 
 \begin_inset Formula $R\left(\phi\right)$
 \end_inset
 
  as:
+\strikeout default
+
 \begin_inset Formula 
 \begin{eqnarray}
-E\left(R\left(\phi\right)\right) & = & \frac{N_{12}\left(T\right)}{T}\\
+ER\left(\phi\right) & = & \frac{N_{12}\left(T\right)}{T}\\
  & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
 \end{eqnarray}
 
