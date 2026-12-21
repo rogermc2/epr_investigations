@@ -1528,11 +1528,19 @@ E\left(N_{12}\right) & = & \frac{1}{N}\sum^{N}_{k=1}C_{k}
 \end_layout
 
 \begin_layout Standard
-This is a linear equation whereas the quantum-mechanical expectation value 
-\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
+This is the eexpectation value of a linear equation whereas the quantum-mechanical expectation value 
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\Psi\right\rangle $
 \end_inset
 
- is a non-linear cosine function.
+ is the eexpectation value of a non-linear cosine function dependent on parameters 
+\begin_inset Formula $\phi_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\phi_{2}$
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Standard
