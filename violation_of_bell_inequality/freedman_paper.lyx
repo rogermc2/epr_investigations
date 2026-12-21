@@ -1096,6 +1096,10 @@ sin\left(\phi_{i}\right) & cos\left(\phi_{i}\right)
 \end_layout
 
 \begin_layout Standard
+THIS SHOULD BE IN SECTION 3.3 Adaption Of Theoretical Analysis To Experimental Parameters
+\end_layout
+
+\begin_layout Standard
 The measured polarizer efficiencies are 
 \begin_inset CommandInset citation
 LatexCommand cite
@@ -1165,7 +1169,7 @@ Therefore:
 \end_layout
 
 \begin_layout Standard
-The following expectation values is derived in Appendix 
+The following expectation values are derived in Appendix 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "sec:Calculation-Of-Prediction"
@@ -1230,93 +1234,6 @@ Detector Theory
 \end_layout
 
 \begin_layout Standard
-To account for the finite detector incident ray cone angles,
- the expectation value for 
-\begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
-\end_inset
-
- is multiplied by a factor 
-\begin_inset Formula $F\left(\theta\right)=0.988$
-\end_inset
-
- for the detectors used in Freedman's 1972 experiment where 
-\begin_inset Formula $\theta$
-\end_inset
-
- represents the half-angle of the photon detection cone that defines the detector solid angles so that the the expectation value for the hermitian product of the detector input signals is given by:
-\begin_inset Formula 
-\begin{eqnarray}
-E_{det}\left(\phi_{1},\phi_{2}\right) & = & 0.251\left(1+0.988\times cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)\\
- & = & 0.251+0.248\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The expectation value at the detectors with both polarizers is therefore:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
- & = & 0.251+0.248\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)
-\end{eqnarray}
-
-\end_inset
-
-which is somewhat different to 
-\begin_inset CommandInset citation
-LatexCommand cite
-after "equation (IV.1)"
-key "Freedman1972"
-literal "false"
-
-\end_inset
-
-:
-\begin_inset Formula 
-\begin{eqnarray}
-\frac{R\left(\phi\right)}{R_{0}} & = & 0.251+0.213\,cos\left(2\phi\right)
-\end{eqnarray}
-
-\end_inset
-
- where 
-\begin_inset Formula $\phi=\phi_{1}-\phi_{2}$
-\end_inset
-
- is the angle between the polarizer axes..
-\end_layout
-
-\begin_layout Standard
-The expectation values for one polarizer removed are:
-\begin_inset Formula 
-\begin{eqnarray}
-F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.988\times\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
- & = & 0.498\\
-F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{2}\left(\phi_{1}\right)\otimes I_{1}\right|\gamma_{1}\gamma_{2}\right\rangle {}_{\Lambda} & = & 0.988\times\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\\
- & = & 0.493
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The expectation value with both polarizers removed is:
-\begin_inset Formula 
-\begin{eqnarray}
-\left\langle \gamma_{1}\gamma_{2}\left|I_{1}\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 1
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
 Detection can be described as astochastic process.
 \end_layout
 
@@ -1333,7 +1250,7 @@ Define a random variable
 \begin_inset Formula $k$
 \end_inset
 
-:
+ of a ray of individually identifiable photon pairs:
 \begin_inset Formula 
 \begin{eqnarray}
 D_{ik} & = & \begin{cases}
@@ -1423,12 +1340,104 @@ tuple "list"
 
 ,
  the expected value for the detection of both photons of a pair is:
+ ??????
 \end_layout
 
 \begin_layout Standard
 \begin_inset Formula 
 \begin{eqnarray}
 E\left(D_{1}D_{2}\right) & = & \eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:eDD-1}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+THIS SHOULD BE IN SECTION 3.3 Adaption Of Theoretical Analysis To Experimental Parameters
+\end_layout
+
+\begin_layout Standard
+To account for the finite detector incident ray cone angles,
+ the expectation value for 
+\begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
+\end_inset
+
+ is multiplied by a factor 
+\begin_inset Formula $F\left(\theta\right)=0.988$
+\end_inset
+
+ for the detectors used in Freedman's 1972 experiment where 
+\begin_inset Formula $\theta$
+\end_inset
+
+ represents the half-angle of the photon detection cone that defines the detector solid angles so that the the expectation value for the hermitian product of the detector input signals is given by:
+\begin_inset Formula 
+\begin{eqnarray}
+E_{det}\left(\phi_{1},\phi_{2}\right) & = & 0.251\left(1+0.988\times cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)\\
+ & = & 0.251+0.248\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The expectation value at the detectors with both polarizers is therefore:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
+ & = & 0.251+0.248\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)
+\end{eqnarray}
+
+\end_inset
+
+which is somewhat different to 
+\begin_inset CommandInset citation
+LatexCommand cite
+after "equation (IV.1)"
+key "Freedman1972"
+literal "false"
+
+\end_inset
+
+:
+\begin_inset Formula 
+\begin{eqnarray}
+\frac{R\left(\phi\right)}{R_{0}} & = & 0.251+0.213\,cos\left(2\phi\right)
+\end{eqnarray}
+
+\end_inset
+
+ where 
+\begin_inset Formula $\phi=\phi_{1}-\phi_{2}$
+\end_inset
+
+ is the angle between the polarizer axes..
+\end_layout
+
+\begin_layout Standard
+The expectation values for one polarizer removed are:
+\begin_inset Formula 
+\begin{eqnarray}
+F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.988\times\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
+ & = & 0.498\\
+F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{2}\left(\phi_{1}\right)\otimes I_{1}\right|\gamma_{1}\gamma_{2}\right\rangle {}_{\Lambda} & = & 0.988\times\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\\
+ & = & 0.493
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The expectation value with both polarizers removed is:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\left|I_{1}\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 1
 \end{eqnarray}
 
 \end_inset
@@ -1445,19 +1454,41 @@ The counting mechanism effectively acts as an integrator of coincidence incident
 \end_layout
 
 \begin_layout Standard
-Define the joint detection of photon pair 
-\begin_inset Formula $k$
+With occurence of detector output pulses defined by 
+\begin_inset Formula 
+\begin{eqnarray}
+D_{ik} & = & \begin{cases}
+1 & pulse\,generated\\
+0 & no\,pulse\,generated
+\end{cases}
+\end{eqnarray}
+
 \end_inset
 
- as 
-\begin_inset Formula $C_{k}=D_{1k}D_{2k}\in\left\{ 0,1\right\} $
-\end_inset
 
-.
 \end_layout
 
 \begin_layout Standard
-Assuming that the coincidence circuitry correctly identifies detections belonging to the same photon pair.
+Define the output of the coincidence detector as 
+\begin_inset Formula 
+\begin{eqnarray}
+C_{k} & = & \left(D_{1k}\wedge D_{2k}\right)\in\left\{ 0,1\right\} 
+\end{eqnarray}
+
+\end_inset
+
+That is:
+\begin_inset Formula 
+\begin{eqnarray}
+C_{k} & = & \begin{cases}
+1 & if\,D_{1k}=1\,and\,D_{2k}=1\\
+0 & otherwise
+\end{cases}
+\end{eqnarray}
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -1477,19 +1508,14 @@ N_{12} & = & \sum^{N}_{k=1}C_{k}\label{eq:NeqSumCk}
 \end_layout
 
 \begin_layout Standard
-with the statistical expectation value 
-\begin_inset Formula $E\left(N_{12}\right)$
-\end_inset
-
- of 
+with the statistical sample mean of 
 \begin_inset Formula $N_{12}$
 \end_inset
 
  given by:
 \begin_inset Formula 
 \begin{eqnarray}
-E\left(N_{12}\right) & = & E\left(\sum^{N}_{k=1}C_{k}\right)\\
- & = & \sum^{N}_{k=1}E\left(C_{k}\right)
+\overline{N_{12}} & = & \frac{1}{N}\sum^{N}_{k=1}C_{k}
 \end{eqnarray}
 
 \end_inset
@@ -1498,20 +1524,17 @@ E\left(N_{12}\right) & = & E\left(\sum^{N}_{k=1}C_{k}\right)\\
 \end_layout
 
 \begin_layout Standard
-For identical photon pairs this is:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(N_{12}\right) & = & NE\left(C_{k}\right)\\
- & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
-\end{eqnarray}
-
+This is a linear equation whereas the quantum-mechanical expectation value 
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
 \end_inset
 
-
+ is a non-linear cosine function.
 \end_layout
 
 \begin_layout Standard
-This fundamental equation explicitly establishes the proportionality between the expected coincidence count 
+T
+\strikeout on
+his fundamental equation explicitly establishes the proportionality between the expected coincidence count 
 \begin_inset Formula $E\left(N_{12}\right)$
 \end_inset
 
@@ -1519,6 +1542,8 @@ This fundamental equation explicitly establishes the proportionality between the
 \begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
 \end_inset
 
+
+\strikeout default
 .
 \end_layout
 
@@ -1540,7 +1565,7 @@ Define the mean production rate
  of relevant photon pairs as:
 \begin_inset Formula 
 \begin{eqnarray}
-\lambda & = & \frac{E\left(N\left(T\right)\right)}{T}
+\lambda & = & \frac{\overline{N\left(T\right)}}{T}
 \end{eqnarray}
 
 \end_inset
@@ -1553,20 +1578,7 @@ where
 \begin_inset Formula $T$
 \end_inset
 
- is the duration of the measurement.
-\end_layout
-
-\begin_layout Standard
-For a stationary source and stable transmission and detection probabilities:
- 
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(N_{12}\left(T\right)\right) & = & \lambda T\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
-\end{eqnarray}
-
-\end_inset
-
-
+ is the duration of a sequence of measurements.
 \end_layout
 
 \begin_layout Standard
