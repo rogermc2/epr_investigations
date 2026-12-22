@@ -1096,59 +1096,19 @@ sin\left(\phi_{i}\right) & cos\left(\phi_{i}\right)
 \end_layout
 
 \begin_layout Standard
-The following expectation values derived in Appendix 
-\begin_inset CommandInset ref
-LatexCommand ref
-reference "sec:Calculation-Of-Prediction"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-tuple "list"
-
-\end_inset
-
- equation 
-\begin_inset CommandInset ref
-LatexCommand eqref
-reference "eq:ME_Value"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-tuple "list"
-
-\end_inset
-
- represent the expectation value for the product of the polarizer output signals.
- 
-\end_layout
-
-\begin_layout Standard
+The expectation values for the polarizer outputs are given by:
 \begin_inset Formula 
 \begin{eqnarray}
-\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.251\left(1+cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)\label{eq:ME_Value-1-1}
+E\left(\pi_{1}\left(\phi_{1}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{1}\right\rangle \\
+E\left(\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} &  & \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\right\rangle 
 \end{eqnarray}
 
 \end_inset
 
-With one polarizer removed:
+The expectation value for the hermitian product polarizer outputs is given by:
 \begin_inset Formula 
 \begin{eqnarray}
-\left\langle \pi_{1}\otimes I_{2}\right\rangle _{\Lambda} & = & 0.504\\
-\left\langle I_{1}\otimes\pi_{2}\right\rangle _{\Lambda} & = & 0.499
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-With both polarizers removed:
-\begin_inset Formula 
-\begin{eqnarray}
-\left\langle \gamma_{1}\gamma_{2}\right|I_{4}\left|\gamma_{1}\gamma_{2}\right\rangle _{\varLambda} & = & 1
+E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\left(\phi_{1}\otimes\pi_{2}\left(\phi_{2}\right)\right)\left|\gamma_{1}\gamma_{2}\right\rangle 
 \end{eqnarray}
 
 \end_inset
