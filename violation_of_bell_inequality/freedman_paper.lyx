@@ -1095,6 +1095,67 @@ sin\left(\phi_{i}\right) & cos\left(\phi_{i}\right)
 
 \end_layout
 
+\begin_layout Standard
+The following expectation values derived in Appendix 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:Calculation-Of-Prediction"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ equation 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:ME_Value"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ represent the expectation value for the product of the polarizer output signals.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.251\left(1+cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)\label{eq:ME_Value-1-1}
+\end{eqnarray}
+
+\end_inset
+
+With one polarizer removed:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \pi_{1}\otimes I_{2}\right\rangle _{\Lambda} & = & 0.504\\
+\left\langle I_{1}\otimes\pi_{2}\right\rangle _{\Lambda} & = & 0.499
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+With both polarizers removed:
+\begin_inset Formula 
+\begin{eqnarray}
+\left\langle \gamma_{1}\gamma_{2}\right|I_{4}\left|\gamma_{1}\gamma_{2}\right\rangle _{\varLambda} & = & 1
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
 \begin_layout Subsubsection
 Detector Theory
 \end_layout
@@ -1288,7 +1349,7 @@ E\left(N_{12}\left(\phi_{1},\phi_{2}\right)\right) & = & \frac{1}{N}\sum^{N}_{k=
 \end_layout
 
 \begin_layout Standard
-This is the eexpectation value of a linear equation whereas the quantum-mechanical expectation value 
+This is the expectation value of a linear equation whereas the quantum-mechanical expectation value 
 \begin_inset Formula $\left\langle \Psi\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\Psi\right\rangle $
 \end_inset
 
@@ -1365,7 +1426,7 @@ Define the expected value of the coincidence rate
 
 \begin_inset Formula 
 \begin{eqnarray}
-ER\left(\phi_{1},\phi_{2}\right) & = & \frac{N_{12}\left(\phi_{1},\phi_{2},T\right)}{T}\\
+E\left(R\left(\phi_{1},\phi_{2}\right)\right) & = & \frac{N_{12}\left(\phi_{1},\phi_{2},T\right)}{T}\\
  & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
 \end{eqnarray}
 
