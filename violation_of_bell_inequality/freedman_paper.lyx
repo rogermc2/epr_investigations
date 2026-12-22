@@ -1095,8 +1095,287 @@ sin\left(\phi_{i}\right) & cos\left(\phi_{i}\right)
 
 \end_layout
 
+\begin_layout Subsubsection
+Detector Theory
+\end_layout
+
 \begin_layout Standard
-THIS SHOULD BE IN SECTION 3.3 Adaption Of Theoretical Analysis To Experimental Parameters
+Detection can be described as a stochastic process.
+\end_layout
+
+\begin_layout Standard
+Define a random variable 
+\begin_inset Formula $D_{ki}$
+\end_inset
+
+ that represents the output of detector 
+\begin_inset Formula $i$
+\end_inset
+
+ in response to the 
+\begin_inset Formula $k$
+\end_inset
+
+-th photon 
+\begin_inset Formula $ki$
+\end_inset
+
+ of a ray of individually identifiable photon pairs:
+\begin_inset Formula 
+\begin{eqnarray}
+D_{ki}\left(\phi_{i}\right) & = & \begin{cases}
+1 & pulse\,generated\\
+0 & no\,pulse\,generated
+\end{cases}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The quantum efficiency 
+\begin_inset Formula $\eta_{i}$
+\end_inset
+
+ of detector 
+\begin_inset Formula $i$
+\end_inset
+
+ is given by:
+\begin_inset Formula 
+\begin{eqnarray}
+\eta_{i} & = & P\left(D_{ki}\left(\phi_{i}\right)=1|X_{ki}\left(\phi_{i}\right)=1\right)
+\end{eqnarray}
+
+\end_inset
+
+where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $X_{ki}\left(\phi_{i}\right)$
+\end_inset
+
+ represents the output photon of polarizer 
+\begin_inset Formula $i$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Neglecting dark counts:
+\begin_inset Formula 
+\begin{eqnarray}
+P\left(D_{ki}\left(\phi_{i}\right)=1|X_{ik}\left(\phi_{i}\right)=0\right) & = & 0\\
+\therefore E\left(D_{ki}\left(\phi_{i}\right)|X_{ik}\left(\phi_{i}\right)\right) & = & \eta_{i}X_{ik}\left(\phi_{i}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+By the law of total expectation:
+\begin_inset Formula 
+\begin{eqnarray}
+\therefore E\left(D_{ki}\left(\phi_{i}\right)\right) & = & E\left(E\left(D_{ki}|\left(\phi_{i}\right)X_{ki}\left(\phi_{i}\right)\right)\right)\\
+ & = & \eta_{i}E\left(X_{ki}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For two detectors,
+ assuming conditionally independent detection processes with constant efficiencies:
+\begin_inset Formula 
+\begin{eqnarray}
+kE\left(D_{k1}\left(\phi_{1}\right)D_{k2}\left(\phi_{2}\right)|X_{k1}\left(\phi_{1}\right),X_{k2}\left(\phi_{2}\right)\right) & = & \eta_{1}\eta_{2}X_{k1}\left(\phi_{1}\right),X_{k2}\left(\phi_{2}\right)\\
+E\left(D_{k1}\left(\phi_{1}\right)D_{k2}\left(\phi_{2}\right)\right) & = & \eta_{1}\eta_{2}E\left(X_{k1}\left(\phi_{1}\right),X_{k2}\left(\phi_{2}\right)\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Coincidence Counting
+\end_layout
+
+\begin_layout Standard
+With the occurence of individual detector output pulses defined for the 
+\begin_inset Formula $k$
+\end_inset
+
+-th photon pair of an experimentail sequence by 
+\begin_inset Formula 
+\begin{eqnarray}
+D_{ki}\left(\phi_{i}\right) & = & \begin{cases}
+1 & pulse\,generated\\
+0 & no\,pulse\,generated
+\end{cases}
+\end{eqnarray}
+
+\end_inset
+
+where 
+\begin_inset Formula $i\in\left\{ 1,2\right\} $
+\end_inset
+
+ identifies either of two detectors.
+\end_layout
+
+\begin_layout Standard
+Define the output of the coincidence detector as 
+\begin_inset Formula 
+\begin{eqnarray}
+C_{k}\left(\phi_{1},\phi_{2}\right) & = & \left(D_{k1}\left(\phi_{1}\right)\wedge D_{k2}\left(\phi_{2}\right)\right)\in\left\{ 0,1\right\} 
+\end{eqnarray}
+
+\end_inset
+
+That is:
+\begin_inset Formula 
+\begin{eqnarray}
+C_{k}\left(\phi_{1},\phi_{2}\right) & = & \begin{cases}
+1 & if\,D_{k1}\left(\phi_{1}\right)=1\,and\,D_{k2}\left(\phi_{2}\right)=1\\
+0 & otherwise
+\end{cases}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The accumulated coincidence count 
+\begin_inset Formula $N_{12}$
+\end_inset
+
+ for a sequence of 
+\begin_inset Formula $N$
+\end_inset
+
+ photon pairs is:
+\begin_inset Formula 
+\begin{eqnarray}
+N_{12}\left(\phi_{1},\phi_{2}\right) & = & \sum^{N}_{k=1}C_{k}\left(\phi_{1},\phi_{2}\right)\label{eq:NeqSumCk}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+with the statistical expected value being given by:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(N_{12}\left(\phi_{1},\phi_{2}\right)\right) & = & \frac{1}{N}\sum^{N}_{k=1}C_{k}\left(\phi_{1},\phi_{2}\right)
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This is the eexpectation value of a linear equation whereas the quantum-mechanical expectation value 
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\Psi\right\rangle $
+\end_inset
+
+ is the eexpectation value of a non-linear cosine function dependent on parameters 
+\begin_inset Formula $\phi_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $\phi_{2}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+T
+\strikeout on
+his fundamental equation explicitly establishes the proportionality between the expected coincidence count 
+\begin_inset Formula $E\left(N_{12}\right)$
+\end_inset
+
+ and the quantum-mechanical expectation value 
+\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
+\end_inset
+
+
+\strikeout default
+.
+\end_layout
+
+\begin_layout Standard
+Independence between successive photon pairs is not required for this derivation of the mean.
+ However,
+ it does become relevant when deriving the variance and convergence properties of the measured counts.
+\end_layout
+
+\begin_layout Standard
+Freedman's experiment employs a continuously operating source rather than a sequence of explicitly numbered photon-pair trials.
+\end_layout
+
+\begin_layout Standard
+Define the mean production rate 
+\begin_inset Formula $\lambda\left(\phi_{1},\phi_{2}\right)$
+\end_inset
+
+ of relevant photon pairs as:
+\begin_inset Formula 
+\begin{eqnarray}
+\lambda\left(\phi_{1},\phi_{2}\right) & = & \frac{\overline{N\left(\phi_{1},\phi_{2}T\right)}}{T}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where 
+\begin_inset Formula $T$
+\end_inset
+
+ is the duration of a sequence of measurements.
+\end_layout
+
+\begin_layout Standard
+
+\strikeout on
+Define the expected value of the coincidence rate 
+\begin_inset Formula $R\left(\phi\right)$
+\end_inset
+
+ as:
+\strikeout default
+
+\begin_inset Formula 
+\begin{eqnarray}
+ER\left(\phi_{1},\phi_{2}\right) & = & \frac{N_{12}\left(\phi_{1},\phi_{2},T\right)}{T}\\
+ & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Adaption Of Theoretical Analysis To Experimental Parameters
 \end_layout
 
 \begin_layout Standard
@@ -1229,308 +1508,10 @@ With both polarizers removed:
 
 \end_layout
 
-\begin_layout Subsubsection
-Detector Theory
-\end_layout
-
-\begin_layout Standard
-Detection can be described as astochastic process.
-\end_layout
-
-\begin_layout Standard
-Define a random variable 
-\begin_inset Formula $D_{ik}$
-\end_inset
-
- that represents the output of detector 
-\begin_inset Formula $i$
-\end_inset
-
- for photon 
-\begin_inset Formula $k$
-\end_inset
-
- of a ray of individually identifiable photon pairs:
-\begin_inset Formula 
-\begin{eqnarray}
-D_{ik} & = & \begin{cases}
-1 & pulse\,generated\\
-0 & no\,pulse\,generated
-\end{cases}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The quantum efficiency 
-\begin_inset Formula $\eta_{i}$
-\end_inset
-
- of detector 
-\begin_inset Formula $i$
-\end_inset
-
- is given by:
-\begin_inset Formula 
-\begin{eqnarray}
-\eta_{i} & = & P\left(D_{ik}=1|X_{ik}=1\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Neglecting dark counts:
-\begin_inset Formula 
-\begin{eqnarray}
-P\left(D_{ik}=1|X_{ik}=0\right) & = & 0\\
-\therefore E\left(D_{ik}|X_{ik}\right) & = & \eta_{i}X_{ik}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-By the law of total expectation:
-\begin_inset Formula 
-\begin{eqnarray}
-\therefore E\left(D_{ik}\right) & = & E\left(E\left(D_{ik}|X_{ik}\right)\right)\\
- & = & \eta_{i}E\left(X_{ik}\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-For two detectors,
- assuming conditionally independent detection processes with constant efficiencies:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(D_{1k}D_{2k}|X_{1k},X_{2k}\right) & = & \eta_{1}\eta_{2}X_{1k}X_{2k}\\
-E\left(D_{1k}D_{2k}\right) & = & \eta_{1}\eta_{2}E\left(X_{1k}X_{2k}\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-Therefore,
- using equation 
-\begin_inset CommandInset ref
-LatexCommand eqref
-reference "eq:exxeqme"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-tuple "list"
-
-\end_inset
-
-,
- the expected value for the detection of both photons of a pair is:
- ??????
-\end_layout
-
-\begin_layout Standard
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(D_{1}D_{2}\right) & = & \eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle \label{eq:eDD-1}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsubsection
-Coincidence Counting
-\end_layout
-
-\begin_layout Standard
-With the occurence of individual detector output pulses defined for the 
-\begin_inset Formula $k$
-\end_inset
-
--th photon pair of an experimentail sequence by 
-\begin_inset Formula 
-\begin{eqnarray}
-D_{ik} & = & \begin{cases}
-1 & pulse\,generated\\
-0 & no\,pulse\,generated
-\end{cases}
-\end{eqnarray}
-
-\end_inset
-
-where 
-\begin_inset Formula $i\in\left\{ 1,2\right\} $
-\end_inset
-
- identifies either of two detectors.
-\end_layout
-
-\begin_layout Standard
-Define the output of the coincidence detector as 
-\begin_inset Formula 
-\begin{eqnarray}
-C_{k} & = & \left(D_{1k}\wedge D_{2k}\right)\in\left\{ 0,1\right\} 
-\end{eqnarray}
-
-\end_inset
-
-That is:
-\begin_inset Formula 
-\begin{eqnarray}
-C_{k} & = & \begin{cases}
-1 & if\,D_{1k}=1\,and\,D_{2k}=1\\
-0 & otherwise
-\end{cases}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The accumulated coincidence count 
-\begin_inset Formula $N_{12}$
-\end_inset
-
- for a sequence of 
-\begin_inset Formula $N$
-\end_inset
-
- photon pairs is:
-\begin_inset Formula 
-\begin{eqnarray}
-N_{12} & = & \sum^{N}_{k=1}C_{k}\label{eq:NeqSumCk}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-with the statistical expected value being given by:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(N_{12}\right) & = & \frac{1}{N}\sum^{N}_{k=1}C_{k}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-This is the eexpectation value of a linear equation whereas the quantum-mechanical expectation value 
-\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\Psi\right\rangle $
-\end_inset
-
- is the eexpectation value of a non-linear cosine function dependent on parameters 
-\begin_inset Formula $\phi_{1}$
-\end_inset
-
- and 
-\begin_inset Formula $\phi_{2}$
-\end_inset
-
-.
-\end_layout
-
-\begin_layout Standard
-T
-\strikeout on
-his fundamental equation explicitly establishes the proportionality between the expected coincidence count 
-\begin_inset Formula $E\left(N_{12}\right)$
-\end_inset
-
- and the quantum-mechanical expectation value 
-\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
-\end_inset
-
-
-\strikeout default
-.
-\end_layout
-
-\begin_layout Standard
-Independence between successive photon pairs is not required for this derivation of the mean.
- However,
- it does become relevant when deriving the variance and convergence properties of the measured counts.
-\end_layout
-
-\begin_layout Standard
-Freedman's experiment employs a continuously operating source rather than a sequence of explicitly numbered photon-pair trials.
-\end_layout
-
-\begin_layout Standard
-Define the mean production rate 
-\begin_inset Formula $\lambda$
-\end_inset
-
- of relevant photon pairs as:
-\begin_inset Formula 
-\begin{eqnarray}
-\lambda & = & \frac{\overline{N\left(T\right)}}{T}
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-where 
-\begin_inset Formula $T$
-\end_inset
-
- is the duration of a sequence of measurements.
-\end_layout
-
-\begin_layout Standard
-
-\strikeout on
-Define the expected value of the coincidence rate 
-\begin_inset Formula $R\left(\phi\right)$
-\end_inset
-
- as:
-\strikeout default
-
-\begin_inset Formula 
-\begin{eqnarray}
-ER\left(\phi\right) & = & \frac{N_{12}\left(T\right)}{T}\\
- & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Subsection
-Adaption Of Theoretical Analysis To Experimental Parameters
-\end_layout
-
 \begin_layout Standard
 To account for the finite detector incident ray cone angles,
  the expectation value for 
-\begin_inset Formula $\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle $
+\begin_inset Formula $E\left(D_{1}\left(\phi_{1}\right)D_{2}\left(\phi_{2}\right)\right)$
 \end_inset
 
  is multiplied by a factor 
@@ -1545,19 +1526,6 @@ To account for the finite detector incident ray cone angles,
 \begin_inset Formula 
 \begin{eqnarray}
 E_{det}\left(\phi_{1},\phi_{2}\right) & = & 0.251\left(1+0.988\times cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)\right)\\
- & = & 0.251+0.248\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)
-\end{eqnarray}
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-The expectation value at the detectors with both polarizers is therefore:
-\begin_inset Formula 
-\begin{eqnarray}
-E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right|\gamma_{1}\gamma_{2}\right\rangle \\
  & = & 0.251+0.248\,cos\left(2\left(\phi_{1}+\phi_{2}\right)\right)
 \end{eqnarray}
 
@@ -1584,16 +1552,16 @@ literal "false"
 \begin_inset Formula $\phi=\phi_{1}-\phi_{2}$
 \end_inset
 
- is the angle between the polarizer axes..
+ represents the angle between the polarizer axes.
 \end_layout
 
 \begin_layout Standard
 The expectation values for one polarizer removed are:
 \begin_inset Formula 
 \begin{eqnarray}
-F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{1}\left(\phi_{1}\right)\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 0.988\times\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
+F\left(\theta\right)E_{det}\left(\phi_{1}\right) & = & 0.988\times\frac{1}{2}\left(\varepsilon^{1}_{M}+\varepsilon^{1}_{m}\right)\\
  & = & 0.498\\
-F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{2}\left(\phi_{1}\right)\otimes I_{1}\right|\gamma_{1}\gamma_{2}\right\rangle {}_{\Lambda} & = & 0.988\times\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\\
+F\left(\theta\right)E_{det}\left(\phi_{2}\right){}_{\Lambda} & = & 0.988\times\frac{1}{2}\left(\varepsilon^{2}_{M}+\varepsilon^{2}_{m}\right)\\
  & = & 0.493
 \end{eqnarray}
 
@@ -1606,7 +1574,7 @@ F\left(\theta\right)\left\langle \gamma_{1}\gamma_{2}\left|\pi_{2}\left(\phi_{1}
 The expectation value with both polarizers removed is:
 \begin_inset Formula 
 \begin{eqnarray}
-\left\langle \gamma_{1}\gamma_{2}\left|I_{1}\otimes I_{2}\right|\gamma_{1}\gamma_{2}\right\rangle  & = & 1
+E_{det} & = & 1
 \end{eqnarray}
 
 \end_inset
