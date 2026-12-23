@@ -1105,7 +1105,7 @@ E\left(\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} &  & \left\langle \gamma_{2
 
 \end_inset
 
-The expectation value for the hermitian product polarizer outputs is given by:
+The expectation value for the hermitian product of the polarizer outputs is given by:
 \begin_inset Formula 
 \begin{eqnarray}
 E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\gamma_{2}\right|\pi_{1}\left(\phi_{1}\otimes\pi_{2}\left(\phi_{2}\right)\right)\left|\gamma_{1}\gamma_{2}\right\rangle 
@@ -1121,11 +1121,7 @@ Detector Theory
 \end_layout
 
 \begin_layout Standard
-Detection can be described as a stochastic process.
-\end_layout
-
-\begin_layout Standard
-Define a random variable 
+Detection can be described as a stochastic process by defining a random variable 
 \begin_inset Formula $D_{ki}$
 \end_inset
 
@@ -1179,7 +1175,15 @@ where:
 \begin_inset Formula $X_{ki}\left(\phi_{i}\right)$
 \end_inset
 
- represents the output photon of polarizer 
+ represents the occurrence 
+\begin_inset Formula $X_{ki}\left(\phi_{i}\right)=1$
+\end_inset
+
+ or non-occurrence 
+\begin_inset Formula $X_{ki}\left(\phi_{i}\right)=0$
+\end_inset
+
+ of an output photon of polarizer 
 \begin_inset Formula $i$
 \end_inset
 
@@ -1231,7 +1235,7 @@ Coincidence Counting
 \end_layout
 
 \begin_layout Standard
-With the occurence of individual detector output pulses defined for the 
+With the occurrence of individual detector output pulses defined for the 
 \begin_inset Formula $k$
 \end_inset
 
@@ -1375,19 +1379,15 @@ where
 \end_layout
 
 \begin_layout Standard
-
-\strikeout on
+\align block
 Define the expected value of the coincidence rate 
-\begin_inset Formula $R\left(\phi\right)$
+\begin_inset Formula $R\left(\phi_{1},\phi_{2}\right)$
 \end_inset
 
  as:
-\strikeout default
-
 \begin_inset Formula 
 \begin{eqnarray}
-E\left(R\left(\phi_{1},\phi_{2}\right)\right) & = & \frac{N_{12}\left(\phi_{1},\phi_{2},T\right)}{T}\\
- & = & N\eta_{1}\eta_{2}\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle 
+E\left(R\left(\phi_{1},\phi_{2}\right)\right) & = & \frac{N_{12}\left(\phi_{1},\phi_{2},T\right)}{T}
 \end{eqnarray}
 
 \end_inset
@@ -1469,7 +1469,7 @@ Therefore:
 \end_layout
 
 \begin_layout Standard
-The following expectation values are derived in Appendix 
+The following polarizer expectation values are derived in Appendix 
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "sec:Calculation-Of-Prediction"
