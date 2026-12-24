@@ -1239,7 +1239,7 @@ With the occurrence of individual detector output pulses defined for the
 \begin_inset Formula $k$
 \end_inset
 
--th photon pair of an experimentail sequence by 
+-th photon pair of an experimental sequence by 
 \begin_inset Formula 
 \begin{eqnarray}
 D_{ki}\left(\phi_{i}\right) & = & \begin{cases}

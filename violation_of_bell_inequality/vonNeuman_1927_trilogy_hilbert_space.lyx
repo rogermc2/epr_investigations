@@ -105,45 +105,64 @@
 \begin_body
 
 \begin_layout Title
-Hilbert space
+Hilbert Space
+\end_layout
+
+\begin_layout Section
+Motivation
 \end_layout
 
 \begin_layout Standard
-As seen in section 
-\begin_inset Formula $1.δ$
-\end_inset
+Eigenvalue problems in quantum mechanics appear in two main forms:
+\end_layout
 
-,
- eigenvalue problems in quantum mechanics appear in two main forms:
- as eigenvalue problems of infinite matrices (or,
+\begin_layout Enumerate
+as eigenvalue problems of infinite matrices or,
  what amounts to the same thing,
- bilinear forms) and as eigenvalue problems of differential equations.
+ bilinear forms and
+\end_layout
+
+\begin_layout Enumerate
+as eigenvalue problems of differential equations.
 \end_layout
 
 \begin_layout Standard
 We first examine each of these problems on its own and then emphasize the common features.
- Throughout we pay attention to long established mathematical facts that are not physically novel inasmuch as they have already in essence appeared in the work of Schrödinger cited above (note 3) [the “equivalence” paper] and in numerous works of Dirac.
+ Throughout we pay attention to long established mathematical facts that are not physically novel inasmuch as they have already appeared,
+ in essence,
+ in Schrödinger,
+ Annalen der Physik,
+ Vol.
+ 79/8,
+ p.
+ 734 (1926).
+ (Schrödinger’s “equivalence” paper) and in numerous works of Dirac.
+ Nonetheless it is appropriate to develop everything in a connected way and will also be useful to first present results that motivate the abstract conceptual developments of the following sections.
+\end_layout
+
+\begin_layout Subsection
+Matrix Formulation.
 \end_layout
 
 \begin_layout Standard
-Nonetheless it is appropriate to develop everything in a connected way and it will also be useful to first present results that motivate the abstract conceptual developments of the following sections.
-\end_layout
-
-\begin_layout Standard
-First consider the matrix formulation.
- 
-\end_layout
-
-\begin_layout Standard
-Here an infinite matrix representing the energy (how one arrives at it will be explained later) is encountered and our task is to transform it into diagonal form as the diagonal elements are just the energy levels.
+Here an infinite matrix representing the energy (how it is arrived at is explained later) is encountered.
+ Our task is to transform it into diagonal form as the diagonal elements are the energy levels.
 \end_layout
 
 \begin_layout Standard
 Assume that this proceeds without complications;
  i.e.,
  that only a point spectrum is present (cf.
- 
-\begin_inset Formula $1.ε$
+ Appendix 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:Note-1e"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
 \end_inset
 
  and note 4).
@@ -184,16 +203,14 @@ S & = & \left\{ s_{µν}\right\} \left(µ,ν=1,2,...\right)
 \end_layout
 
 \begin_layout Standard
-transformation matrix 
+The transformation matrix 
 \begin_inset Formula $S$
 \end_inset
 
- needs the following properties:
- it is orthogonal [unitary],
- i.e.
+ needs to be orthogonal (unitary) :
 \begin_inset Formula 
 \begin{eqnarray}
-\sum^{\infty}_{\rho=1}s_{\text{µ}\rho}s^{*}_{ν\rho} & = & 1\,\,(forµ=ν),\,\,0\,(for\mu\neqν)
+\sum^{\infty}_{\rho=1}s_{\text{µ}\rho}s^{*}_{ν\rho} & = & 1\,\,(for\,µ=ν),\,\,0\,(for\,\mu\neqν)
 \end{eqnarray}
 
 \end_inset
@@ -206,7 +223,7 @@ and
 \begin_inset Formula $S^{−1}HS$
 \end_inset
 
- is in diagonal form.
+ needs to be in diagonal form.
 \end_layout
 
 \begin_layout Standard
@@ -214,11 +231,11 @@ Denote by
 \begin_inset Formula $W$
 \end_inset
 
- the matrix 
+ the diagonal matrix 
 \begin_inset Formula $S^{−1}HS$
 \end_inset
 
- and the diagonal elements of this (diagonal) matrix being denoted 
+ with the diagonal elements of this matrix being denoted 
 \begin_inset Formula $w_{1},w_{2},...$
 \end_inset
 
@@ -226,10 +243,7 @@ Denote by
 \end_layout
 
 \begin_layout Standard
-Thus:.
-\end_layout
-
-\begin_layout Standard
+Thus:
 \begin_inset Formula 
 \begin{eqnarray}
 HS & = & SW\\
@@ -248,22 +262,22 @@ In other words,
 \end_inset
 
 ’th column of 
-\begin_inset Formula $S,(s1ν,s2ν,...)$
+\begin_inset Formula $S,(s_{1ν},s_{2ν},...)$
 \end_inset
 
  is multiplied by 
 \begin_inset Formula $w_{ν}$
 \end_inset
 
- through the application of H.
+ via the application of H.
 \end_layout
 
 \begin_layout Standard
-Each column of 
+Consequently each column of 
 \begin_inset Formula $S$
 \end_inset
 
- is consequently a solution of the eigenvalue problem which consists of finding just those sequences 
+ is a solution of the eigenvalue problem which consists of finding those sequences 
 \begin_inset Formula $x_{1},x_{2},...$
 \end_inset
 
@@ -283,12 +297,11 @@ Each column of
 \end_inset
 
 .
- is then an eigenvector,
- the proportionality factor 
+ is then an eigenvector with the proportionality factor 
 \begin_inset Formula $w$
 \end_inset
 
- an eigenvalue excluding naturally the trivial solution 
+ being an eigenvalue excluding the trivial solution 
 \begin_inset Formula $0,0,....$
 \end_inset
 
@@ -296,11 +309,11 @@ Each column of
 \end_layout
 
 \begin_layout Standard
-The eigenvalue associated with 
+Therefor the eigenvalue associated with 
 \begin_inset Formula $s_{1ν},s_{2ν},...$
 \end_inset
 
- is thus 
+ is 
 \begin_inset Formula $w_{ν}$
 \end_inset
 
@@ -308,7 +321,7 @@ The eigenvalue associated with
 \end_layout
 
 \begin_layout Standard
-It can be shown that these [sequences] are the only solutions;
+It can be shown that these sequences are the only solutions;
  specifically,
  there are no eigenvalues different from the 
 \begin_inset Formula $w_{1},w_{2},...$
@@ -328,13 +341,29 @@ It can be shown that these [sequences] are the only solutions;
 \begin_inset Formula $w_{ν}=w$
 \end_inset
 
- (see Appendix 1).
+ (see Appendix 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:Eigenvalue-Properties"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+).
  Consequently,
  the determination of the matrix 
 \begin_inset Formula $S$
 \end_inset
 
  is essentially accomplished as soon as the eigenvalue problem formulated above is completely solved.
+\end_layout
+
+\begin_layout Subsection
+Differential Formaulation
 \end_layout
 
 \begin_layout Standard
@@ -488,10 +517,937 @@ are in essence identical to one another;
 \end_layout
 
 \begin_layout Standard
-To this end we need to specify more exactly which sequences (resp.
+To this end we need to specify exactly which sequences (resp.
  functions) can be accepted in the spaces mentioned above;
  in other words,
- we need to indicate the regularity and boundary-conditions which turn out to be of decisive importance in the eigenvalue problem.
+ we need to indicate the regularity and boundary-conditions which turn out to be of decisive importance in eigenvalue problems.
+\end_layout
+
+\begin_layout Section
+Introduction of 
+\begin_inset Formula $l^{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $L^{2}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We begin with the space 
+\begin_inset Formula $l$
+\end_inset
+
+ of numerical [complex] sequences 
+\begin_inset Formula $x_{1},x_{2},\ldots$
+\end_inset
+
+ It seems reasonable to require that the convergence of the squared sum 
+\begin_inset Formula $n=\sum^{\infty}_{n=1}|x_{n}|^{2}$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+In fact this holds for the solutions of the eigenvalue problem (as long as there is only a point spectrum) which are just the columns 
+\begin_inset Formula $s_{1ν},s_{2ν},...$
+\end_inset
+
+ of the matrix 
+\begin_inset Formula $S$
+\end_inset
+
+ (cf.
+ Section 2);
+ indeed,
+ as required above:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+\sum^{\infty}_{\rho=1}s_{\text{µ}ρ}s^{∗}_{\text{µ}ρ} & = & \sum|s_{µρ}|^{2}\\
+ & = & 1
+\end{eqnarray}
+
+\end_inset
+
+If there is a continuous spectrum it is not possible to solve the eigenvalue problem by only employing eigen-sequences with finite 
+\begin_inset Formula $\sum^{\infty}_{n=1}|x_{n}|^{2}$
+\end_inset
+
+.
+ We shall see below that our procedure nevertheless allows a comprehensive treatment of the continuous spectrum.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Von Neumann is emphasizing that a complete and rigorous treatment of bounded linear operators is available even when a continuous spectrum is present in the framework of the discrete space of square-summable sequences.
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Even the simplest linear transformations 
+\begin_inset Formula $H$
+\end_inset
+
+ (i.e.,
+ corresponding to matrices 
+\begin_inset Formula $h_{µν},µ,ν=1,2,...$
+\end_inset
+
+) fail when acting on sequences with arbitrary 
+\begin_inset Formula $\sum^{\infty}_{n=1}|x_{n}|^{2}$
+\end_inset
+
+ in as much as the series 
+\begin_inset Formula $\sum^{\infty}_{\upsilon=1}$
+\end_inset
+
+ 
+\begin_inset Formula $h_{µν}x_{ν}$
+\end_inset
+
+ are not guaranteed to converge.
+ 
+\end_layout
+
+\begin_layout Standard
+It will become clear that the matrices of quantum mechanics have the property that the squared row sums 
+\begin_inset Formula $ν=\sum^{\infty}_{\upsilon=1}|h_{µν}|^{2}$
+\end_inset
+
+ are all finite in which case the convergence of 
+\begin_inset Formula $ν=\sum^{\infty}_{\upsilon=1}h_{µν}x_{ν}$
+\end_inset
+
+ follows from the finiteness of 
+\begin_inset Formula $\sum^{\infty}_{n=1}|x_{n}|^{2}$
+\end_inset
+
+
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+In fact the series 
+\begin_inset Formula $\sum^{\infty}_{\upsilon=1}$
+\end_inset
+
+ 
+\begin_inset Formula $h_{µν}x_{ν}$
+\end_inset
+
+ converges absolutely as a consequence of the inequality 
+\begin_inset Formula $|h_{µν}x_{ν|}≤\frac{1}{2}|h_{µν}|^{2}+\frac{1}{2}|x_{ν}|^{2}$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Finally,
+ it is precisely this limitation of the range of the 
+\begin_inset Formula $x_{1},x_{2},...$
+\end_inset
+
+ [namely,
+ 
+\begin_inset Formula $\sum^{\infty}_{n=1}|x_{n}|^{2}$
+\end_inset
+
+ that has proven most suitable in the theory of infinite matrices and on the appropriate generalization of these that must serve as the foundation for the mathematical construction of quantum mechanics.
+\end_layout
+
+\begin_layout Standard
+The theory of infinite matrices (resp.
+ bilinear forms) is in essence due to Hilbert based on the complete clarification of the relations and,
+ in particular,
+ on the solution of the eigenvalue problem) between the important classes of the so-called completely continuous and the (originating from these) bounded bilinear forms (cf.
+ Göttingen Nachrichten,
+ Mathematische-Physikalische Klasse,
+ 1906,
+ pp.
+ 159-227 [(Hilbert 1906)]).
+\end_layout
+
+\begin_layout Standard
+A large part of the mathematical confusions and difficulties of quantum mechanics derive from the fact that even the simplest operators (or matrix bilinear forms) appearing therein do not belong to the class of bounded operators treated by Hilbert 
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+The present author has recently shown how the eigenvalue problem of arbitrary including unbounded operators can be unambiguously solved.
+ In this work we will naturally need to investigate the precise formulation of an eigenvalue problem for unbounded operators.
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+There is a good motivation for distinguishing the following space:
+ all sequences of complex numbers 
+\begin_inset Formula $x_{1},x_{2},...$
+\end_inset
+
+ with finite 
+\begin_inset Formula $\sum^{\infty}_{n=1}|x_{n}|^{2}$
+\end_inset
+
+.
+ The name (complex) Hilbert space is usual for this space.
+\end_layout
+
+\begin_layout Standard
+At this point,
+ let us move on to the so-called function spaces considered in Section 2.
+\end_layout
+
+\begin_layout Standard
+Here the situation with regard to supplementary conditions (i.e.,
+ regularity and boundary conditions) is more complicated.
+ 
+\end_layout
+
+\begin_layout Standard
+It is commonplace to require double differentiability,
+ as well as uniqueness,
+ vanishing at infinity or at the boundary of the domain of definition and the like.
+ 
+\end_layout
+
+\begin_layout Standard
+How can we arrive at a unified standpoint in such a situation?
+\end_layout
+
+\begin_layout Standard
+Let the domain of definition of the functions in question (in our examples:
+ the 
+\begin_inset Formula $ϑ,φ$
+\end_inset
+
+-space,
+\end_layout
+
+\begin_layout Standard
+i.e.,
+ the sphere;
+ the q-space,
+ i.e.,
+ the real line;
+ the 
+\begin_inset Formula $x,y,z$
+\end_inset
+
+-space,
+ i.e.,
+ the usual 3-space) be called 
+\begin_inset Formula $Ω$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+Of course only uniquely defined functions in 
+\begin_inset Formula $Ω$
+\end_inset
+
+ to which the operator 
+\begin_inset Formula $H$
+\end_inset
+
+ can be applied can be considered.
+ Consequently,
+ if H is a differential operator of second order,
+ which is generally the case in quantum mechanical problems,
+ double differentiability of 
+\begin_inset Formula $ψ$
+\end_inset
+
+ is essential.
+\end_layout
+
+\begin_layout Standard
+However,
+ with the reservation that this need only hold at those points of 
+\begin_inset Formula $Ω$
+\end_inset
+
+ allowed by the application of 
+\begin_inset Formula $H$
+\end_inset
+
+;
+ for example,
+ at points where factors in 
+\begin_inset Formula $H$
+\end_inset
+
+ display singularities;
+ for example,
+ x = y= z = 0 in the hydrogen atom (where the Coulomb potential diverges) double-differentiability is not required 
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+For example,
+ the ground state solution for the hydrogen atom (in Schrödinger’s notation 
+\begin_inset Formula $n=1,\,l=0$
+\end_inset
+
+) 
+\begin_inset Formula $ψ(x,y,z)=e^{−x2+y2+z2}$
+\end_inset
+
+ has a conical singularity at 
+\begin_inset Formula $x=y=z=0$
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Indeed,
+ it is well known that it is precisely this imposition of regular behavior at such points that results in the appearance of an eigenvalue problem:
+ still,
+ one can (and must) achieve this by the introduction of considerably weaker conditions.
+\end_layout
+
+\begin_layout Standard
+We therefore require that 
+\begin_inset Formula $\Omega|ψ|^{2}dv$
+\end_inset
+
+ (denoting with 
+\begin_inset Formula $dv$
+\end_inset
+
+ respectively the line,
+ surface and volume element of 
+\begin_inset Formula $Ω$
+\end_inset
+
+ of the examples cited previously) remain finite:
+ this precludes a too rapid divergence of the singularities in 
+\begin_inset Formula $H$
+\end_inset
+
+ and also guarantees a part of the boundary conditions,
+ namely,
+ the vanishing of 
+\begin_inset Formula $ψ$
+\end_inset
+
+ at infinity.
+ 
+\end_layout
+
+\begin_layout Standard
+Success will show that we have made the right choice.
+\end_layout
+
+\begin_layout Standard
+Certain boundary conditions (e.g.,
+ the vanishing at the boundary of a finite region [cf.
+ particle in a box]) are still not encompassed in the previous requirements.
+ To clarify the role of these consider the following:
+\end_layout
+
+\begin_layout Standard
+In order that an eigenvalue problem be at all possible we require that the matrices H possess hermitian symmetry 
+\begin_inset Formula $H=\left\{ h_{µν}\right\} $
+\end_inset
+
+,
+ 
+\begin_inset Formula $h_{µν}=h^{∗}{}_{νµ}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+In the case of differential equations,
+ self-adjointness is essential,
+ i.e.,
+ that
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\int_{\Omega}\left\{ ψ_{1}·(Hψ_{2})^{∗}−(Hψ_{1})·ψ^{∗}_{2}\right\} dv
+\end{equation}
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+vanish for all functions 
+\begin_inset Formula $ψ_{1},ψ_{2}$
+\end_inset
+
+ that vanish sufficiently fast at the boundary of their domain of definition.
+ (Equivalently:
+ the quantity 
+\begin_inset Formula $\left\{ ψ_{1}·(Hψ_{2})^{∗}−(Hψ_{1})·ψ^{∗}_{2}\right\} dv$
+\end_inset
+
+ should be an exact differential of some expression built from
+\begin_inset Formula $ψ_{1},ψ{}^{∗}_{2}$
+\end_inset
+
+ and their derivatives.)
+\end_layout
+
+\begin_layout Standard
+For this to hold,
+ the boundary conditions are in certain circumstances absolutely important.
+ For example,
+ let 
+\begin_inset Formula $Ω$
+\end_inset
+
+ be the line segment 
+\begin_inset Formula $[0,1]$
+\end_inset
+
+ and 
+\begin_inset Formula $H$
+\end_inset
+
+ the operator 
+\begin_inset Formula $i\frac{d}{dx}$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+We then have 
+\begin_inset Formula $\left(dv=dx\right)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+\int_{\Omega}\left(ψ_{1}·(Hψ_{2})^{∗}−(Hψ_{1})·ψ^{∗}_{2}\right)dv & = & \int^{1}_{0}\left(ψ_{1}(x)·\left(−i(ψ^{\prime}_{2}(x))^{∗}\right)−iψ^{\prime}_{1}·ψ^{∗}_{2}(x)\right)dv\\
+ & = & −i\int^{1}_{0}\left(ψ_{1}(x)(ψ^{\prime}_{2}(x))^{∗}+ψ{}^{\prime}_{1}(x)ψ^{∗}_{2}(x)\right)dv\\
+ & = & −i\left[ψ_{1}(x)ψ^{∗}_{2}(x)\right]^{1}_{0}
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This vanishes provided that 
+\begin_inset Formula $ψ_{1}$
+\end_inset
+
+ and 
+\begin_inset Formula $ψ_{2}$
+\end_inset
+
+ vanish at both end-points of 
+\begin_inset Formula $Ω$
+\end_inset
+
+,
+ but,
+ lacking the imposition of all boundary conditions,
+ could very well be nonzero.
+\end_layout
+
+\begin_layout Standard
+We therefore further require (and this will prove to contain the last essential boundary conditions) that 
+\begin_inset Formula $ψ$
+\end_inset
+
+ behaves in such a way as to preserve the self-adjointness of 
+\begin_inset Formula $H$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Altogether,
+ we require that:
+ 
+\begin_inset Formula $ψ$
+\end_inset
+
+ is uniquely defined in 
+\begin_inset Formula $Ω$
+\end_inset
+
+,
+ has the property that 
+\begin_inset Formula $H$
+\end_inset
+
+ can be applied to it,
+ has the property of self-adjointness,
+ and 
+\begin_inset Formula $\int_{Ω}|ψ|^{2}dv$
+\end_inset
+
+ is finite.
+\end_layout
+
+\begin_layout Standard
+The only nontrivial condition,
+ the one responsible for the “regularity requirement” giving rise to the eigenvalue problem,
+ is the last.
+ 
+\end_layout
+
+\begin_layout Standard
+The objection could be raised that this requirement excludes access to the continuous spectrum where the eigenfunctions are never square-integrable.
+ 
+\end_layout
+
+\begin_layout Standard
+We also encountered an analogous situation in the matrix case.
+ 
+\end_layout
+
+\begin_layout Standard
+It will however become apparent that precisely this constraint allows a particularly fruitful and mathematically fully rigorous conception of the continuous spectrum that is completely faithful to its physical meaning without having to admit improper forms as eigenfunctions.
+\end_layout
+
+\begin_layout Standard
+To summarize:
+ 
+\end_layout
+
+\begin_layout Standard
+We have a space 
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+ (in the matrix formulation the space of all sequences 
+\begin_inset Formula $x_{1},x_{2},...$
+\end_inset
+
+ with finite 
+\begin_inset Formula $n=\sum^{\infty}_{n=1}|xn|^{2}$
+\end_inset
+
+;
+ in the differential equation formulation the space of all functions 
+\begin_inset Formula $ψ$
+\end_inset
+
+ defined in 
+\begin_inset Formula $Ω$
+\end_inset
+
+ with finite 
+\begin_inset Formula $\int_{Ω}|ψ|^{2}dv$
+\end_inset
+
+ where 
+\begin_inset Formula $Ω$
+\end_inset
+
+ can be a surface of arbitrary dimension with or without boundary and bounded or unbounded) the elements of which we denote 
+\begin_inset Formula $f,g,...$
+\end_inset
+
+ to maintain a unified notation.
+ 
+\end_layout
+
+\begin_layout Standard
+In addition,
+ a linear operator 
+\begin_inset Formula $H$
+\end_inset
+
+ is given (providing for each 
+\begin_inset Formula $f$
+\end_inset
+
+ in 
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+ another element 
+\begin_inset Formula $Hf$
+\end_inset
+
+ for which 
+\begin_inset Formula $H(af)=aHf$
+\end_inset
+
+ (a complex value) and 
+\begin_inset Formula $H(f+g)=Hf+Hg$
+\end_inset
+
+) which is also symmetric (resp.
+ self-adjoint).
+ 
+\end_layout
+
+\begin_layout Standard
+This last requirement can also be formulated in a unified way,
+ for by defining the inner product 
+\begin_inset Formula $Q(f,g)=\sum^{\infty}_{n=1}x_{n}y^{∗}_{n}$
+\end_inset
+
+ (resp.
+ 
+\begin_inset Formula $\int_{Ω}φψ^{∗}dv$
+\end_inset
+
+ ) where 
+\begin_inset Formula $f=x_{1},x_{2},...$
+\end_inset
+
+,
+\begin_inset Formula $g=y_{1},y_{2},\ldots$
+\end_inset
+
+ in the matrix case and 
+\begin_inset Formula $f=φ$
+\end_inset
+
+,
+ 
+\begin_inset Formula $g=ψ$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+In the differential equation case the symmetry/self-adjointness condition takes the form for allowed 
+\begin_inset Formula $f,g$
+\end_inset
+
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+Q(f,Hg) & = & Q(Hf,g)
+\end{eqnarray}
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+We now seek the solutions of the eigenvalue problem 
+\begin_inset Formula $Hf=wf$
+\end_inset
+
+,
+\begin_inset Formula $f\neq0$
+\end_inset
+
+,
+ 
+\begin_inset Formula $w$
+\end_inset
+
+ a real constant for the operator 
+\begin_inset Formula $H$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+In this way,
+ in the first instance,
+ we obviously only obtain the point spectrum but the general formulation achieved in this fashion will subsequently enable us to get control also of the continuous spectrum.
+\end_layout
+
+\begin_layout Standard
+It is apparent that these formulations differ only in the underlying space 
+\begin_inset Formula $H$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+Is it not possible also to interpret these spaces somehow in a unified fashion?
+\end_layout
+
+\begin_layout Part*
+\start_of_appendix
+Appendices
+\end_layout
+
+\begin_layout Section
+Eigenvalue Properties
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Eigenvalue-Properties"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Let w be an eigenvalue of 
+\begin_inset Formula $H$
+\end_inset
+
+ and 
+\begin_inset Formula $x_{1},x_{2},...$
+\end_inset
+
+ a sequence that is transformed by 
+\begin_inset Formula $H$
+\end_inset
+
+ into itself multiplied by 
+\begin_inset Formula $w$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+By application of 
+\begin_inset Formula $S^{−1}$
+\end_inset
+
+ let this sequence be transformed to 
+\begin_inset Formula $y_{1},y_{2},\ldots$
+\end_inset
+
+.
+ Under these circumstances 
+\begin_inset Formula $y_{1},y_{2},\ldots$
+\end_inset
+
+ is transformed by 
+\begin_inset Formula $S^{−1}HS$
+\end_inset
+
+ into itself multiplied by 
+\begin_inset Formula $w$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+Now 
+\begin_inset Formula $S^{−1}HS=W$
+\end_inset
+
+ which is a diagonal matrix transforms 
+\begin_inset Formula $y_{1},y_{2},\ldots$
+\end_inset
+
+ into 
+\begin_inset Formula $w_{1}y_{1},w_{2}y_{2},...$
+\end_inset
+
+) so that all 
+\begin_inset Formula $y_{µ}$
+\end_inset
+
+ must 
+\begin_inset Formula $=0$
+\end_inset
+
+ unless 
+\begin_inset Formula $w_{µ}=w$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Consequently,
+ if 
+\begin_inset Formula $w$
+\end_inset
+
+ differs from all 
+\begin_inset Formula $w_{1},w_{2},...$
+\end_inset
+
+,
+ then all 
+\begin_inset Formula $y_{µ}$
+\end_inset
+
+ and,
+ therefore,
+ all 
+\begin_inset Formula $x_{µ}$
+\end_inset
+
+ must be zero.
+ Hence,
+ 
+\begin_inset Formula $w$
+\end_inset
+
+ cannot be an eigenvalue.
+\end_layout
+
+\begin_layout Standard
+Conversely,
+ if 
+\begin_inset Formula $w$
+\end_inset
+
+ is equal to some of the 
+\begin_inset Formula $w_{µ}$
+\end_inset
+
+,
+ for example,
+ 
+\begin_inset Formula $w'_{\mu},w"_{\mu},\ldots$
+\end_inset
+
+ then 
+\begin_inset Formula $y'_{\mu},y"_{\mu},\ldots$
+\end_inset
+
+ can
+\end_layout
+
+\begin_layout Standard
+take arbitrary values (all other 
+\begin_inset Formula $y_{µ}=0$
+\end_inset
+
+).
+ 
+\end_layout
+
+\begin_layout Standard
+The 
+\begin_inset Formula $x_{1},x_{2},...$
+\end_inset
+
+ arise from 
+\begin_inset Formula $y_{1},y_{2},\ldots$
+\end_inset
+
+ by application of 
+\begin_inset Formula $S$
+\end_inset
+
+ so
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+x_{µ} & = & \sum^{\infty}_{\mu=1}s_{µν}y_{ν}=s_{µµ′}y_{µ′}+s_{µµ′′}y_{µ′}′+\cdots
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Therefore 
+\begin_inset Formula $x_{1},x_{2},...$
+\end_inset
+
+ can be an arbitrary linear combination of the columns 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $\left(s_{1\text{µ}′},s_{2\text{µ}′},...\right),\left(s_{1µ′′},s_{2µ′′},\ldots\right),\ldots$
+\end_inset
+
+ and of no others.
+\end_layout
+
+\begin_layout Section
+Note 1e
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Note-1e"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Both methods have their problems.
+ In the matrix approach one has almost always to deal with an unsolvable problem:
+ the transformation of the energy matrix to diagonal form.
+ 
+\end_layout
+
+\begin_layout Standard
+This is indeed only possible when there is no continuous spectrum in which case the treatment of the problem is uniform (even though in the opposite sense (i.e.,
+ discrete rather than continuous) of classical mechanics):
+ only discontinuous (quantized) quantities appear therein.
+ (The hydrogen atom,which also contains a continuous spectrum,
+ cannot therefore be correctly treated by matrix methods).
+ 
+\end_layout
+
+\begin_layout Standard
+One can of course help oneself to the use of “continuous matrices” but this procedure (which is actually a simultaneous operation with matrices and integral kernels) can only be carried through with great difficulty in a mathematically rigorous fashion as one would then have to introduce concepts such as infinitely large matrix elements or infinitely close diagonal elements.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset bibtex
+LatexCommand bibtex
+btprint "btPrintCited"
+bibfiles "/System/Volumes/Data/Physics/QuantumMechanics"
+options "plain"
+encoding "default"
+
+\end_inset
+
+
 \end_layout
 
 \end_body
