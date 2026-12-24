@@ -1221,7 +1221,7 @@ For two detectors,
  assuming conditionally independent detection processes with constant efficiencies:
 \begin_inset Formula 
 \begin{eqnarray}
-kE\left(D_{k1}\left(\phi_{1}\right)D_{k2}\left(\phi_{2}\right)|X_{k1}\left(\phi_{1}\right),X_{k2}\left(\phi_{2}\right)\right) & = & \eta_{1}\eta_{2}X_{k1}\left(\phi_{1}\right),X_{k2}\left(\phi_{2}\right)\\
+E\left(D_{k1}\left(\phi_{1}\right)D_{k2}\left(\phi_{2}\right)|X_{k1}\left(\phi_{1}\right),X_{k2}\left(\phi_{2}\right)\right) & = & \eta_{1}\eta_{2}X_{k1}\left(\phi_{1}\right),X_{k2}\left(\phi_{2}\right)\\
 E\left(D_{k1}\left(\phi_{1}\right)D_{k2}\left(\phi_{2}\right)\right) & = & \eta_{1}\eta_{2}E\left(X_{k1}\left(\phi_{1}\right),X_{k2}\left(\phi_{2}\right)\right)
 \end{eqnarray}
 
@@ -1317,7 +1317,7 @@ This is the expectation value of a linear equation whereas the quantum-mechanica
 \begin_inset Formula $\left\langle \Psi\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\Psi\right\rangle $
 \end_inset
 
- is the eexpectation value of a non-linear cosine function dependent on parameters 
+ is the expectation value of a non-linear cosine function dependent on parameters 
 \begin_inset Formula $\phi_{1}$
 \end_inset
 
@@ -1326,6 +1326,44 @@ This is the expectation value of a linear equation whereas the quantum-mechanica
 \end_inset
 
 .
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename freedman/Compare.eps
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
