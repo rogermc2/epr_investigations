@@ -237,9 +237,9 @@ When a photon in state
 
 \begin_layout Standard
 \begin_inset Formula 
-\begin{eqnarray*}
+\begin{eqnarray}
 T(\theta) & = & \epsilon_{M}\cos^{2}(\theta-\alpha)+\epsilon_{m}\sin^{2}(\theta-\alpha)
-\end{eqnarray*}
+\end{eqnarray}
 
 \end_inset
 
@@ -414,10 +414,6 @@ Detector quantum efficiencies (
 
 \begin_layout Itemize
 •Solid-angle depolarization correction (F = 0.99) from the f/0.8 aspheric lenses
-\end_layout
-
-\begin_layout Standard
-Let me know which level of experimental realism you want to include.
 \end_layout
 
 \end_body

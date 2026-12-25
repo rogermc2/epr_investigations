@@ -994,10 +994,6 @@ Detector 2
 
 \end_layout
 
-\begin_layout Plain Layout
-
-\end_layout
-
 \end_inset
 
 
@@ -1100,7 +1096,7 @@ The expectation values for the polarizer outputs are given by:
 \begin_inset Formula 
 \begin{eqnarray}
 E\left(\pi_{1}\left(\phi_{1}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{1}\right\rangle \\
-E\left(\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} &  & \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\right\rangle 
+E\left(\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \left\langle \gamma_{2}\right|\pi_{2}\left(\phi_{2}\right)\left|\gamma_{2}\right\rangle 
 \end{eqnarray}
 
 \end_inset
@@ -1313,11 +1309,15 @@ E\left(N_{12}\left(\phi_{1},\phi_{2}\right)\right) & = & \frac{1}{N}\sum^{N}_{k=
 \end_layout
 
 \begin_layout Standard
-This is the expectation value of a linear equation whereas the quantum-mechanical expectation value 
+This is the expectation value of a set of essentially random values centred on 0.5 whereas the quantum-mechanical expectation value 
 \begin_inset Formula $\left\langle \Psi\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\Psi\right\rangle $
 \end_inset
 
- is the expectation value of a non-linear cosine function dependent on parameters 
+ is the expectation value over the rang 
+\begin_inset Formula $-1.0\cdots1.0$
+\end_inset
+
+ of a non-linear cosine function dependent on parameters 
 \begin_inset Formula $\phi_{1}$
 \end_inset
 
@@ -1326,52 +1326,6 @@ This is the expectation value of a linear equation whereas the quantum-mechanica
 \end_inset
 
 .
-\end_layout
-
-\begin_layout Standard
-\begin_inset Float figure
-placement H
-alignment center
-wide false
-sideways false
-status open
-
-\begin_layout Plain Layout
-\begin_inset Graphics
-	filename Compare.eps
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Comparison Of 
-\begin_inset Formula $E\left(N_{12}\left(\phi_{1},\phi_{2}\right)\right)$
-\end_inset
-
- with 
-\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\Psi\right\rangle $
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-
-
 \end_layout
 
 \begin_layout Standard
@@ -1573,6 +1527,21 @@ With both polarizers removed:
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+Detector background dark counts from the RCA photomultiplier tubes:
+ 
+\end_layout
+
+\begin_layout Itemize
+Detector 1:
+ 75 counts per second,
+ 
+\end_layout
+
+\begin_layout Itemize
+Detector 2:200 counts per second.
 \end_layout
 
 \begin_layout Standard
