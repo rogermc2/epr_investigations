@@ -113,6 +113,18 @@ Motivation
 \end_layout
 
 \begin_layout Standard
+Based on 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "vonneuman1955"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
 Eigenvalue problems in quantum mechanics appear in two main forms:
 \end_layout
 
@@ -127,8 +139,8 @@ as eigenvalue problems of differential equations.
 \end_layout
 
 \begin_layout Standard
-We first examine each of these problems on its own and then emphasize the common features.
- Throughout we pay attention to long established mathematical facts that are not physically novel inasmuch as they have already appeared,
+Each of these problems is examined on its own and then the common features are emphasized.
+ Throughout attention is paid to long established mathematical facts that are not physically novel inasmuch as they have already appeared,
  in essence,
  in Schrödinger,
  Annalen der Physik,
@@ -137,7 +149,7 @@ We first examine each of these problems on its own and then emphasize the common
  p.
  734 (1926).
  (Schrödinger’s “equivalence” paper) and in numerous works of Dirac.
- Nonetheless it is appropriate to develop everything in a connected way and will also be useful to first present results that motivate the abstract conceptual developments of the following sections.
+ Nonetheless everything should be developed in a connected way and it will also be useful to first present results that motivate the abstract conceptual developments of the following sections.
 \end_layout
 
 \begin_layout Subsection
@@ -146,7 +158,7 @@ Matrix Formulation.
 
 \begin_layout Standard
 Here an infinite matrix representing the energy (how it is arrived at is explained later) is encountered.
- Our task is to transform it into diagonal form as the diagonal elements are the energy levels.
+ The task is to transform it into diagonal form as the diagonal elements are the energy levels.
 \end_layout
 
 \begin_layout Standard
@@ -169,7 +181,7 @@ tuple "list"
 \end_layout
 
 \begin_layout Standard
-The energy matrix is:
+The energy matrix is defined as:
 \begin_inset Formula 
 \begin{eqnarray}
 H & = & \left\{ h_{µν}\right\} \left(µ,ν=1,2,...\right)
@@ -177,7 +189,7 @@ H & = & \left\{ h_{µν}\right\} \left(µ,ν=1,2,...\right)
 
 \end_inset
 
-which is assumed to be hermitian,
+and is assumed to be hermitian,
  i.e.
  
 \begin_inset Formula $h_{\text{µ}ν}=h^{*}_{ν\mu}$
@@ -187,7 +199,7 @@ which is assumed to be hermitian,
 \end_layout
 
 \begin_layout Standard
-A transformation matrix 
+An orthogonal (unitary) transformation matrix 
 \begin_inset Formula $S$
 \end_inset
 
@@ -203,11 +215,10 @@ S & = & \left\{ s_{µν}\right\} \left(µ,ν=1,2,...\right)
 \end_layout
 
 \begin_layout Standard
-The transformation matrix 
 \begin_inset Formula $S$
 \end_inset
 
- needs to be orthogonal (unitary) :
+ needs to be :
 \begin_inset Formula 
 \begin{eqnarray}
 \sum^{\infty}_{\rho=1}s_{\text{µ}\rho}s^{*}_{ν\rho} & = & 1\,\,(for\,µ=ν),\,\,0\,(for\,\mu\neqν)
@@ -363,20 +374,18 @@ tuple "list"
 \end_layout
 
 \begin_layout Subsection
-Differential Formaulation
+Differential Formulation
 \end_layout
 
 \begin_layout Standard
-In the formulation in terms of differential equations the situation is even clearer;
- it is from the outset given in terms of an eigenvalue problem.
+The formulation in terms of differential equations is given in terms of an eigenvalue problem.
  
 \end_layout
 
 \begin_layout Standard
 Given a differential operator (for example,
  for a rotating rigid body,
- an oscillator,
- hydrogen atom) respectively:
+ an oscillator or hydrogen atom) respectively:
 \end_layout
 
 \begin_layout Standard
@@ -441,8 +450,7 @@ Naturally,
 \begin_inset Formula $ψ$
 \end_inset
 
- must satisfy certain regularity conditions,
- and not vanish identically.
+ must satisfy certain regularity conditions and not vanish identically.
 \end_layout
 
 \begin_layout Standard
@@ -452,7 +460,7 @@ What is the common feature of all these cases?
 
 \begin_layout Standard
 Apparently this:
- in each case one is given a space of certain quantities (namely,
+ in each case a space of certain quantities is given (namely,
  the manifold of all sequences 
 \begin_inset Formula $x_{1},x_{2},...$
 \end_inset
@@ -478,7 +486,7 @@ Apparently this:
 \end_layout
 
 \begin_layout Standard
-In each case one seeks all solutions of the eigenvalue problem associated with the operator 
+In each all solutions are needed of the eigenvalue problem associated with the operator 
 \begin_inset Formula $H$
 \end_inset
 
@@ -503,24 +511,27 @@ These eigenvalues
 \begin_inset Formula $w$
 \end_inset
 
- represent the energy levels [of the system].
+ represent the energy levels of the system being investigated.
 \end_layout
 
 \begin_layout Standard
-It is now our task to proceed from a unified formulation to a unique problem.
- This will be achieved once we show that all spaces introduced in this way;
+The required task is to proceed from a unified formulation to a unique problem.
+ This will be achieved once it is shown that all spaces introduced in this way;
  in particular,
- absolutely all the spaces to which one is led in the usual formulations of quantum mechanics at the present time—
-are in essence identical to one another;
+ absolutely all the spaces to which one is led in the usual formulations of quantum mechanics at the present time are shown to be,
+ in essence,
+ identical to one another;
  i.e.,
- that they can all be obtained from a single space (which will be described in the subsequent sections) by a mere redefinition.
+ that they can all be obtained from a single space,
+ described in subsequent sections,
+ by a redefinition.
 \end_layout
 
 \begin_layout Standard
 To this end we need to specify exactly which sequences (resp.
  functions) can be accepted in the spaces mentioned above;
  in other words,
- we need to indicate the regularity and boundary-conditions which turn out to be of decisive importance in eigenvalue problems.
+ we need to indicate the regularity and boundary-conditions which are found to be of decisive importance in eigenvalue problems.
 \end_layout
 
 \begin_layout Section
@@ -544,7 +555,11 @@ We begin with the space
 \begin_inset Formula $x_{1},x_{2},\ldots$
 \end_inset
 
- It seems reasonable to require that the convergence of the squared sum 
+ 
+\end_layout
+
+\begin_layout Standard
+It seems reasonable to require the convergence of the squared sum 
 \begin_inset Formula $n=\sum^{\infty}_{n=1}|x_{n}|^{2}$
 \end_inset
 
@@ -553,7 +568,7 @@ We begin with the space
 \end_layout
 
 \begin_layout Standard
-In fact this holds for the solutions of the eigenvalue problem (as long as there is only a point spectrum) which are just the columns 
+In fact this holds for the solutions of the eigenvalue problem (as long as there is only a point spectrum) that are the columns 
 \begin_inset Formula $s_{1ν},s_{2ν},...$
 \end_inset
 
@@ -561,9 +576,7 @@ In fact this holds for the solutions of the eigenvalue problem (as long as there
 \begin_inset Formula $S$
 \end_inset
 
- (cf.
- Section 2);
- indeed,
+;
  as required above:
 \end_layout
 
@@ -576,7 +589,7 @@ In fact this holds for the solutions of the eigenvalue problem (as long as there
 
 \end_inset
 
-If there is a continuous spectrum it is not possible to solve the eigenvalue problem by only employing eigen-sequences with finite 
+For continuous spectrums it is not possible to solve the eigenvalue problem by only employing eigen-sequences with finite 
 \begin_inset Formula $\sum^{\infty}_{n=1}|x_{n}|^{2}$
 \end_inset
 
