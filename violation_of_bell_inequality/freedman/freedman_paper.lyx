@@ -128,7 +128,7 @@ Email:
 \end_layout
 
 \begin_layout Abstract
-This article re-examines the results of the 1972 Freedman-Clauser 
+This article examines the results of the 1972 Freedman-Clauser 
 \begin_inset CommandInset citation
 LatexCommand cite
 key "Freedman1972"
@@ -1092,7 +1092,7 @@ sin\left(\phi_{i}\right) & cos\left(\phi_{i}\right)
 \end_layout
 
 \begin_layout Standard
-The expectation values for the polarizer outputs are given by:
+The expectation values for individual polarizer outputs are given by:
 \begin_inset Formula 
 \begin{eqnarray}
 E\left(\pi_{1}\left(\phi_{1}\right)\right)_{\Lambda} & = & \left\langle \gamma_{1}\right|\pi_{1}\left(\phi_{1}\right)\left|\gamma_{1}\right\rangle \\
@@ -1133,7 +1133,11 @@ Detection can be described as a stochastic process by defining a random variable
 \begin_inset Formula $ki$
 \end_inset
 
- of a ray of individually identifiable photon pairs:
+ of a ray of individually identifiable photon pairs that is incident on detector 
+\begin_inset Formula $i$
+\end_inset
+
+:
 \begin_inset Formula 
 \begin{eqnarray}
 D_{ki}\left(\phi_{i}\right) & = & \begin{cases}
@@ -1179,7 +1183,7 @@ where:
 \begin_inset Formula $X_{ki}\left(\phi_{i}\right)=0$
 \end_inset
 
- of an output photon of polarizer 
+ of a photon emitted by polarizer 
 \begin_inset Formula $i$
 \end_inset
 
@@ -1285,7 +1289,7 @@ The accumulated coincidence count
 \begin_inset Formula $N$
 \end_inset
 
- photon pairs is:
+ photon pairs is thus:
 \begin_inset Formula 
 \begin{eqnarray}
 N_{12}\left(\phi_{1},\phi_{2}\right) & = & \sum^{N}_{k=1}C_{k}\left(\phi_{1},\phi_{2}\right)\label{eq:NeqSumCk}
@@ -1309,7 +1313,7 @@ E\left(N_{12}\left(\phi_{1},\phi_{2}\right)\right) & = & \frac{1}{N}\sum^{N}_{k=
 \end_layout
 
 \begin_layout Standard
-This is the expectation value of a set of essentially random values centred on 0.5 whereas the quantum-mechanical expectation value 
+This is the expectation value of a set of essentially random values having a mean value of s 0.5 whereas the quantum-mechanical expectation value 
 \begin_inset Formula $\left\langle \Psi\right|\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\left|\Psi\right\rangle $
 \end_inset
 
@@ -1325,22 +1329,6 @@ This is the expectation value of a set of essentially random values centred on 0
 \begin_inset Formula $\phi_{2}$
 \end_inset
 
-.
-\end_layout
-
-\begin_layout Standard
-T
-\strikeout on
-his fundamental equation explicitly establishes the proportionality between the expected coincidence count 
-\begin_inset Formula $E\left(N_{12}\right)$
-\end_inset
-
- and the quantum-mechanical expectation value 
-\begin_inset Formula $\left\langle \Psi\right|\pi_{1}\otimes\pi_{2}\left|\Psi\right\rangle $
-\end_inset
-
-
-\strikeout default
 .
 \end_layout
 
