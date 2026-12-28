@@ -1109,6 +1109,72 @@ E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\
 
 \end_inset
 
+Consider a binary random variable 
+\begin_inset Formula $X_{ki}\left(\phi_{i}\right)$
+\end_inset
+
+ that represents the occurrence 
+\begin_inset Formula $X_{ki}\left(\phi_{i}\right)=1$
+\end_inset
+
+ or non-occurrence 
+\begin_inset Formula $X_{ki}\left(\phi_{i}\right)=0$
+\end_inset
+
+ of a photon emitted by polarizer 
+\begin_inset Formula $i$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The expectation value of the product 
+\begin_inset Formula $X_{k1}\left(\phi_{1}\right)$
+\end_inset
+
+ 
+\begin_inset Formula $X_{k2}\left(\phi_{2}\right)$
+\end_inset
+
+ should produce the same result as 
+\begin_inset Formula $E\left(\pi_{1}\left(\phi_{1}\right)\otimes\pi_{2}\left(\phi_{2}\right)\right)_{\Lambda}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+That is:
+\begin_inset Formula 
+\begin{eqnarray}
+E\left(X_{k1}\left(\phi\right)X_{k2}\left(\phi_{2}\right)\right)_{\Lambda} & = & \int\rho\left(\lambda\right)X_{k1}\left(\lambda,\phi_{1}\right)X_{k2}\left(\lambda,\phi_{2}\right)d\lambda
+\end{eqnarray}
+
+\end_inset
+
+where:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $X_{ki}\left(\lambda,\phi_{i}\right)=X_{0}\left(\lambda,\phi_{i}\right)$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula $X_{0}\left(\lambda,\phi_{i}\right)$
+\end_inset
+
+ is some unknown function of 
+\begin_inset Formula $\lambda$
+\end_inset
+
+ and 
+\begin_inset Formula $\phi_{i}$
+\end_inset
+
 
 \end_layout
 
@@ -1168,26 +1234,7 @@ The quantum efficiency
 
 \end_inset
 
-where:
-\end_layout
 
-\begin_layout Standard
-\begin_inset Formula $X_{ki}\left(\phi_{i}\right)$
-\end_inset
-
- represents the occurrence 
-\begin_inset Formula $X_{ki}\left(\phi_{i}\right)=1$
-\end_inset
-
- or non-occurrence 
-\begin_inset Formula $X_{ki}\left(\phi_{i}\right)=0$
-\end_inset
-
- of a photon emitted by polarizer 
-\begin_inset Formula $i$
-\end_inset
-
-.
 \end_layout
 
 \begin_layout Standard
